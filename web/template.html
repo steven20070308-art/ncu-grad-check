@@ -143,6 +143,12 @@ details .chips { margin-top: 8px; }
 #star-chips button.chip { cursor: pointer; color: var(--ink); background: var(--paper); font-weight: 400; min-height: 0; }
 .plan .why { grid-column: 1 / -1; font-size: 12.5px; color: var(--muted); }
 [hidden] { display: none !important; }
+.acct { margin-bottom: 16px; border-color: var(--accent); }
+.acct-row { display: flex; gap: 12px 20px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.acct-text { display: grid; gap: 4px; flex: 1 1 320px; }
+.acct-actions { margin: 0; align-items: center; }
+#acct-cloud { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+#acct-cloud .hint { margin: 4px 0 0; }
 .plan .rv { grid-column: 1 / -1; font-size: 12.5px; color: var(--muted); }
 .plan .rv b { color: var(--warn); font-weight: 600; }
 .rv-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 10px; }
@@ -167,6 +173,21 @@ footer a { color: var(--accent); }
     <h1>中大畢業學分檢核</h1>
     <span class="sub">貼上成績，逐項核對應修科目表與跨域學習進度</span>
   </header>
+
+  <section class="panel acct" id="acct" aria-label="帳號" hidden>
+    <div class="acct-row">
+      <div class="acct-text"><strong id="acct-title">用學校 Google 帳號登入</strong>
+        <span class="hint" id="acct-sub">登入後可以評價修過的課，也可以把查詢紀錄存到雲端，下次登入直接接著用。不登入也能照常檢核。</span></div>
+      <div class="row acct-actions"><button id="rv-login-btn" type="button" hidden>用學校 Google 帳號登入</button>
+        <span class="hint" id="rv-who"></span><button id="rv-logout" type="button" class="ghost" hidden>登出</button></div>
+    </div>
+    <div id="acct-cloud" hidden>
+      <label class="check" for="cloud-on"><input type="checkbox" id="cloud-on">把我的查詢紀錄存到雲端，換手機或電腦登入也看得到</label>
+      <p class="hint">會存：科系、貼上的成績、勾選的學程與排課設定；加密保存，只有你登入後讀得到。取消勾選就會從雲端刪除。</p>
+      <div class="row"><span class="hint" id="cloud-status" role="status"></span><button id="cloud-load" type="button" class="ghost" hidden>載入上次的紀錄</button>
+        <button id="cloud-overwrite" type="button" class="ghost" hidden>改存目前畫面</button></div>
+    </div>
+  </section>
 
   <div class="layout">
     <section class="panel sticky" aria-labelledby="in-title">
@@ -198,7 +219,7 @@ footer a { color: var(--accent); }
       </div>
       <p class="notice" id="parse-msg" role="status"></p>
       <div id="parse-problems"></div>
-      <p class="hint">成績只在你的瀏覽器裡計算，不會上傳。按「問 AI」時只會送出檢核摘要，不含原始成績。</p>
+      <p class="hint" id="privacy-note">成績只在你的瀏覽器裡計算，不會上傳（除非你登入後勾選「存到雲端」）。按「問 AI」時只會送出檢核摘要，不含原始成績。</p>
     </section>
 
     <main class="grid2" style="grid-template-columns: minmax(0,1fr)" id="results">
@@ -258,9 +279,7 @@ footer a { color: var(--accent); }
       <section class="panel" aria-labelledby="rv-title" id="rv-panel" hidden>
         <h2 id="rv-title">評價修過的課</h2>
         <p class="hint">幫學弟妹選課：只填星等和固定選項，不寫文字。需用學校 Google 帳號登入，一人一門課只算一則，可以隨時修改或刪除。
-          伺服器不存你的信箱或姓名，只存一串無法還原的代碼；同一門課累積 <span id="rv-min">3</span> 則以上才公開統計，成績單也不會上傳。</p>
-        <div class="row" id="rv-login"><button id="rv-login-btn" type="button" hidden>用學校 Google 帳號登入</button><span class="hint" id="rv-who"></span>
-          <button id="rv-logout" type="button" class="ghost" hidden>登出</button></div>
+          伺服器不存你的信箱或姓名，只存一串無法還原的代碼；同一門課累積 <span id="rv-min">3</span> 則以上才公開統計，評價時不會上傳成績單。</p>
         <form id="rv-form" class="rv-form" hidden>
           <label>課程<select id="rv-course"></select></label>
           <label>授課老師<select id="rv-teacher"></select></label>
@@ -713,6 +732,7 @@ function run() {
   if (RV_ON) rv.cache.clear();  // 重新檢核時重抓最新評價
   if (OFFERINGS.length) plan();
   refreshReviewPanel();
+  cloudSaveSoon();
   $("sim-out").innerHTML = "";
   $("ai-answer").textContent = "";
   return true;
@@ -828,6 +848,7 @@ function plan() {
       <span class="why">${esc(c.why)}｜${esc(c.section.place)}${c.section.teachers.length ? "｜" + esc(c.section.teachers.slice(0, 2).join("、")) : ""}${c.section.noFirstRound ? "｜不開放初選，需密碼卡" : ""}</span>${rvSlot(c.code, c.section.teachers)}</li>`).join("")}</ul>
     ${skipped.length ? `<details><summary>沒排進去的課（${skipped.length}）</summary><ul class="notes">${skipped.map((c) => `<li>${starBtn(c.code)}${esc(c.name)} ${esc(c.code)}：${esc(c.skipped)}</li>`).join("")}</ul></details>` : ""}</div>`;
   loadReviewSummaries();
+  cloudSaveSoon();
 }
 
 // ---------- 課程評價（後端：worker/reviews.js，部署說明見 worker/README.md）----------
@@ -929,19 +950,24 @@ function rvRenderMine() {
 function refreshReviewPanel() {
   if (!RV_ON) return;
   $("rv-panel").hidden = false;
+  $("acct").hidden = false;
   const courses = rvPassedCourses();
   const status = $("rv-status");
   const loggedIn = Boolean(rv.user);
   $("rv-login-btn").hidden = loggedIn || !rv.ready;
   $("rv-logout").hidden = !loggedIn;
-  $("rv-who").textContent = loggedIn ? `已登入 ${rv.user.email}` : rv.ready ? `請用 @${REVIEW_DOMAIN} 帳號登入` : "";
+  $("rv-who").textContent = loggedIn ? `已登入 ${rv.user.email}` : rv.ready ? `限 @${REVIEW_DOMAIN}` : "登入元件載入中…";
+  $("acct-title").textContent = loggedIn ? "已登入" : "用學校 Google 帳號登入";
+  $("acct-sub").textContent = loggedIn ? "會保持登入，下次打開網站不用再登入；可以評價修過的課，也可以把查詢紀錄存到雲端。"
+    : "登入後可以評價修過的課，也可以把查詢紀錄存到雲端，下次登入直接接著用。不登入也能照常檢核。";
+  $("acct-cloud").hidden = !loggedIn;
   if (!courses.length) {
     $("rv-form").hidden = true;
     status.textContent = $("paste").value === SAMPLE ? "目前是範例成績單，貼上自己的成績單後，才能評價自己修過的課。" : "成績單上還沒有已及格的課。";
     return;
   }
   $("rv-form").hidden = !loggedIn;
-  if (!loggedIn) { status.textContent = `你修過 ${courses.length} 門課可以評價，登入後開始。`; return; }
+  if (!loggedIn) { status.textContent = `你修過 ${courses.length} 門課可以評價，請先在頁面最上方登入。`; return; }
   const prev = $("rv-course").value;
   $("rv-course").innerHTML = courses.map((r) => `<option value="${esc(r.code)}">${esc(r.name)}（${esc(r.code)}）${rv.mine.some((m) => m.code === r.code) ? " ✓ 已評" : ""}</option>`).join("");
   if (courses.some((r) => r.code === prev)) $("rv-course").value = prev;
@@ -953,6 +979,7 @@ function refreshReviewPanel() {
 
 async function rvLogout(msg) {
   rv.mine = [];
+  cloudReset();
   rv.user = null;  // 先清掉，避免登出事件把下面的提示訊息蓋掉
   try { if (rv.auth) await rv.fb.signOut(rv.auth); } catch (e) { /* 無妨 */ }
   refreshReviewPanel();
@@ -974,16 +1001,139 @@ async function rvPost(path, body) {
 async function rvOnUser(user) {
   if (!user) {
     if (!rv.user) return;  // 沒登入，或 rvLogout 已處理過（不蓋掉它的提示）
-    rv.user = null; rv.mine = []; refreshReviewPanel(); $("rv-mine-box").hidden = true; return;
+    rv.user = null; rv.mine = []; cloudReset(); refreshReviewPanel(); $("rv-mine-box").hidden = true; return;
   }
   const domain = String(user.email || "").toLowerCase().split("@")[1];
   if (domain !== REVIEW_DOMAIN) { rv.user = user; await rvLogout(`只接受學校帳號（@${REVIEW_DOMAIN}），請換帳號登入。`); return; }
   rv.user = user;
   refreshReviewPanel();
-  const r = await rvPost("/mine", {});
+  const [r] = await Promise.all([rvPost("/mine", {}), cloudFetch()]);
   if (!r) return;
   rv.mine = r.reviews || [];
   refreshReviewPanel();
+}
+
+// ---------- 雲端查詢紀錄（使用者勾選同意才儲存；worker 端加密）----------
+const cloud = { on: false, record: null, loaded: false, pending: false, last: "", timer: 0 };  // pending：雲端有紀錄但使用者還沒決定要不要載入，先不自動覆蓋
+const SECRET_KEYS = new Set(["gc-gemini-key"]);  // 自己的 AI 金鑰永遠不上傳
+
+function cloudSnapshot() {
+  const ls = {};
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (/^gc-/.test(k) && !SECRET_KEYS.has(k)) ls[k] = localStorage.getItem(k);
+    }
+  } catch (e) { /* 無法讀取就只存畫面上的內容 */ }
+  return { v: 1, dept: $("dept").value, paste: $("paste").value, project: $("project").checked, ls };
+}
+
+function cloudSetStatus(text) { $("cloud-status").textContent = text; }
+const cloudWhen = (t) => new Date(t).toLocaleString("zh-TW", { dateStyle: "short", timeStyle: "short" });
+
+function cloudDescribe(d) {
+  const dept = DEPTS.find((x) => x.id === d.dept);
+  const n = (d.paste || "").split("\n").filter((l) => l.trim()).length;
+  return `${dept ? dept.label : "未知科系"}・${n} 行成績資料`;
+}
+
+function cloudReset() {
+  clearTimeout(cloud.timer);
+  const hadCloud = cloud.loaded;
+  Object.assign(cloud, { on: false, record: null, loaded: false, pending: false, last: "" });
+  $("cloud-on").checked = false;
+  $("cloud-load").hidden = true;
+  $("cloud-overwrite").hidden = true;
+  cloudSetStatus("");
+  if (hadCloud) { $("paste").value = SAMPLE; run(); }  // 登出後不把雲端載入的成績留在畫面上
+}
+
+function cloudRestore(d) {
+  try {
+    Object.entries(d.ls || {}).forEach(([k, v]) => { if (/^gc-/.test(k) && !SECRET_KEYS.has(k) && typeof v === "string") localStorage.setItem(k, v); });
+  } catch (e) { /* 這台裝置不能存設定也沒關係，畫面照樣還原 */ }
+  try { const st = JSON.parse(localStorage.getItem("gc-stars") || "[]"); STARS = Array.isArray(st) ? st : []; } catch (e) { /* 保持原狀 */ }
+  try { const ex = JSON.parse(localStorage.getItem("gc-exemptions") || "[]"); state.exemptions = Array.isArray(ex) ? ex.filter((x) => x && typeof x === "object") : []; } catch (e) { /* 保持原狀 */ }
+  try { const mx = Number(localStorage.getItem("gc-plan-max-credits")); if (Number.isSafeInteger(mx) && mx >= 1) $("plan-max").value = String(mx); } catch (e) { /* 保持原狀 */ }
+  if (DEPTS.some((x) => x.id === d.dept)) $("dept").value = d.dept;
+  state.dept = deptOf($("dept").value);
+  $("project").checked = d.project !== false;
+  $("paste").value = typeof d.paste === "string" ? d.paste : "";
+  initTracks(); initExpertises(); initMicroprograms(); showSources();
+  cloud.loaded = true;
+  cloud.pending = false;
+  $("cloud-load").hidden = true;
+  $("cloud-overwrite").hidden = true;
+  cloud.last = JSON.stringify(cloudSnapshot());  // 剛載入的內容不用馬上再存一次
+  run();
+}
+
+async function cloudFetch() {
+  const r = await rvPost("/record", {});
+  if (!r || !rv.user) return;
+  cloud.record = r.record;
+  cloud.on = Boolean(r.record);
+  $("cloud-on").checked = cloud.on;
+  if (!r.record) { cloudSetStatus("目前沒有存在雲端的紀錄。"); return; }
+  const desc = `${cloudDescribe(r.record.data)}，${cloudWhen(r.record.updated_at)} 儲存`;
+  if ($("paste").value === SAMPLE || $("paste").value.trim() === "") {
+    cloudRestore(r.record.data);
+    cloudSetStatus(`已載入上次的紀錄：${desc}。之後的變更會自動存到雲端。`);
+  } else {
+    cloud.pending = true;
+    $("cloud-load").hidden = false;
+    $("cloud-load").textContent = "載入上次的紀錄（會取代目前畫面）";
+    $("cloud-overwrite").hidden = false;
+    cloudSetStatus(`雲端有上次的紀錄：${desc}。要載入，還是用目前畫面取代雲端紀錄？`);
+  }
+}
+
+async function cloudSaveNow() {
+  if (!rv.user || !cloud.on || cloud.pending) return;
+  if ($("paste").value === SAMPLE || !state.records.length) { cloudSetStatus("貼上自己的成績單並檢核後，才會存到雲端。"); return; }
+  const snap = cloudSnapshot();
+  const text = JSON.stringify(snap);
+  if (text === cloud.last) return;
+  const r = await rvPost("/record/save", { data: snap });
+  if (!r) return;
+  cloud.last = text;
+  cloud.record = { data: snap, updated_at: r.updated_at };
+  cloudSetStatus(`已存到雲端（${cloudWhen(r.updated_at)}）。`);
+}
+
+function cloudSaveSoon() {
+  if (!RV_ON || !rv.user || !cloud.on || cloud.pending) return;
+  clearTimeout(cloud.timer);
+  cloud.timer = setTimeout(cloudSaveNow, 2000);
+}
+
+function initCloud() {
+  $("cloud-on").addEventListener("change", async () => {
+    if ($("cloud-on").checked) {
+      cloud.on = true;
+      cloud.last = "";
+      cloudSetStatus("已開啟雲端儲存。");
+      await cloudSaveNow();
+    } else {
+      if (!confirm("取消後會從雲端刪除你的查詢紀錄（這台裝置畫面上的內容不受影響）。確定嗎？")) { $("cloud-on").checked = true; return; }
+      cloud.on = false;
+      clearTimeout(cloud.timer);
+      const r = await rvPost("/record/delete", {});
+      if (r) { cloud.record = null; cloud.last = ""; cloud.pending = false; $("cloud-load").hidden = true; $("cloud-overwrite").hidden = true; cloudSetStatus("已從雲端刪除你的查詢紀錄。"); }
+    }
+  });
+  $("cloud-load").addEventListener("click", () => {
+    if (!cloud.record) return;
+    cloudRestore(cloud.record.data);
+    cloudSetStatus(`已載入上次的紀錄（${cloudWhen(cloud.record.updated_at)} 儲存）。之後的變更會自動存到雲端。`);
+  });
+  $("cloud-overwrite").addEventListener("click", async () => {
+    cloud.pending = false;
+    $("cloud-load").hidden = true;
+    $("cloud-overwrite").hidden = true;
+    cloud.last = "";
+    await cloudSaveNow();
+  });
 }
 
 async function rvLogin() {
@@ -1039,6 +1189,7 @@ async function initReviews() {
     loadReviewSummaries();
   });
   $("rv-login-btn").addEventListener("click", rvLogin);
+  initCloud();
   refreshReviewPanel();
   try {
     const [app, auth] = await Promise.all([import(`${FIREBASE_SDK}/firebase-app.js`), import(`${FIREBASE_SDK}/firebase-auth.js`)]);

@@ -13,3 +13,12 @@ CREATE TABLE IF NOT EXISTS reviews (
   PRIMARY KEY (user_hash, course_code, teacher)
 );
 CREATE INDEX IF NOT EXISTS idx_reviews_course ON reviews (course_code, teacher);
+
+-- 使用者自願儲存的查詢紀錄（科系、貼上的成績、勾選的學程與排課設定）。
+-- 一人一筆，內容以 AES-GCM 加密，金鑰由 REVIEW_SALT 與 Firebase 使用者 ID 推導，資料庫外流也讀不到內容。
+CREATE TABLE IF NOT EXISTS records (
+  user_hash  TEXT    PRIMARY KEY,
+  iv         TEXT    NOT NULL,
+  data       TEXT    NOT NULL,
+  updated_at INTEGER NOT NULL
+);

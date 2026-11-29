@@ -18,6 +18,9 @@
 //   POST /mine    { token }                          → 自己評過的課（用來預填表單）
 //   POST /review  { token, code, teacher, stars, workload, grading, attendance }
 //   POST /review  { token, code, teacher, delete: true }
+//   POST /record         { token }        → 自己存在雲端的查詢紀錄（沒有則 null）
+//   POST /record/save    { token, data }  → 儲存查詢紀錄（使用者勾選同意才會呼叫；加密後存放）
+//   POST /record/delete  { token }        → 刪除雲端查詢紀錄
 
 const CODE_RE = /^(?:[A-Z]{2}[A-Z0-9]\d{3}|[A-Z]{3}\d{4})$/;
 const TEACHER_RE = /^(?:[㐀-鿿]{2,4}(?:、[㐀-鿿]{2,4}){0,4})?$/;
@@ -27,6 +30,7 @@ const CHOICES = {
   attendance: ["none", "sometimes", "always"],
 };
 const MAX_KEYS = 80;
+const MAX_RECORD_CHARS = 120000;  // 一份查詢紀錄的上限（成績頁整頁貼上約 10–30 KB）
 // Firebase ID token 的公開金鑰（JWK 格式）
 const JWKS_URL = "https://www.googleapis.com/service_accounts/v1/jwk/securetoken@system.gserviceaccount.com";
 
@@ -103,6 +107,19 @@ async function userHash(env, sub) {
   if (!env.REVIEW_SALT) throw new HttpError(500, "伺服器尚未設定 REVIEW_SALT");
   const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(`${env.REVIEW_SALT}:${sub}`));
   return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+// ---------- 查詢紀錄加密 ----------
+// 金鑰 = HKDF(REVIEW_SALT, 使用者 ID)：每個人一把，只存在記憶體，資料庫只有密文。
+const b64 = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf)));
+const unb64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+
+async function recordKey(env, sub) {
+  if (!env.REVIEW_SALT) throw new HttpError(500, "伺服器尚未設定 REVIEW_SALT");
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(env.REVIEW_SALT), "HKDF", false, ["deriveKey"]);
+  return crypto.subtle.deriveKey(
+    { name: "HKDF", hash: "SHA-256", salt: new TextEncoder().encode("ncu-grad-record-v1"), info: new TextEncoder().encode(sub) },
+    base, { name: "AES-GCM", length: 256 }, false, ["encrypt", "decrypt"]);
 }
 
 // ---------- 輸入檢查 ----------
@@ -186,6 +203,42 @@ async function review(env, body) {
   return { ok: true };
 }
 
+async function recordGet(env, body) {
+  const { sub } = await verifyFirebaseToken(body.token, env);
+  const user = await userHash(env, sub);
+  const row = await env.DB.prepare("SELECT iv, data, updated_at FROM records WHERE user_hash = ?").bind(user).first();
+  if (!row) return { record: null };
+  try {
+    const plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: unb64(row.iv) }, await recordKey(env, sub), unb64(row.data));
+    return { record: { data: JSON.parse(new TextDecoder().decode(plain)), updated_at: row.updated_at } };
+  } catch (e) {
+    return { record: null };  // 解不開（例如 REVIEW_SALT 被改過）就當作沒有
+  }
+}
+
+async function recordSave(env, body) {
+  const { sub } = await verifyFirebaseToken(body.token, env);
+  const user = await userHash(env, sub);
+  if (!body.data || typeof body.data !== "object" || Array.isArray(body.data)) throw new HttpError(400, "紀錄格式錯誤");
+  const text = JSON.stringify(body.data);
+  if (text.length > MAX_RECORD_CHARS) throw new HttpError(413, "紀錄太大，無法儲存");
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const cipher = await crypto.subtle.encrypt({ name: "AES-GCM", iv }, await recordKey(env, sub), new TextEncoder().encode(text));
+  const now = Date.now();
+  await env.DB.prepare(`INSERT INTO records (user_hash, iv, data, updated_at) VALUES (?, ?, ?, ?)
+      ON CONFLICT (user_hash) DO UPDATE SET iv = excluded.iv, data = excluded.data, updated_at = excluded.updated_at`)
+    .bind(user, b64(iv), b64(cipher), now).run();
+  return { ok: true, updated_at: now };
+}
+
+async function recordDelete(env, body) {
+  const user = await userHash(env, (await verifyFirebaseToken(body.token, env)).sub);
+  await env.DB.prepare("DELETE FROM records WHERE user_hash = ?").bind(user).run();
+  return { ok: true, deleted: true };
+}
+
+const POST_ROUTES = { "/review": review, "/mine": mine, "/record": recordGet, "/record/save": recordSave, "/record/delete": recordDelete };
+
 export default {
   async fetch(request, env) {
     const origin = request.headers.get("Origin") || "";
@@ -196,11 +249,11 @@ export default {
       if (request.method === "GET" && url.pathname === "/summary") {
         return reply(await summary(env, url), 200, { ...headers, "Cache-Control": "public, max-age=60" });
       }
-      if (request.method === "POST" && (url.pathname === "/review" || url.pathname === "/mine")) {
+      if (request.method === "POST" && Object.hasOwn(POST_ROUTES, url.pathname)) {
         if (headers["Access-Control-Allow-Origin"] !== origin) throw new HttpError(403, "來源網站不在允許清單");
         let body;
         try { body = await request.json(); } catch (e) { throw new HttpError(400, "格式錯誤"); }
-        return reply(url.pathname === "/mine" ? await mine(env, body) : await review(env, body), 200, headers);
+        return reply(await POST_ROUTES[url.pathname](env, body), 200, headers);
       }
       throw new HttpError(404, "找不到這個路徑");
     } catch (e) {

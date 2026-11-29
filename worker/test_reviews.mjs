@@ -124,6 +124,37 @@ await t("每日上限", async () => {
   for (const code of codes) st.push((await call("POST", "/review", { token: tk, ...rate({ code }) })).status);
   assert.deepEqual(st, [200, 200, 200, 200, 200, 429]);
 });
+// --- 雲端查詢紀錄 ---
+const snap = { v: 1, dept: "ba", paste: "BA1003 85\nBA1004 修課中", project: true, ls: { "gc-tracks": "[\"fintech\"]" } };
+await t("沒存過時回 null", async () => assert.deepEqual((await call("POST", "/record", { token: await token() })).data, { record: null }));
+await t("儲存後讀得回來", async () => {
+  assert.equal((await call("POST", "/record/save", { token: await token(), data: snap })).status, 200);
+  const { data } = await call("POST", "/record", { token: await token() });
+  assert.deepEqual(data.record.data, snap);
+  assert.ok(data.record.updated_at > 0);
+});
+await t("資料庫裡是密文", async () => {
+  const row = db.prepare("SELECT * FROM records").get();
+  assert.ok(!JSON.stringify(row).includes("BA1003") && !JSON.stringify(row).includes("uid1001"));
+});
+await t("別人讀不到我的紀錄", async () => {
+  const { data } = await call("POST", "/record", { token: await token({ sub: "other", email: "o@g.ncu.edu.tw" }) });
+  assert.equal(data.record, null);
+});
+await t("覆寫而非新增", async () => {
+  await call("POST", "/record/save", { token: await token(), data: { ...snap, dept: "im" } });
+  assert.equal(db.prepare("SELECT COUNT(*) AS n FROM records").get().n, 1);
+  assert.equal((await call("POST", "/record", { token: await token() })).data.record.data.dept, "im");
+});
+await t("沒登入不能存", async () => assert.equal((await call("POST", "/record/save", { data: snap })).status, 401));
+await t("Gmail 不能存", async () => assert.equal((await call("POST", "/record/save", { token: await token({ email: "x@gmail.com" }), data: snap })).status, 403));
+await t("格式錯誤被擋", async () => assert.equal((await call("POST", "/record/save", { token: await token(), data: [1, 2] })).status, 400));
+await t("太大被擋", async () => assert.equal((await call("POST", "/record/save", { token: await token(), data: { paste: "x".repeat(130000) } })).status, 413));
+await t("刪除紀錄", async () => {
+  await call("POST", "/record/delete", { token: await token() });
+  assert.equal((await call("POST", "/record", { token: await token() })).data.record, null);
+  assert.equal(db.prepare("SELECT COUNT(*) AS n FROM records").get().n, 0);
+});
 await t("未知路徑 404", async () => assert.equal((await call("GET", "/nope")).status, 404));
 
 console.log(`\n全部 ${n} 項通過`);

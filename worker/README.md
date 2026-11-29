@@ -31,6 +31,8 @@ GitHub Pages 是純靜態網頁，不能放 API 金鑰。網頁的「問 AI」�
 
 **分工**：Firebase 只負責「登入」，評價資料存在 Cloudflare D1，由 Worker 驗證 Firebase 發的登入 token 後才寫入。
 
+**雲端查詢紀錄**：使用者勾選「存到雲端」後，`/record/save` 會把科系、貼上的成績、勾選的學程與排課設定以 AES-GCM 加密後存入 `records` 表；金鑰由 `REVIEW_SALT` 與使用者 ID 推導，只存在 Worker 記憶體，資料庫外流也讀不到內容。取消勾選即刪除。
+
 **隱私設計**：資料庫只存 `SHA-256(REVIEW_SALT + Firebase 使用者 ID)`、課號、老師與選項，不存信箱、姓名或成績單。同一門課（同老師）累積 `MIN_SHOW` 則（預設 3）以上才公開統計。
 
 ## 部署步驟（約 30 分鐘，都用免費方案）
