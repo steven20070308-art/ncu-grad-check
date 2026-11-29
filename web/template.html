@@ -722,10 +722,13 @@ function run() {
   state.activePrograms = programsForApplicationTerm();
   state.rep = G.check(state.dept.rules, parsed.records, state.activePrograms, $("project").checked, selectedPrograms(), state.exemptions);
   state.report = { main: G.slimReport(state.rep) };
-  const parts = [`讀到 ${parsed.records.length} 門課（${parsed.mode}）`];
+  const uniq = new Set(parsed.records.map((r) => r.code)).size;
+  const parts = [`讀到 ${parsed.records.length} 筆紀錄、${uniq} 門課（${parsed.mode}）`];
   if (parsed.problems.length) parts.push(`${parsed.problems.length} 行看不懂已略過`);
   if (parsed.guessed.length) parts.push(`${parsed.guessed.join("、")} 查不到學分，先以 3 學分計`);
-  msg.className = parsed.problems.length || parsed.guessed.length ? "notice warn" : "notice";
+  const dups = Object.entries(G.duplicateCodes(parsed.records, $("project").checked));
+  if (dups.length) parts.push(`${dups.map(([c, n]) => `${c}（${n} 次）`).join("、")}重複出現，學分只採計一次（取最高分）；若是可重複修習採計的課，請向系辦確認`);
+  msg.className = parsed.problems.length || parsed.guessed.length || dups.length ? "notice warn" : "notice";
   msg.textContent = (text === SAMPLE ? "目前是範例資料（成績為假）。" : "") + parts.join("；") + "。";
   render();
   $("plan-term").value = G.guessNextTerm(state.records);

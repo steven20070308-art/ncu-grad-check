@@ -28,6 +28,37 @@ def passed(record, project=None):
         return False  # 停修、未到、空白等一律視為未取得
 
 
+def _score(record):
+    try:
+        return float(str(record.get("grade", "")).strip())
+    except ValueError:
+        return -1.0
+
+
+def counted_records(transcript, project=None):
+    """取得會採計的修課紀錄：只留及格（或試算時修課中）的課，同一課號只算一次。
+
+    成績單可能因重修、重複貼上而出現同一課號多次；學分與門數都只採計一次，
+    保留分數最高的那筆（文字成績「通過」視為及格、排在數字成績之後）。"""
+    best = {}
+    for r in transcript:
+        if not passed(r, project):
+            continue
+        cur = best.get(r["code"])
+        if cur is None or _score(r) > _score(cur):
+            best[r["code"]] = r
+    return list(best.values())
+
+
+def duplicate_codes(transcript, project=None):
+    """及格紀錄中出現不只一次的課號 → 次數（給畫面提示用）。"""
+    n = {}
+    for r in transcript:
+        if passed(r, project):
+            n[r["code"]] = n.get(r["code"], 0) + 1
+    return {k: v for k, v in n.items() if v > 1}
+
+
 def matches(record, rule):
     """判斷一筆修課紀錄是否符合規則的 match 條件。"""
     m = rule.get("match", {})
@@ -51,7 +82,7 @@ def _has_prefix(code, prefixes):
 def check_program(program, transcript, project=None, dept_rules=None):
     """檢核單一學分學程：各組最低門數/學分 + 總學分。
     equiv：可互相替代的課號（例：BA3004 或 IM1018）只算一門；實習有認列上限。"""
-    records = [r for r in transcript if passed(r, project)]
+    records = counted_records(transcript, project)
     counted = set()
     groups = []
     for g in program["groups"]:
@@ -97,7 +128,7 @@ def _program_set(programs, names, core_only, exclude):
 def check(rules, transcript, programs=None, project=None, selected=()):
     project = PROJECT if project is None else project
     programs = programs or {}
-    records = [r for r in transcript if passed(r, project)]
+    records = counted_records(transcript, project)
     used, elect_used = set(), set()  # used：必修與共同科目；elect_used：選修類擇N與獨占型選修規則
     rep = {"required": {}, "choose": [], "buckets": [], "counts": [], "electives": [], "caps": []}
 
@@ -200,7 +231,8 @@ def check(rules, transcript, programs=None, project=None, selected=()):
                     "need": rules["min_total_credits"]}
     rep["earned"] = check(rules, transcript, programs, False, ())["total"]["got"] if project else rep["total"]["got"]
     rep["ongoing"] = rep["total"]["got"] - rep["earned"]
-    rep["failed"] = [r for r in transcript if not passed(r, project)
+    passed_codes = {r["code"] for r in records}  # 之後重修及格的課，不再列為不及格
+    rep["failed"] = [r for r in transcript if not passed(r, project) and r["code"] not in passed_codes
                      and str(r.get("grade", "")).strip() not in IN_PROGRESS]
     # 只檢核使用者勾選的學分學程；學程不影響畢業判定
     rep["programs"] = {k: check_program(programs[k], transcript, project, rules) for k in selected if k in programs}

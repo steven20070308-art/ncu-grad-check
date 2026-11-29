@@ -16,6 +16,27 @@
     return g !== "" && !Number.isNaN(n) && n >= PASS_SCORE;
   }
 
+  const score = (r) => { const n = Number(String(r.grade ?? "").trim()); return String(r.grade ?? "").trim() !== "" && !Number.isNaN(n) ? n : -1; };
+
+  /* 會採計的修課紀錄：只留及格（或試算時修課中）的課，同一課號只算一次。
+   * 成績單可能因重修、重複貼上而出現同一課號多次；學分與門數只採計一次，保留分數最高的那筆。 */
+  function countedRecords(transcript, project) {
+    const best = new Map();
+    transcript.forEach((r) => {
+      if (!passed(r, project)) return;
+      const cur = best.get(r.code);
+      if (!cur || score(r) > score(cur)) best.set(r.code, r);
+    });
+    return [...best.values()];
+  }
+
+  // 及格紀錄中出現不只一次的課號 → 次數（給畫面提示用）
+  function duplicateCodes(transcript, project) {
+    const n = {};
+    transcript.forEach((r) => { if (passed(r, project)) n[r.code] = (n[r.code] || 0) + 1; });
+    return Object.fromEntries(Object.entries(n).filter(([, v]) => v > 1));
+  }
+
   function matches(r, rule) {
     const m = rule.match || {};
     if (m.code_prefix && !m.code_prefix.some((p) => r.code.startsWith(p))) return false;
@@ -100,7 +121,7 @@
   /* 檢核單一學分學程：各組最低門數/學分 + 總學分。
    * equiv：可互相替代的課號（例：BA3004 或 IM1018）只算一門；實習有認列上限。 */
   function checkProgram(program, transcript, project, deptRules, exemptions = []) {
-    const records = transcript.filter((r) => passed(r, project));
+    const records = countedRecords(transcript, project);
     const policy = program.exemption_policy || (program.kind === "微學程"
       ? { groups: (program.groups || []).map((g) => g.id), max_credits: (program.min_credits || 0) / 2 }
       : null);
@@ -174,7 +195,7 @@
    * 必修 → 擇N必修 → 國文/外文/通識 → 體育/服務學習 → 選修規則 → 其餘為自由選修。
    * used：已被必修、共同科目認列的課；electUsed：已被選修類「擇N」或獨占型選修規則認列的課。 */
   function check(rules, transcript, programs, project, selected = [], exemptions = []) {
-    const records = transcript.filter((r) => passed(r, project));
+    const records = countedRecords(transcript, project);
     const used = new Set(), electUsed = new Set();
     const rep = { required: {}, choose: [], buckets: [], counts: [], electives: [], caps: [] };
 
@@ -269,7 +290,8 @@
     rep.total = { got: sum(records.filter(notEnglishPlus)) - bucketExcess - capExcess, need: rules.min_total_credits };
     rep.earned = project ? check(rules, transcript, programs, false, []).total.got : rep.total.got;
     rep.ongoing = rep.total.got - rep.earned;
-    rep.failed = transcript.filter((r) => !passed(r, project) && !IN_PROGRESS.includes(String(r.grade).trim()));
+    const passedCodes = new Set(records.map((r) => r.code));  // 之後重修及格的課，不再列為不及格
+    rep.failed = transcript.filter((r) => !passed(r, project) && !passedCodes.has(r.code) && !IN_PROGRESS.includes(String(r.grade).trim()));
     // 只檢核使用者勾選的學分學程；學程不影響畢業判定
     rep.programs = Object.fromEntries(selected.filter((k) => programs[k])
       .map((k) => [k, checkProgram(programs[k], transcript, project, rules,
@@ -570,7 +592,7 @@
   }
 
   const api = { guessNextYear: (transcript) => Number(guessNextTerm(transcript).split("-")[0]), guessNextTerm,
-                parseOfferings, planNextTerm, DAYS, PERIODS, passed, parse, parseTable, parseManual, buildCatalog, check, checkProgram,
+                parseOfferings, planNextTerm, DAYS, PERIODS, passed, countedRecords, duplicateCodes, parse, parseTable, parseManual, buildCatalog, check, checkProgram,
                 slimReport, audit, SYSTEM_PROMPT, IN_PROGRESS };
   if (typeof module !== "undefined") module.exports = api;
   else root.GradCheck = api;

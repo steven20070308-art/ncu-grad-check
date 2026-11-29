@@ -40,6 +40,12 @@ function randomTranscript(rules) {
     recs.push({ term: "t", code: `PE10${10 + i}`, name: "體育", attr: "體育", credits: 0, grade: "80" });
   recs.push({ term: "t", code: "SC0003", name: "服務學習課程", attr: "勞動服務", credits: 0, grade: "勞動服務通過" });
   if (Math.random() < 0.3) recs.push({ term: "t", code: "MA2060", name: "機率論EMI補充課程", attr: "選修", credits: 1, grade: "一般課程不通過" });
+  // 重修／重複貼上：同一課號再出現一次（不同成績），兩邊都只能採計一次
+  const dupN = Math.floor(rand() * 4);
+  for (let i = 0; i < dupN && recs.length; i++) {
+    const r = pick(recs);
+    recs.push({ ...r, term: "t2", grade: pick(["88", "40", "未到", "61"]) });
+  }
   return recs;
 }
 
@@ -129,6 +135,17 @@ const m = G.parse("BA1003 98\nGS3096\nPE1011 85\nBA5040 修課中\nXX\n", G.buil
 eq("手動-學分查表", m.records.map((r) => r.credits), [3, 3, 0, 3]);
 eq("手動-修課中", m.records[3].grade, "未到");
 eq("手動-無法解析", m.problems, ["XX"]);
+
+// 同一課號重複出現：只採計一次（回報的問題：兩行 BA5040 85 被算成 6 學分、學程 2/2 門）
+const dup = [{ term: "t", code: "BA5040", name: "x", attr: "選修", credits: 3, grade: "85" }, { term: "t", code: "BA5040", name: "x", attr: "選修", credits: 3, grade: "85" }];
+eq("重複課號：總學分只算一次", G.check(ba, dup, programs, false, ["ERP"]).total.got, 3);
+eq("重複課號：檢核結果與只貼一次完全相同", shape(G.check(ba, dup, programs, false, ["ERP"])), shape(G.check(ba, dup.slice(0, 1), programs, false, ["ERP"])));
+const retake = [{ term: "1", code: "BA1003", name: "x", attr: "必修", credits: 3, grade: "40" }, { term: "2", code: "BA1003", name: "x", attr: "必修", credits: 3, grade: "75" }];
+eq("重修：先不及格後及格算一次", G.check(ba, retake, programs, false).total.got, 3);
+eq("重修：及格後不再列入不及格", G.check(ba, retake, programs, false).failed.map((r) => r.code), []);
+eq("重修：保留最高分", G.countedRecords([retake[1], { ...retake[1], grade: "92" }], false)[0].grade, "92");
+eq("修課中＋已及格：試算也只算一次", G.check(ba, [retake[1], { ...retake[1], grade: "未到" }], programs, true).total.got, 3);
+eq("重複課號提示", G.duplicateCodes(dup, false), { BA5040: 2 });
 
 console.log(fail ? `✗ ${fail} / ${total} 項不一致` : `✓ ${total} 項全部一致：${DEPTS.length} 個科系 × 60 份隨機成績單 × 2 種模式，加上解析與稽核`);
 process.exit(fail ? 1 : 0);
