@@ -1410,7 +1410,7 @@ function plan() {
 // ---------- 課程評價（後端：worker/reviews.js，部署說明見 worker/README.md）----------
 // 兩個值都填好才會出現評價功能。Firebase 設定（含 apiKey）是公開資訊，不是密鑰，可以放在網頁裡；
 // 安全性靠 Firebase 的「授權網域」與 Worker 驗證登入 token。
-const REVIEW_API = "";          // 評價 Worker 網址，例如 https://ncu-grad-reviews.xxx.workers.dev
+const REVIEW_API = "https://ncu-grad-reviews.steven20070308.workers.dev";  // 評價 Worker（worker/reviews.js）
 const FIREBASE_CONFIG = {       // Firebase 主控台 → 專案設定 → 你的應用程式 → firebaseConfig（只需要登入用的欄位）
   apiKey: "AIzaSyBWzb5SI9vIa796kad2Nq0qifRuz48WgOo",
   authDomain: "ncu-grad-check.firebaseapp.com",
