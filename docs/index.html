@@ -143,6 +143,7 @@ details .chips { margin-top: 8px; }
 #star-chips button.chip { cursor: pointer; color: var(--ink); background: var(--paper); font-weight: 400; min-height: 0; }
 .plan .why { grid-column: 1 / -1; font-size: 12.5px; color: var(--muted); }
 [hidden] { display: none !important; }
+#results.is-empty > :not(#results-empty) { display: none !important; }
 .acct { margin-bottom: 16px; border-color: var(--accent); }
 .acct-row { display: flex; gap: 12px 20px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
 .acct-text { display: grid; gap: 4px; flex: 1 1 320px; }
@@ -223,6 +224,10 @@ footer a { color: var(--accent); }
     </section>
 
     <main class="grid2" style="grid-template-columns: minmax(0,1fr)" id="results">
+      <section class="panel results-empty" id="results-empty" role="status" hidden>
+        <h2>還沒有檢核結果</h2>
+        <p class="hint">在左邊貼上已修課程，按「開始檢核」後，畢業進度、學程進度與排課建議會顯示在這裡。</p>
+      </section>
       <section class="panel summary" aria-labelledby="sum-title">
         <h2 id="sum-title">畢業進度</h2>
         <div class="big"><span class="num" id="remain">–</span><span class="unit" id="remain-unit">學分才能畢業</span></div>
@@ -1305,6 +1310,20 @@ function render() {
     : `<li>依目前科系與勾選項目，沒有需要另外確認的事項。</li>`;
 }
 
+// 清除畫面上的檢核結果與相關狀態（清空輸入或讀不到課程時）
+function clearResults() {
+  state.records = [];
+  state.rep = null;
+  state.report = null;
+  state.lastPlan = null;
+  $("results").classList.add("is-empty");
+  $("results-empty").hidden = false;
+  $("plan-out").innerHTML = "";
+  $("sim-out").innerHTML = "";
+  $("ai-answer").textContent = "";
+  if (RV_ON) refreshReviewPanel();
+}
+
 function run() {
   const text = $("paste").value;
   const msg = $("parse-msg");
@@ -1313,10 +1332,13 @@ function run() {
     ? `<div class="notice warn parse-problems"><b>看不懂的內容：</b><ol>${parsed.problems.map((p) => `<li><code>${esc(p)}</code></li>`).join("")}</ol></div>`
     : "";
   if (!parsed.records.length) {
+    clearResults();  // 不留舊結果，避免誤以為是目前資料的結果
     msg.className = "notice bad";
-    msg.textContent = text.trim() ? "讀不到任何課程。請確認貼上的是成績表格，或改用「課號 成績」一行一門。" : "請先貼上已修課程。";
+    msg.textContent = text.trim() ? "讀不到任何課程，已清除先前的結果。請確認貼上的是成績表格，或改用「課號 成績」一行一門。" : "請先貼上已修課程。";
     return false;
   }
+  $("results").classList.remove("is-empty");
+  $("results-empty").hidden = true;
   state.records = parsed.records;
   state.activePrograms = programsForApplicationTerm();
   state.rep = G.check(state.dept.rules, parsed.records, state.activePrograms, $("project").checked, selectedPrograms(), state.exemptions);
@@ -1936,7 +1958,14 @@ try {
 $("paste").value = SAMPLE;
 $("run").addEventListener("click", run);
 $("project").addEventListener("change", run);
-$("clear").addEventListener("click", () => { $("paste").value = ""; $("paste").focus(); });
+$("clear").addEventListener("click", () => {
+  $("paste").value = "";
+  $("parse-problems").innerHTML = "";
+  clearResults();
+  $("parse-msg").className = "notice";
+  $("parse-msg").textContent = "已清空。貼上已修課程後按「開始檢核」。";
+  $("paste").focus();
+});
 $("sample").addEventListener("click", () => { $("paste").value = SAMPLE; run(); });
 $("sim-run").addEventListener("click", simulate);
 $("plan-run").addEventListener("click", plan);
