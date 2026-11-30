@@ -215,11 +215,7 @@ Firebase 的 `apiKey` 只用來識別是哪個 Firebase 專案，不是密碼，
 | 成員 | 主要貢獻 |
 |---|---|
 | 企管 2A 張育晨 | 初版與主要功能：規則引擎、AI Agent 與數字稽核、網頁版、排課建議、10 系所規則、AI 中繼站 |
-| 企管 2B 林宥欣 | 領域專長與微學程規則、抵免試算、介面調整、README、排課學期選擇、自訂學分上限、解析錯誤明細
-<img width="2728" height="124" alt="image" src="https://github.com/user-attachments/assets/82972ee8-86af-4217-879e-ae6fdb35a8d0" />
-|
-| 企管 2B 廖健崴 | 更新理學院規則產生器、整理物理系畢業學分結構與必修認列邏輯
-<img width="2054" height="123" alt="image" src="https://github.com/user-attachments/assets/20d96573-fade-4093-b7e9-433da9b414e4" />
- |
+| 企管 2B 林宥欣 | 領域專長與微學程規則、抵免試算、介面調整、README、排課學期選擇、自訂學分上限、解析錯誤明細|
+| 企管 2B 廖健崴 | 更新理學院規則產生器、整理物理系畢業學分結構與必修認列邏輯|
 
 各成員的修改紀錄可在 [Commits](https://github.com/steven20070308-art/ncu-grad-check/commits/main) 查看。
