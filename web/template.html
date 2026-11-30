@@ -258,7 +258,8 @@ footer a { color: var(--accent); }
         <p class="hint" id="plan-src"></p>
         <div class="row">
           <label for="plan-term" style="display:flex;gap:6px;align-items:center">排課學期
-            <select id="plan-term" style="width:auto"><option value="1-1">大一上</option><option value="1-2">大一下</option><option value="2-1">大二上</option><option value="2-2">大二下</option><option value="3-1">大三上</option><option value="3-2">大三下</option><option value="4-1">大四上</option><option value="4-2">大四下</option></select></label>
+            <select id="plan-term" style="width:auto"><option value="1-1">大一上</option><option value="1-2">大一下</option><option value="2-1">大二上</option><option value="2-2">大二下</option><option value="3-1">大三上</option><option value="3-2">大三下</option><option value="4-1">大四上</option><option value="4-2">大四下</option></select>
+            <span class="hint" id="plan-term-hint" style="margin:0"></span></label>
           <label for="plan-max" style="display:flex;gap:6px;align-items:center">學分上限
             <input id="plan-max" type="number" min="1" step="1" value="21" inputmode="numeric" style="width:90px" aria-label="每學期排課學分上限"></label>
           <label class="check" for="plan-mn"><input type="checkbox" id="plan-mn">加排全民國防教育（軍訓）</label>
@@ -275,7 +276,7 @@ footer a { color: var(--accent); }
         <div class="grid2" id="plan-out"></div>
         <details>
           <summary>更新開課資料（貼上課程查詢頁）</summary>
-          <p class="hint">在課程查詢系統查好後，整頁複製貼在這裡。可以一次貼好幾頁或好幾個系，會和現有資料合併。</p>
+          <p class="hint">在課程查詢系統查好後，整頁複製貼在這裡。可以一次貼好幾頁或好幾個系，會和現有資料合併。貼上的資料會算在上面目前選的排課學期（上學期或下學期），請先選好學期再貼。</p>
           <textarea id="off-paste" spellcheck="false" style="min-height:90px"></textarea>
           <div class="row"><button id="off-add" type="button" class="ghost">加入開課資料</button></div>
         </details>
@@ -389,6 +390,9 @@ const SAMPLE = /*__SAMPLE_PASTE__*/"";
 const OFFERINGS_TEXT = /*__OFFERINGS__*/[];
 let OFFERINGS = [];
 let OFFERINGS_LABEL = "";
+// 每個班都帶「上/下學期」：內建資料是 115-1（上學期）；使用者貼上的資料算在「貼上當下選的排課學期」。
+// 排課只用跟排課學期同一學期的班，避免下學期排到只在上學期開的課。
+const BUILTIN_SEM = 1;
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -633,10 +637,12 @@ function render() {
     $("remain-unit").textContent = `總學分 ${t.got} / ${t.need}，各項規定都完成`;
   } else if (remain === 0) {
     $("remain").textContent = "還不能畢業";
-    $("remain-unit").textContent = `總學分已達 ${t.need}，但還有 ${gs.unmet.length} 項沒完成，至少還要修 ${gs.min_more} 學分`;
+    // 總學分缺口（=0）與分類要求分開講；只剩「次數」類（如服務學習）時不會出現「還要修 0 學分」
+    $("remain-unit").textContent = `總學分已達 ${t.need}，但還有 ${gs.unmet.length} 項分類要求沒完成` +
+      (gs.min_more > 0 ? `，這些分類至少還要修 ${gs.min_more} 學分` : "（見下方清單）");
   } else {
     $("remain").textContent = `還差 ${gs.min_more}`;
-    $("remain-unit").textContent = gs.min_more > remain ? `學分（總學分還差 ${remain}，但必修缺口更大）` : `學分（畢業需 ${t.need}）`;
+    $("remain-unit").textContent = gs.min_more > remain ? `學分（總學分還差 ${remain}，但各分類要求的缺口更大）` : `學分（畢業需 ${t.need}）`;
   }
   $("unmet").innerHTML = gs.unmet.length
     ? `<div class="chips">${gs.unmet.map((u) => `<span class="chip" style="border-color:var(--bad)">${esc(u.id)} 還差 ${u.gap} ${u.unit}</span>`).join("")}</div>`
@@ -754,6 +760,7 @@ function run() {
   msg.textContent = (text === SAMPLE ? "目前是範例資料（成績為假）。" : "") + parts.join("；") + "。";
   render();
   $("plan-term").value = G.guessNextTerm(state.records);
+  $("plan-term-hint").textContent = "（依成績單自動推估，可自行更改）";
   if (RV_ON) rv.cache.clear();  // 重新檢核時重抓最新評價
   if (OFFERINGS.length) plan();
   refreshReviewPanel();
@@ -790,13 +797,16 @@ function simulate() {
   state.report = { before: G.slimReport(before), main: G.slimReport(after), planned: codes };
 }
 
-function loadOfferings(texts, label) {
-  const map = new Map(OFFERINGS.map((o) => [o.serial, o]));
-  texts.forEach((t) => G.parseOfferings(t).forEach((o) => map.set(o.serial, o)));
+const semName = (s) => (s === 1 ? "上學期" : "下學期");
+const planSemester = () => Number($("plan-term").value.split("-")[1]);
+function loadOfferings(texts, label, sem) {
+  const map = new Map(OFFERINGS.map((o) => [`${o.sem}:${o.serial}`, o]));
+  texts.forEach((t) => G.parseOfferings(t).forEach((o) => { o.sem = sem; map.set(`${sem}:${o.serial}`, o); }));
   OFFERINGS = [...map.values()];
   if (label) OFFERINGS_LABEL = label;
   const depts = [...new Set(OFFERINGS.map((o) => o.code.slice(0, 2)))].join("、");
-  $("plan-src").textContent = `開課資料：${OFFERINGS_LABEL}，共 ${OFFERINGS.length} 個班（課號開頭 ${depts}）。只會從這份資料裡挑課，其他系的課要先加入開課資料。`;
+  const bySem = [1, 2].map((s) => OFFERINGS.filter((o) => o.sem === s).length).map((n, i) => n ? `${semName(i + 1)} ${n} 班` : "").filter(Boolean).join("、");
+  $("plan-src").textContent = `開課資料：${OFFERINGS_LABEL}，共 ${OFFERINGS.length} 個班（${bySem}；課號開頭 ${depts}）。只會從跟排課學期同一學期的資料裡挑課，其他系的課要先加入開課資料。`;
   if (typeof renderStars === "function") renderStars();
 }
 
@@ -845,7 +855,7 @@ function addStarFromInput() {
   plan();
 }
 
-function plan() {
+function plan(useOtherSem) {
   state.lastPlan = null;
   if (!state.records.length) return;
   const [year, semester] = $("plan-term").value.split("-").map(Number);
@@ -854,7 +864,22 @@ function plan() {
     $("plan-out").innerHTML = `<p class="notice bad">請輸入正整數學分上限。</p>`;
     return;
   }
-  const r = G.planNextTerm(state.dept.rules, programsForApplicationTerm(), state.records, OFFERINGS,
+  let offers = OFFERINGS.filter((o) => o.sem === semester);
+  let fallbackNote = "";
+  if (!offers.length) {
+    const other = 3 - semester;
+    if (!useOtherSem || !OFFERINGS.some((o) => o.sem === other)) {
+      $("plan-out").innerHTML = `<div class="notice warn">目前沒有${semName(semester)}的開課資料（內建的是 115-1 ${semName(BUILTIN_SEM)}），為了不排到${semName(semester)}沒開的課，先不排。
+        請在下方「更新開課資料」貼上${semName(semester)}的課程查詢結果。
+        ${OFFERINGS.some((o) => o.sem === other) ? `<div class="row" style="margin-top:8px"><button type="button" class="ghost" id="plan-other">先用${semName(other)}資料試排（僅供參考）</button></div>` : ""}</div>`;
+      const b = $("plan-other");
+      if (b) b.addEventListener("click", () => plan(true));
+      return;
+    }
+    offers = OFFERINGS.filter((o) => o.sem === other);
+    fallbackNote = `<p class="notice warn" style="grid-column:1/-1">以下是用${semName(other)}的開課資料試排，${semName(semester)}實際開的課、時間和老師可能不同，僅供參考。</p>`;
+  }
+  const r = G.planNextTerm(state.dept.rules, programsForApplicationTerm(), state.records, offers,
     { maxCredits, year, semester, selected: selectedPrograms(),
       military: $("plan-mn").checked, favorites: STARS, exemptions: state.exemptions });
   if (!r.chosen.length) {
@@ -864,7 +889,7 @@ function plan() {
   state.lastPlan = { 學期: r.term, 共學分: r.credits, 排完後總學分: r.after.total.got, 畢業需: r.after.total.need,
     課程: r.chosen.map((c) => ({ 課號: c.code, 課名: c.name, 學分: c.credits, 理由: c.why, 時間: c.section.place })) };
   const skipped = r.candidates.filter((c) => c.skipped);
-  $("plan-out").innerHTML = `<div>${timetable(r.chosen)}
+  $("plan-out").innerHTML = `${fallbackNote}<div>${timetable(r.chosen)}
       <p class="hint">${r.term}建議共 ${r.credits} 學分。排完後預計總學分 ${r.before.total.got} → ${r.after.total.got}（畢業需 ${r.after.total.need}）。</p>
       ${r.credits < r.maxCredits ? `<p class="hint">還有 ${r.maxCredits - r.credits} 學分空間：目前的必修與選修缺口都排進去了，剩下可以自由選修有興趣的課。</p>` : ""}
       ${r.later.length ? `<p class="hint">這學期也有開 ${r.later.map(esc).join("、")}，但應修科目表建議之後再修，所以先不排。</p>` : ""}</div>
@@ -1369,8 +1394,8 @@ $("clear").addEventListener("click", () => {
 });
 $("sample").addEventListener("click", () => { $("paste").value = SAMPLE; run(); });
 $("sim-run").addEventListener("click", simulate);
-$("plan-run").addEventListener("click", plan);
-$("plan-mn").addEventListener("change", plan);
+$("plan-run").addEventListener("click", () => plan());
+$("plan-mn").addEventListener("change", () => plan());
 $("star-add").addEventListener("click", addStarFromInput);
 $("star-input").addEventListener("keydown", (e) => { if (e.key === "Enter") addStarFromInput(); });
 document.addEventListener("click", (e) => { const b = e.target.closest("[data-star]"); if (b) toggleStar(b.dataset.star); });
@@ -1392,7 +1417,7 @@ $("progs").addEventListener("click", (e) => {
     run();
   }
 });
-$("plan-term").addEventListener("change", plan);
+$("plan-term").addEventListener("change", () => plan());
 $("plan-max").addEventListener("change", () => {
   const value = Number($("plan-max").value);
   if (Number.isSafeInteger(value) && value >= 1) {
@@ -1402,13 +1427,13 @@ $("plan-max").addEventListener("change", () => {
 });
 $("off-add").addEventListener("click", () => {
   const before = OFFERINGS.length;
-  loadOfferings([$("off-paste").value], "內建資料＋你加入的資料");
+  loadOfferings([$("off-paste").value], "內建資料＋你加入的資料", planSemester());
   const added = OFFERINGS.length - before;
-  $("plan-src").textContent += added ? `（剛加入 ${added} 個班）` : "（沒有讀到新的班，請確認貼上的是課程查詢結果）";
+  $("plan-src").textContent += added ? `（剛加入 ${added} 個班，算在${semName(planSemester())}）` : "（沒有讀到新的班，請確認貼上的是課程查詢結果）";
   $("off-paste").value = "";
   plan();
 });
-loadOfferings(OFFERINGS_TEXT, "115-1 學期（示範用；正式使用時請換成下學期的開課資料）");
+loadOfferings(OFFERINGS_TEXT, "115-1 學期（示範用；正式使用時請換成下學期的開課資料）", BUILTIN_SEM);
 run();
 initAI();
 initReviews();

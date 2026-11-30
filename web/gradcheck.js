@@ -302,8 +302,8 @@
   }
 
   /* 畢業判定：總學分夠「而且」每一項規定都完成，才算達到畢業條件。
-   * min_more 是「至少還要再修幾學分」：總學分缺口與必修缺口取大者
-   * （總學分已超過 128，但必修還沒修，仍然要再修那些必修的學分）。 */
+   * min_more 是「至少還要再修幾學分」：總學分缺口與各分類缺口加總取大者
+   * （總學分已超過 128，但必修、通識或選修規則還沒滿，仍然要再修那些學分）。 */
   function graduationStatus(rep) {
     const unmet = [];
     for (const [g, v] of Object.entries(rep.required))
@@ -317,10 +317,16 @@
       else unmet.push({ id: e.id, gap: e.need_credits - e.got_credits, unit: "學分" });
     });
     const totalGap = Math.max(0, rep.total.need - rep.total.got);
-    const requiredGap = Object.values(rep.required).reduce((s, v) => s + v.need_credits - v.done_credits, 0)
-      + rep.choose.reduce((s, g) => s + 3 * Math.max(0, g.pick - g.got), 0);
+    // 各分類的學分缺口加總（同一門課只會算進一個分類，所以可以相加）：
+    // 必修＋擇修（每門以 3 學分估）＋國文/外文/通識等學分類別＋選修規則；
+    // 選修只規定門數時，每門至少以 1 學分計，確保這是「至少」的下限。
+    const categoryGap = Object.values(rep.required).reduce((s, v) => s + v.need_credits - v.done_credits, 0)
+      + rep.choose.reduce((s, g) => s + 3 * Math.max(0, g.pick - g.got), 0)
+      + rep.buckets.reduce((s, b) => s + Math.max(0, b.need - b.got), 0)
+      + rep.electives.reduce((s, e) => s + (e.done ? 0 : Math.max(Math.max(0, (e.need_credits || 0) - e.got_credits),
+                                                                  Math.max(0, (e.need_courses || 0) - e.got_courses))), 0);
     return { graduated: totalGap === 0 && unmet.length === 0, total_gap: totalGap,
-             min_more: Math.max(totalGap, requiredGap), unmet };
+             min_more: Math.max(totalGap, categoryGap), category_gap: categoryGap, unmet };
   }
 
   // AI 只拿到摘要，不拿原始成績
@@ -582,13 +588,17 @@
       term: `大${year}${semester === 1 ? "上" : "下"}`, later: laterCodes };
   }
 
-  // 依成績單上的學期數，推估下一個規劃學期（每學年兩學期）
+  // 推估下一個規劃學期：以成績單上最早的學年當入學年、最晚的學期往後推一學期。
+  // 中間缺幾學期（只貼了部分成績）也不影響；只貼了最近一學期時會偏早，所以畫面上標示「自動推估」讓使用者自己改。
   function guessNextTerm(transcript) {
-    const terms = new Set(transcript.map((r) => r.term).filter((t) => /^\d+-[12]$/.test(t)));
-    const count = terms.size;
-    const year = Math.min(4, Math.floor(count / 2) + 1);
-    const semester = count < 8 ? count % 2 + 1 : 2;
-    return `${year}-${semester}`;
+    const terms = [...new Set(transcript.map((r) => r.term).filter((t) => /^\d+-[12]$/.test(t)))]
+      .map((t) => t.split("-").map(Number));
+    if (!terms.length) return "1-1";
+    const first = Math.min(...terms.map(([y]) => y));
+    const [ly, ls] = terms.reduce((a, b) => (b[0] * 2 + b[1] > a[0] * 2 + a[1] ? b : a));
+    const idx = (ly - first) * 2 + ls;  // 已經到第幾個學期（1 = 大一上）
+    if (idx >= 8) return "4-2";
+    return `${Math.floor(idx / 2) + 1}-${idx % 2 + 1}`;
   }
 
   const api = { guessNextYear: (transcript) => Number(guessNextTerm(transcript).split("-")[0]), guessNextTerm,

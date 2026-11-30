@@ -264,10 +264,17 @@ def graduation_status(rep):
         else:
             unmet.append({"id": e["id"], "gap": e["need_credits"] - e["got_credits"], "unit": "學分"})
     total_gap = max(0, rep["total"]["need"] - rep["total"]["got"])
-    required_gap = (sum(v["need_credits"] - v["done_credits"] for v in rep["required"].values())
-                    + sum(3 * max(0, g["pick"] - g["got"]) for g in rep["choose"]))
+    # 各分類的學分缺口加總（同一門課只會算進一個分類，所以可以相加）：
+    # 必修＋擇修（每門以 3 學分估）＋國文/外文/通識等學分類別＋選修規則；
+    # 選修只規定門數時，每門至少以 1 學分計，確保這是「至少」的下限。
+    category_gap = (sum(v["need_credits"] - v["done_credits"] for v in rep["required"].values())
+                    + sum(3 * max(0, g["pick"] - g["got"]) for g in rep["choose"])
+                    + sum(max(0, b["need"] - b["got"]) for b in rep["buckets"])
+                    + sum(0 if e["done"] else max(max(0, (e["need_credits"] or 0) - e["got_credits"]),
+                                                  max(0, (e["need_courses"] or 0) - e["got_courses"]))
+                          for e in rep["electives"]))
     return {"graduated": total_gap == 0 and not unmet, "total_gap": total_gap,
-            "min_more": max(total_gap, required_gap), "unmet": unmet}
+            "min_more": max(total_gap, category_gap), "category_gap": category_gap, "unmet": unmet}
 
 
 def print_report(rules, rep):
@@ -279,7 +286,8 @@ def print_report(rules, rep):
         print("✓ 已達畢業條件\n")
     else:
         items = "、".join(f"{u['id']}還差{u['gap']}{u['unit']}" for u in gs["unmet"])
-        print(f"✗ 尚未達畢業條件：至少還要修 {gs['min_more']} 學分" + (f"；未完成：{items}" if items else "") + "\n")
+        print("✗ 尚未達畢業條件：" + (f"至少還要修 {gs['min_more']} 學分" if gs["min_more"] > 0 else "總學分已達，但分類要求未完成")
+              + (f"；未完成：{items}" if items else "") + "\n")
     for group, g in rep["required"].items():
         print(f"【{group}】{g['done_credits']} / {g['need_credits']}")
         for c in g["todo"]:

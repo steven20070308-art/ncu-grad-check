@@ -147,5 +147,27 @@ eq("重修：保留最高分", G.countedRecords([retake[1], { ...retake[1], grad
 eq("修課中＋已及格：試算也只算一次", G.check(ba, [retake[1], { ...retake[1], grade: "未到" }], programs, true).total.got, 3);
 eq("重複課號提示", G.duplicateCodes(dup, false), { BA5040: 2 });
 
+// 總學分已達但分類要求未完成（測試者回報：會顯示「至少還要修 0 學分」）
+const credOnly = Array.from({ length: 45 }, (_, i) => ({ term: "t", code: "ZZ" + (1000 + i), name: "x", attr: "選修", credits: 3, grade: "80" }));
+const gOnly = G.check(ba, credOnly, programs, false).graduation;
+eq("總學分已達：不算畢業", [gOnly.graduated, gOnly.total_gap], [false, 0]);
+const bucketGap = gOnly.unmet.filter((u) => u.unit === "學分").reduce((s, u) => s + u.gap, 0);
+eq("總學分已達：min_more 至少涵蓋各分類學分缺口", gOnly.min_more >= bucketGap && gOnly.min_more > 0, true);
+eq("總學分已達：Python 結果相同", JSON.parse(execFileSync("python3", ["-c",
+  "import json,sys,engine;d=json.load(sys.stdin);g=engine.check(d['r'],d['t'],d['p'],False)['graduation'];print(json.dumps([g['min_more'],g['category_gap']]))"],
+  { input: JSON.stringify({ r: ba, t: credOnly, p: programs }) }).toString()), [gOnly.min_more, gOnly.category_gap]);
+// 不變式：只要有「學分」或「門」類未完成，min_more 一定 > 0；「學分」類缺口加總 ≤ min_more
+for (const id of DEPTS) {
+  const rules = JSON.parse(fs.readFileSync(`rules/${id}.json`, "utf8"));
+  let bad = 0;
+  for (const t of cases[id]) for (const proj of [false, true]) {
+    const g = G.check(rules, t, programs, proj, ALL).graduation;
+    const cred = g.unmet.filter((u) => u.unit === "學分").reduce((s, u) => s + u.gap, 0);
+    const needMore = g.unmet.some((u) => u.unit === "學分" || u.unit === "門");
+    if ((needMore && g.min_more <= 0) || g.min_more < cred || g.min_more < g.total_gap) bad++;
+  }
+  eq(`${id}：min_more 不會低估分類缺口`, bad, 0);
+}
+
 console.log(fail ? `✗ ${fail} / ${total} 項不一致` : `✓ ${total} 項全部一致：${DEPTS.length} 個科系 × 60 份隨機成績單 × 2 種模式，加上解析與稽核`);
 process.exit(fail ? 1 : 0);
