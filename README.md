@@ -140,7 +140,19 @@ node worker/test_reviews.mjs
 
 推送到 GitHub 後，GitHub Pages 會自動更新網站。選用的 AI 中繼站部署步驟見 [`worker/README.md`](worker/README.md)。
 
-`.env` 已列入 `.gitignore`，請勿將 API 金鑰提交到 GitHub。Python CLI 預設使用 `rules/ba_114.json`；其他科系可用 `--rules` 指定規則檔。更多 AI 連線設定請參考 [`.env.example`](.env.example)。
+`.env` 已列入 `.gitignore`，請勿將 API 金鑰提交到 GitHub。
+
+### 機敏資訊處理
+
+| 項目 | 放在哪裡 | 是否在 GitHub |
+|---|---|---|
+| Gemini API 金鑰（中繼站） | Cloudflare Worker 加密變數（Secret） | 否 |
+| 評價系統雜湊與加密用的 `REVIEW_SALT` | Cloudflare Worker 加密變數（Secret） | 否 |
+| Python CLI 的 AI 金鑰 | 本機 `.env`（已列入 `.gitignore`） | 否 |
+| 使用者自備的 Gemini 金鑰 | 使用者自己的瀏覽器 `localStorage` | 否 |
+| Firebase 網頁設定（`FIREBASE_CONFIG` 裡的 `apiKey`） | `web/template.html` | 是，屬公開識別碼 |
+
+Firebase 的 `apiKey` 只用來識別是哪個 Firebase 專案，不是密碼，Google 官方說明它本來就會出現在前端網頁中。真正的權限控管在伺服器端：Firebase 只允許本網站網域登入；評價 Worker 會驗證 Google 簽發的登入憑證，並只接受 `@g.ncu.edu.tw` 帳號。Python CLI 預設使用 `rules/ba_114.json`；其他科系可用 `--rules` 指定規則檔。更多 AI 連線設定請參考 [`.env.example`](.env.example)。
 
 ## 操作流程
 

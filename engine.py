@@ -29,6 +29,7 @@ def passed(record, project=None):
 
 
 def _score(record):
+    """把成績轉成數字，用來在重修時挑出最高分那次；文字成績（通過、停修…）回傳 -1。"""
     try:
         return float(str(record.get("grade", "")).strip())
     except ValueError:
@@ -72,10 +73,12 @@ def matches(record, rule):
 
 
 def _sum(rs):
+    """一組修課紀錄的學分合計。"""
     return sum(r["credits"] for r in rs)
 
 
 def _has_prefix(code, prefixes):
+    """課號是否以任一指定開頭（例：BA、IM）；prefixes 為空時一律回傳 False。"""
     return any(code.startswith(p) for p in prefixes or [])
 
 
@@ -116,6 +119,11 @@ def check_program(program, transcript, project=None, dept_rules=None):
 
 
 def _program_set(programs, names, core_only, exclude):
+    """取出指定學程的所有課號，供「學程課可抵選修」類規則使用。
+
+    core_only=True 時只取學程的必修／必選（略過學程自己的「選修」群組）；
+    exclude 是要排除的課號開頭，例如本系課號不重複算進外系學程。
+    """
     s = set()
     for n in names:
         for g in programs.get(n, {}).get("groups", []):
@@ -126,6 +134,17 @@ def _program_set(programs, names, core_only, exclude):
 
 
 def check(rules, transcript, programs=None, project=None, selected=()):
+    """依某一系的規則檔檢核一份成績單，回傳完整的檢核報告（dict）。
+
+    rules      ：rules/<系>_<學年>.json 讀進來的規則
+    transcript ：修課紀錄清單，每筆含 code、name、attr、credits、grade
+    programs   ：學分學程／微學程規則（rules/programs_*.json）
+    project    ：True 時把修課中的課當作會及格，用來試算本學期結束後的狀態
+    selected   ：使用者勾選要檢核的學程代碼
+
+    每門課只會被認列進「一個」分類（用 used / elect_used 記錄），
+    所以各分類學分加總不會重複，graduation_status 才能把缺口相加。
+    """
     project = PROJECT if project is None else project
     programs = programs or {}
     records = counted_records(transcript, project)
@@ -225,10 +244,12 @@ def check(rules, transcript, programs=None, project=None, selected=()):
         rep["caps"].append({"id": cap["id"], "got": credits, "max": cap["max"], "counted": counted,
                             "note": cap.get("note")})
 
+    # 7. 沒被任何分類認列的課，算自由選修；總學分扣掉超過認列上限的部分與不計學分的進修英文
     free = [r for r in records if r["code"] not in used and r["code"] not in elect_used and r["credits"] > 0]
     rep["free_elective_credits"] = _sum(free)
     rep["total"] = {"got": _sum([r for r in records if "進修英文" not in r["name"]]) - bucket_excess - cap_excess,
                     "need": rules["min_total_credits"]}
+    # 試算模式下另外算一次「只看已取得」的總學分，讓畫面與 AI 能把已取得和修課中分開講
     rep["earned"] = check(rules, transcript, programs, False, ())["total"]["got"] if project else rep["total"]["got"]
     rep["ongoing"] = rep["total"]["got"] - rep["earned"]
     passed_codes = {r["code"] for r in records}  # 之後重修及格的課，不再列為不及格
@@ -278,6 +299,7 @@ def graduation_status(rep):
 
 
 def print_report(rules, rep):
+    """在終端機印出檢核報告（Python CLI 用；網頁版畫面在 web/template.html）。"""
     print(f"=== {rules['dept']} {rules['entry_year']} 學年度入學 畢業學分檢核 ===\n")
     t = rep["total"]
     print(f"總學分：{t['got']} / {t['need']}（已取得 {rep['earned']}、修課中 {rep['ongoing']}）")
@@ -318,6 +340,7 @@ def print_report(rules, rep):
 
 
 def print_programs(rep, questions):
+    """印出使用者勾選的學分學程進度；questions 是需要向系辦確認的事項。"""
     print("\n=== 學分學程 ===")
     for r in rep["programs"].values():
         mark = "✓ 已修畢" if r["done"] else f"還差 {max(0, r['need'] - r['credits'])} 學分"

@@ -96,7 +96,14 @@ class AIUnavailable(Exception):
     """AI 服務暫時無法使用（重試後仍失敗）。"""
 
 
+# ---------- 4. 解釋：呼叫 AI ----------
 def llm_chat(messages, mock=False):
+    """呼叫 AI 服務並回傳文字回答。
+
+    沒有設定 .env 或指定 --mock 時改用離線模擬。主模型失敗會重試一次，
+    再依序改用 LLM_FALLBACK_MODEL 的備援模型；全部失敗時丟出 AIUnavailable，
+    由 run() 改用程式產生的結果（降級），不讓整個流程中斷。
+    """
     base, key, model = (os.getenv("LLM_BASE_URL"), os.getenv("LLM_API_KEY"), os.getenv("LLM_MODEL"))
     if mock or not (base and key and model):
         return mock_llm(messages)
@@ -133,6 +140,7 @@ def llm_chat(messages, mock=False):
 
 
 def _call(base, key, model, messages):
+    """送出一次 OpenAI 相容格式的 /chat/completions 請求；金鑰只放在標頭，不會被印出。"""
     req = urllib.request.Request(
         base.rstrip("/") + "/chat/completions",
         data=json.dumps({"model": model, "messages": messages, "temperature": 0.2}).encode(),
@@ -204,6 +212,7 @@ def run_engine(records, rules, programs, project=True, selected=()):
 
 
 def find_course_codes(question):
+    """從學生的問題裡找出課號（例：BA5040、MAT1234），有課號就走「試算」路線。"""
     return re.findall(r"\b((?:[A-Z]{2}[A-Z0-9]\d{3}|[A-Z]{3}\d{4}))\b", question.upper())
 
 
@@ -235,6 +244,7 @@ SYSTEM_PROMPT = """你是中央大學的畢業學分顧問。
 
 
 def explain(question, report, mock=False):
+    """把學生問題與檢核報告交給 AI；SYSTEM_PROMPT 規定 AI 只能引用報告裡的數字。"""
     messages = [{"role": "system", "content": SYSTEM_PROMPT},
                 {"role": "user", "content": f"學生問題：{question}\n【檢核報告】{json.dumps(report, ensure_ascii=False)}"}]
     return llm_chat(messages, mock)
@@ -242,6 +252,7 @@ def explain(question, report, mock=False):
 
 # ---------- 5. 稽核 ----------
 def numbers_in(obj):
+    """遞迴取出報告（dict / list / 字串）中出現過的所有整數，作為稽核的「允許清單」。"""
     found = set()
     if isinstance(obj, dict):
         for v in obj.values():
@@ -269,6 +280,7 @@ def audit(answer, report, question):
 
 # ---------- 主流程 ----------
 def run(paste_text, question, rules, programs, mock=False, selected=()):
+    """Agent 主流程：解析 → 路由 → 計算 → 解釋 → 稽核，回傳回答、報告與稽核結果。"""
     records, problems = parse_transcript(paste_text)
     result = {"parsed_courses": len(records), "parse_problems": problems}
 
