@@ -399,37 +399,72 @@
     const starts = [];
     lines.forEach((l, i) => { if (/^\d{5}$/.test(l.trim())) starts.push(i); });
     const out = [];
+    const courseCode = "(?:[A-Z]{2}[A-Z0-9]\\d{3}|[A-Z]{3}\\d{4})";
+    const slotsFrom = (place) => {
+      const slots = [];
+      const englishDays = { mon: "一", tue: "二", wed: "三", thu: "四", fri: "五", sat: "六", sun: "日" };
+      const re = /([一二三四五六日]|Mon|Tue|Wed|Thu|Fri|Sat|Sun)([0-9ZABC]+)\//gi;
+      let m;
+      while ((m = re.exec(place))) {
+        const day = englishDays[m[1].slice(0, 3).toLowerCase()] || m[1];
+        for (const p of m[2]) slots.push(day + p);
+      }
+      return slots;
+    };
     starts.forEach((st, k) => {
       const chunk = lines.slice(st + 1, k + 1 < starts.length ? starts[k + 1] : lines.length);
-      const head = (chunk[0] || "").match(/^((?:[A-Z]{2}[A-Z0-9]\d{3}|[A-Z]{3}\d{4}))-(\S+)\t(.+)$/);
-      if (!head) return;
-      // 學分那一行以「數字+Tab」開頭；上課時間可能跨好幾行，直到「必修/選修 + 全/半」那一行為止。
-      // 暑期密集課沒有上課時間，學分與選修別會擠在同一行（例：3\t\t必修\t半）。
-      const ci = chunk.findIndex((l) => /^\d+\t/.test(l));
+      const head = (chunk[0] || "").match(new RegExp(`^(${courseCode})-(\\S+)\\t(.+)$`));
+      if (head) {
+        // 115-1 舊資料與直接貼上的課程頁：欄位以 Tab 分隔。
+        const ci = chunk.findIndex((l) => /^\d+\t/.test(l));
+        if (ci < 0) return;
+        let ti = chunk.findIndex((l, i) => i >= ci && /(?:^|\t)(必修|選修)\t(全|半)\t/.test(l));
+        if (ti < 0) ti = chunk.length - 1;
+        const block = chunk.slice(ci, ti + 1).join("\n");
+        const credits = block.match(/^(\d+)\t/)[1];
+        const typeM = block.match(/(?:^|\t|\n)(必修|選修)\t(全|半)\t/);
+        const place = block.replace(/^\d+\t/, "").replace(/(?:^|\t|\n)(必修|選修)\t(全|半)\t[\s\S]*$/, "").replace(/\n/g, " ").trim();
+        const tagLine = chunk.slice(1, ci).find((l) => l.includes("[")) || "";
+        out.push({
+          serial: lines[st].trim(), code: head[1], section: head[2],
+          name: head[3].replace(/\s*\[已停開\]\s*/, "").trim(),
+          canceled: head[3].includes("已停開"),
+          credits: parseInt(credits, 10), slots: slotsFrom(place), place: place || "時間未定（密集或暑期課程）",
+          type: typeM ? typeM[1] : "",
+          teachers: chunk.slice(1, ci).flatMap((l) => l.split("\t")).map((x) => x.trim())
+            .filter((x) => /^[\u3400-\u9fff]{2,4}$/.test(x) && !/上課|授課|停開|選課|合班/.test(x)),
+          gradOnly: false,
+          noFirstRound: tagLine.includes("不開放初選"),
+          english: tagLine.includes("授課語言:英語"),
+          note: chunk.slice(2, ci).filter((l) => !l.includes("[") && /[，。]|合班|密碼卡|筆電/.test(l)).join(" ").trim(),
+        });
+        return;
+      }
+
+      // 歸檔的 115-2 查詢頁：課號、課名、教師、學分、時間及類別各自分行。
+      const plainHead = (chunk[0] || "").trim().match(new RegExp(`^(${courseCode})-(\\S+)$`));
+      if (!plainHead || !chunk[1]?.trim()) return;
+      const name = chunk[1].trim();
+      const ci = chunk.findIndex((l, i) => i >= 2 && /^\d+$/.test(l.trim()));
       if (ci < 0) return;
-      let ti = chunk.findIndex((l, i) => i >= ci && /(?:^|\t)(必修|選修)\t(全|半)\t/.test(l));
-      if (ti < 0) ti = chunk.length - 1;
-      const block = chunk.slice(ci, ti + 1).join("\n");
-      const credits = block.match(/^(\d+)\t/)[1];
-      const typeM = block.match(/(?:^|\t|\n)(必修|選修)\t(全|半)\t/);
-      const place = block.replace(/^\d+\t/, "").replace(/(?:^|\t|\n)(必修|選修)\t(全|半)\t[\s\S]*$/, "").replace(/\n/g, " ").trim();
-      const slots = [];
-      const re = /([一二三四五六日])([0-9ZABC]+)\//g;
-      let m;
-      while ((m = re.exec(place))) for (const p of m[2]) slots.push(m[1] + p);
-      const tagLine = chunk.slice(1, ci).find((l) => l.includes("[")) || "";
+      const ti = chunk.findIndex((l, i) => i > ci && /^(必修|選修)$/.test(l.trim()));
+      if (ti < 0) return;
+      const credits = Number(chunk[ci].trim());
+      if (!Number.isFinite(credits)) return;
+      const place = chunk.slice(ci + 1, ti).map((l) => l.trim()).filter(Boolean).join(" ");
+      const noteLines = chunk.slice(2, ci);
       out.push({
-        serial: lines[st].trim(), code: head[1], section: head[2],
-        name: head[3].replace(/\s*\[已停開\]\s*/, "").trim(),
-        canceled: head[3].includes("已停開"),
-        credits: parseInt(credits, 10), slots, place: place || "時間未定（密集或暑期課程）",
-        type: typeM ? typeM[1] : "",
-        teachers: chunk.slice(1, ci).flatMap((l) => l.split("\t")).map((x) => x.trim())
-          .filter((x) => /^[\u3400-\u9fff]{2,4}$/.test(x) && !/上課|授課|停開|選課|合班/.test(x)),  // 教師姓名：2-4 個中文字
+        serial: lines[st].trim(), code: plainHead[1], section: plainHead[2],
+        name: name.replace(/\s*\[已停開\]\s*/, "").trim(),
+        canceled: name.includes("已停開") || noteLines.some((l) => l.includes("已停開")),
+        credits, slots: slotsFrom(place), place: place || "時間未定（密集或暑期課程）",
+        type: chunk[ti].trim(),
+        teachers: noteLines.flatMap((l) => l.split("\t")).map((x) => x.trim())
+          .filter((x) => /^[\u3400-\u9fff]{2,4}$/.test(x) && !/上課|授課|停開|選課|合班/.test(x)),
         gradOnly: false,
-        noFirstRound: tagLine.includes("不開放初選"),
-        english: tagLine.includes("授課語言:英語"),
-        note: chunk.slice(2, ci).filter((l) => !l.includes("[") && /[，。]|合班|密碼卡|筆電/.test(l)).join(" ").trim(),
+        noFirstRound: noteLines.some((l) => l.includes("不開放初選")),
+        english: noteLines.some((l) => l.includes("授課語言:英語") || l.includes("授課語言：英語")),
+        note: noteLines.filter((l) => !l.includes("[") && /[，。]|合班|密碼卡|筆電/.test(l)).join(" ").trim(),
       });
     });
     return out;
