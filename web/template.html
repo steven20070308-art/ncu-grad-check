@@ -392,12 +392,11 @@ const selectedPrograms = () => selectedTracks()
   .concat([...document.querySelectorAll("#expertises input:checked")].map((x) => `EX:${x.value}`))
   .concat([...document.querySelectorAll("#microprograms input:checked")].map((x) => `MICRO:${x.value}`));
 const SAMPLE = /*__SAMPLE_PASTE__*/"";
-const OFFERINGS_TEXT = /*__OFFERINGS__*/[];
+const OFFERINGS_TEXT_115_1 = /*__OFFERINGS_115_1__*/[];
+const OFFERINGS_TEXT_115_2 = /*__OFFERINGS_115_2__*/[];
 let OFFERINGS = [];
 let OFFERINGS_LABEL = "";
-// 每個班都帶「上/下學期」：內建資料是 115-1（上學期）；使用者貼上的資料算在「貼上當下選的排課學期」。
-// 排課只用跟排課學期同一學期的班，避免下學期排到只在上學期開的課。
-const BUILTIN_SEM = 1;
+// 內建資料依 115-1（上學期）與 115-2（下學期）分開載入；使用者貼上的資料算在貼上當下選的學期。
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -809,9 +808,8 @@ function loadOfferings(texts, label, sem) {
   texts.forEach((t) => G.parseOfferings(t).forEach((o) => { o.sem = sem; map.set(`${sem}:${o.serial}`, o); }));
   OFFERINGS = [...map.values()];
   if (label) OFFERINGS_LABEL = label;
-  const depts = [...new Set(OFFERINGS.map((o) => o.code.slice(0, 2)))].join("、");
   const bySem = [1, 2].map((s) => OFFERINGS.filter((o) => o.sem === s).length).map((n, i) => n ? `${semName(i + 1)} ${n} 班` : "").filter(Boolean).join("、");
-  $("plan-src").textContent = `開課資料：${OFFERINGS_LABEL}，共 ${OFFERINGS.length} 個班（${bySem}；課號開頭 ${depts}）。只會從跟排課學期同一學期的資料裡挑課，其他系的課要先加入開課資料。`;
+  $("plan-src").textContent = `開課資料：${OFFERINGS_LABEL}，共 ${OFFERINGS.length} 個班（${bySem}）。只會從跟排課學期同一學期的資料裡挑課，其他系的課要先加入開課資料。`;
   if (typeof renderStars === "function") renderStars();
 }
 
@@ -874,7 +872,7 @@ function plan(useOtherSem) {
   if (!offers.length) {
     const other = 3 - semester;
     if (!useOtherSem || !OFFERINGS.some((o) => o.sem === other)) {
-      $("plan-out").innerHTML = `<div class="notice warn">目前沒有${semName(semester)}的開課資料（內建的是 115-1 ${semName(BUILTIN_SEM)}），為了不排到${semName(semester)}沒開的課，先不排。
+      $("plan-out").innerHTML = `<div class="notice warn">目前沒有${semName(semester)}的開課資料（內建資料：${esc(OFFERINGS_LABEL)}），為了不排到${semName(semester)}沒開的課，先不排。
         請在下方「更新開課資料」貼上${semName(semester)}的課程查詢結果。
         ${OFFERINGS.some((o) => o.sem === other) ? `<div class="row" style="margin-top:8px"><button type="button" class="ghost" id="plan-other">先用${semName(other)}資料試排（僅供參考）</button></div>` : ""}</div>`;
       const b = $("plan-other");
@@ -1438,7 +1436,9 @@ $("off-add").addEventListener("click", () => {
   $("off-paste").value = "";
   plan();
 });
-loadOfferings(OFFERINGS_TEXT, "115-1 學期（示範用；正式使用時請換成下學期的開課資料）", BUILTIN_SEM);
+const BUILTIN_OFFERINGS_LABEL = "115-1 上學期與 115-2 下學期資料";
+loadOfferings(OFFERINGS_TEXT_115_1, BUILTIN_OFFERINGS_LABEL, 1);
+loadOfferings(OFFERINGS_TEXT_115_2, BUILTIN_OFFERINGS_LABEL, 2);
 run();
 initAI();
 initReviews();
