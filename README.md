@@ -208,8 +208,8 @@ Firebase 的 `apiKey` 只用來識別是哪個 Firebase 專案，不是密碼，
 
 ## 相關文件
 
-- 提案簡報（Microsoft × NCU AI 創新應用主題挑戰賽）：[待上傳 PDF]
-- AI 協作歷程報告：[待上傳 PDF]
+- Demo 影片：[youtu.be/SRtvwqB5XEg](https://youtu.be/SRtvwqB5XEg)（約 3 分鐘，含字幕；示範用成績為隨機產生）
+- 提案簡報（Microsoft × NCU AI 創新應用主題挑戰賽）、AI 協作歷程報告、期末發表簡報：PDF 已繳交至課程作業區
 
 ## 作者與分工
 
