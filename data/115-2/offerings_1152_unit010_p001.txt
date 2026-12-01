@@ -1,0 +1,272 @@
+NCU Course Offerings
+Semester: 1152
+Unit: 遙測科技碩士學位學程
+DeptKey: 1152:1-0202-0
+Page: 1
+Source: https://cis.ncu.edu.tw/Course/main/query/byYears?do=showList&deptKey=1152:1-0202-0&semester=1152
+Retrieved: 2026-12-01
+
+English |
+Site Map |
+使用手冊 |
+1152 |
+線上人數: 61 |
+[ 非選課階段 ]
+相關資訊
+課程查詢
+登入系統
+Home >
+新選課登記系統
+> 課程查詢
+> 依年份查詢
+依年份查詢
+搜尋結果：1152 | 遙測科技碩士學位學程(Master of Science Program in Remote Sensing Science and Technology)
+流水號
+課號-班別
+課程名稱/備註
+授課教師
+學分
+時間/教室
+選修別
+全/半
+人數限制
+分發條件
+課程綱要
+02001
+RS5008-*
+數位地形與城市模型
+Digital Terrain and City Modeling
+與CI5008合班上課
+[不開放初選]
+蔡富安
+3
+Tue56/R3-114
+Wed6/R3-114
+選修
+半
+無
+分發條件
+課程綱要
+02002
+RS5020-*
+雷達遙測實務
+Applications of Radar Remote Sensing
+本課程部分時數提前於1/11-1/15期間密集授課，實際上課時間，將以第一次上課授課教師宣布為準
+[不開放初選]
+張午龍
+曾國欣
+3
+Sat567/R2-115
+選修
+半
+25
+分發條件
+課程綱要
+02003
+RS5032-*
+冰雪圈遙測
+Cryospheric Remote Sensing
+[不開放初選]
+鄭懷傑
+3
+Fri234/R3-110
+選修
+半
+無
+分發條件
+課程綱要
+02004
+RS5036-*
+海氣資料處理與科學繪圖
+Ocean and Atmospheric Data Processing and Scientific Visualization
+[不開放初選]
+許伯駿
+3
+Mon234/R2-115
+選修
+半
+無
+分發條件
+課程綱要
+02005
+RS5038-*
+海洋與氣候變遷
+Ocean and Climate Change
+[不開放初選]
+許伯駿
+3
+Mon567/R2-115
+選修
+半
+無
+分發條件
+課程綱要
+02006
+RS5041-*
+沈積盆地與地體構造
+Tectonics of Sedimentary Basins
+與GP5041合班授課
+[不開放初選]
+張中白
+3
+Mon678/R3-110
+選修
+半
+無
+分發條件
+課程綱要
+02007
+RS5044-*
+數位影像與社會變遷
+Digital Image and Social Change
+與SL5007合班授課
+[不開放初選]
+劉說安
+3
+Mon678/R2-203
+選修
+半
+無
+分發條件
+課程綱要
+02008
+RS5046-*
+環境資料科學
+Environmental data science
+與GP5024合班授課，建議具備統計學與至少一種程式語言的基礎知識
+[不開放初選]
+鄭懷傑
+3
+Tue34Z/S-114
+選修
+半
+無
+分發條件
+課程綱要
+02009
+RS5082-*
+空間資訊平差計算
+Adjustment Computations for Spatial Information
+與CI5046合班授課
+[不開放初選]
+黃春嘉
+3
+Wed678/R2-203
+選修
+半
+無
+分發條件
+課程綱要
+02010
+RS6002-*
+書報討論
+Seminar
+與RS6004合班上課
+[不開放初選]
+許伯駿
+1
+Thu34/R2-116
+必修
+半
+無
+分發條件
+課程綱要
+02011
+RS6004-*
+書報討論
+Seminar
+與RS6002合班上課
+[不開放初選]
+鄭懷傑
+1
+Thu34/R2-116
+必修
+半
+無
+分發條件
+課程綱要
+02012
+RS6035-*
+資料收集、分析與應用
+Data Collection, Analyses & Applications
+與SS6035合班授課
+[不開放初選]
+蔡龍治
+3
+Thu678/R2-203
+選修
+半
+無
+分發條件
+課程綱要
+02013
+RS7033-*
+合成孔徑雷達
+Synthetic Aperture Radar
+[不開放初選]
+任玄
+3
+Tue678/R2-203
+選修
+半
+無
+分發條件
+課程綱要
+02014
+RS7036-*
+氣膠遙測
+Aerosol Remote Sensing
+與SS7036合班授課
+[不開放初選]
+林唐煌
+3
+Wed678/R3-110
+選修
+半
+無
+分發條件
+課程綱要
+02015
+RS7078-*
+空間資訊分析及應用
+Spatial Data Analysis and Applications
+與CI7078合班上課
+[不開放初選]
+姜壽浩
+3
+Mon56/R3-114
+FriZ/R3-114
+選修
+半
+無
+分發條件
+課程綱要
+02016
+RS7119-*
+雲端地理資訊系統
+Cloud-based Geographic Information System
+與CI7119合班上課
+[不開放初選]
+黃智遠
+3
+Thu89/R3-114
+Fri2/R3-114
+選修
+半
+無
+分發條件
+課程綱要
+02017
+RS9998-*
+研究實習
+Research Training
+實際上課時間依指導教授規定
+[不開放初選]
+0
+Sat1/*-***
+選修
+半
+無
+分發條件
+課程綱要
+地址: (32001)桃園縣中壢市五權里2鄰中大路300號 電話: 03-4227151 版權所有: 國立中央大學

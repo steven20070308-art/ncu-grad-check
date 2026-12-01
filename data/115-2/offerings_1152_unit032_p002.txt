@@ -1,0 +1,543 @@
+NCU Course Offerings
+Semester: 1152
+Unit: 機械工程學系
+DeptKey: 1152:1-3003-0
+Page: 2
+Source: https://cis.ncu.edu.tw/Course/main/query/byYears?do=showList&deptKey=1152:1-3003-0&semester=1152
+Retrieved: 2026-12-01
+
+English |
+Site Map |
+使用手冊 |
+1152 |
+線上人數: 62 |
+[ 非選課階段 ]
+相關資訊
+課程查詢
+登入系統
+Home >
+新選課登記系統
+> 課程查詢
+> 依年份查詢
+依年份查詢
+搜尋結果：1152 | 機械工程學系(Department of Mechanical Engineering)
+« 1 , 2 »
+流水號
+課號-班別
+課程名稱/備註
+授課教師
+學分
+時間/教室
+選修別
+全/半
+人數限制
+分發條件
+課程綱要
+33051
+ME5049-*
+高等熱傳
+Advanced Heat Transfer
+大學部六大專長領域課程
+[不開放初選]
+鍾志昂
+3
+Thu678/E2-410
+選修
+半
+60
+分發條件
+課程綱要
+33052
+ME5065-*
+微機電系統
+Microelectromechanical Systems
+[不開放初選]
+曹嘉文
+3
+Fri234/E2-129
+選修
+半
+50
+分發條件
+課程綱要
+33053
+ME5080-*
+機器動力學
+Dynamics of Machinery
+[不開放初選]
+吳育仁
+3
+Wed234/E2-308
+選修
+半
+50
+分發條件
+課程綱要
+33054
+ME5089-*
+離散元素法
+Discrete Element Method
+[不開放初選]
+鍾雲吉
+3
+Wed5/E4-153
+Thu34/E4-153
+選修
+半
+60
+分發條件
+課程綱要
+33055
+ME5090-*
+矽晶材料及其應用
+Silicon Materials and Applications
+[不開放初選]
+李天錫
+3
+Mon34Z/E2-306
+選修
+半
+25
+分發條件
+課程綱要
+33056
+ME5206-*
+智慧製造實作與專題(II)
+Intelligent manufacturing in practice
+[不開放初選]
+崔海平
+3
+Fri234Z/E2-221
+選修
+半
+32
+分發條件
+課程綱要
+33057
+ME5207-*
+半導體與微奈米設備及製程整合
+IC Semiconductor and Micro-Nano system: Equipment and Process Integration
+不使用密碼卡，須先修普通化學、普通物理、材料科學
+[不開放初選]
+蘇清源
+3
+Thu567/E2-129
+選修
+半
+60
+分發條件
+課程綱要
+33058
+ME5210-*
+生成式AI與視覺於機器人應用
+Generative AI and Vision in Robotics
+[不開放初選]
+陳翔傑
+林智揚
+李朱育
+3
+Tue789/E4-452
+選修
+半
+30
+分發條件
+課程綱要
+33059
+ME5302-*
+人工智慧
+Artificial Intelligence
+與SD5012合班授課
+[不開放初選]
+林苑婷
+3
+Wed678/E4-153
+選修
+半
+50
+分發條件
+課程綱要
+33060
+ME6036-*
+最佳化設計
+Optimal Design
+[不開放初選]
+林錦德
+3
+Mon567/E2-220
+選修
+半
+無
+分發條件
+課程綱要
+33061
+ME6049-*
+金屬疲勞
+Metal Fatigue
+[不開放初選]
+曾有志
+3
+Wed234/E2-220
+選修
+半
+無
+分發條件
+課程綱要
+33062
+ME6077-*
+電子裝備冷卻
+Electronic Equipment Cooling
+[不開放初選]
+陳冠廷
+3
+Mon56/E2-410
+Wed5/E2-410
+選修
+半
+60
+分發條件
+課程綱要
+33063
+ME6092-*
+專題討論Ⅱ
+Seminar II
+[不開放初選]
+陳冠廷
+0
+Tue78/E2-101
+必修
+半
+無
+分發條件
+課程綱要
+33064
+ME6100-*
+英文書報討論
+English Seminar
+[不開放初選]
+曾紹震
+陳苡榕
+曾千育
+林智揚
+0
+Tue56/E2-221
+必修
+半
+無
+分發條件
+課程綱要
+33065
+ME6101-*
+先進半導體設備技術
+Advanced Technologies of Semiconductor Equipment
+[不開放初選]
+王寶琪
+3
+Thu6/S-秉文 S
+Thu7/秉文-S 秉文
+Thu8/-
+選修
+半
+220
+分發條件
+課程綱要
+33066
+ME6108-*
+智慧製造與管理專題
+Special Seminar in Smart Manufacturing and Management
+與IA7048合班上課
+[不開放初選]
+林錦德
+3
+Wed567/E2-306
+選修
+半
+10
+分發條件
+課程綱要
+33067
+ME6110-*
+資料科學實務
+Data Science Practice
+與SE6032合班授課
+[不開放初選]
+梁德容
+林家瑜
+3
+ThuZ56/E6-A206
+選修
+半
+14
+分發條件
+課程綱要
+33068
+ME6111-*
+電子散熱模擬
+Modeling of Electronic Cooling
+[不開放初選]
+吳俊諆
+3
+Fri234/E2-220
+選修
+半
+20
+分發條件
+課程綱要
+33069
+ME7007-*
+物件導向程式設計
+Object-oriented Programming
+[不開放初選]
+廖昭仰
+3
+Thu567/E2-308
+選修
+半
+70
+分發條件
+課程綱要
+33070
+ME7013-*
+有限元素法
+Finite Element Method
+[不開放初選]
+鍾雲吉
+3
+Mon34/E4-153
+Tue6/E4-153
+選修
+半
+50
+分發條件
+課程綱要
+33071
+ME7030-*
+醫療機器人設計導論
+Introduction to the Design of medical
+[不開放初選]
+伊泰龍
+3
+Wed567/E2-220
+選修
+半
+70
+分發條件
+課程綱要
+33072
+ME7057-*
+最佳化控制
+Optimal Control
+[不開放初選]
+林立岡
+3
+Wed78/E2-308
+Thu8/E2-308
+選修
+半
+47
+分發條件
+課程綱要
+33073
+ME7076-*
+燃燒學
+Combustion
+與SA5015合班授課
+[不開放初選]
+施聖洋
+3
+Thu567/E2-306
+選修
+半
+25
+分發條件
+課程綱要
+33074
+MEA002-*
+專題討論(II)
+Seminar II
+上課時間:11:30~12:20
+[不開放初選]
+曹嘉文
+1
+Sat4/E2-221
+必修
+半
+無
+分發條件
+課程綱要
+33075
+MEA004-*
+論文研究(I)
+Thesis (I)
+[不開放初選]
+曹嘉文
+3
+SatABC/*-***
+必修
+半
+無
+分發條件
+課程綱要
+33076
+MEA006-*
+論文研究III
+Thesis Research III
+[不開放初選]
+曹嘉文
+3
+SatABC/*-***
+必修
+半
+無
+分發條件
+課程綱要
+33077
+MEA008-*
+金屬成形理論
+Theory and Analysis of Metal Forming
+上課時間:18:40-21:30
+[不開放初選]
+曾有志
+3
+FriABC/E2-221
+選修
+半
+無
+分發條件
+課程綱要
+33078
+MEA019-*
+射出成型技術
+Injection Molding Technology
+上課時間:13:00~15:50
+[不開放初選]
+鍾禎元
+3
+Sat567/E2-308
+選修
+半
+無
+分發條件
+課程綱要
+33079
+MEA021-*
+機器視覺
+Machine Vision
+上課時間:18:40-21:30
+[不開放初選]
+李朱育
+3
+ThuABC/E2-309
+選修
+半
+無
+分發條件
+課程綱要
+33080
+MEA024-*
+氫能與燃料電池
+Hydrogen Energy and Fuel Cells
+上課時間:18:40-21:30
+[不開放初選]
+陳震宇
+3
+MonABC/E2-221
+選修
+半
+無
+分發條件
+課程綱要
+33081
+MEA046-*
+精密機械製造實務與製程模擬
+Precision Manufacturing and Process Simulations
+上課時間:18:40-21:30
+[不開放初選]
+傅尹坤
+3
+WedABC/E2-221
+選修
+半
+無
+分發條件
+課程綱要
+33082
+MEA061-*
+微系統技術導論
+Introduction of Microsystem Technology
+上課時間:8:30~11:20
+[不開放初選]
+曹嘉文
+3
+Sat123/E2-308
+選修
+半
+無
+分發條件
+課程綱要
+33083
+MEA062-*
+電化學加工原理與應用
+Electrochemical Machining Principles and Applications
+上課時間:18:40-21:30
+[不開放初選]
+洪榮洲
+3
+TueABC/E2-221
+選修
+半
+無
+分發條件
+課程綱要
+33084
+OM5003-*
+自動化光學檢測
+Automatic Optical Inspection
+[不開放初選]
+李朱育
+3
+WedZ56/E2-308
+選修
+半
+60
+分發條件
+課程綱要
+33085
+OM5006-*
+光學機構系統設計與分析
+Design and Analysis of Opto-Mechanical Systems
+[不開放初選]
+陳怡呈
+3
+WedZ56/E4-452
+選修
+半
+50
+分發條件
+課程綱要
+33086
+OM6002-*
+書報討論(II)
+Seminar II
+[不開放初選]
+0
+Tue78/E4-251
+必修
+半
+無
+分發條件
+課程綱要
+33087
+OM6030-*
+光機電技術應用之創新實作
+Innovative Implementation of Opto-Mechatronics Technology Application
+[不開放初選]
+陳奇夆
+3
+Mon234/E2-305
+選修
+半
+25
+分發條件
+課程綱要
+« 1 , 2 »
+地址: (32001)桃園縣中壢市五權里2鄰中大路300號 電話: 03-4227151 版權所有: 國立中央大學

@@ -1,0 +1,205 @@
+NCU Course Offerings
+Semester: 1152
+Unit: 生醫科學與工程學系系統生物與生物資訊碩士班
+DeptKey: 1152:1-8210-0
+Page: 1
+Source: https://cis.ncu.edu.tw/Course/main/query/byYears?do=showList&deptKey=1152:1-8210-0&semester=1152
+Retrieved: 2026-12-01
+
+English |
+Site Map |
+使用手冊 |
+1152 |
+線上人數: 63 |
+[ 非選課階段 ]
+相關資訊
+課程查詢
+登入系統
+Home >
+新選課登記系統
+> 課程查詢
+> 依年份查詢
+依年份查詢
+搜尋結果：1152 | 生醫科學與工程學系系統生物與生物資訊碩士班(Master Program in Systems Biology and Bioinformatics, Department of Biomedical Sciences and Engineering)
+流水號
+課號-班別
+課程名稱/備註
+授課教師
+學分
+時間/教室
+選修別
+全/半
+人數限制
+分發條件
+課程綱要
+20001
+SB6011-*
+生物資訊之資訊探勘
+Data mining on Biological Data
+[不開放初選]
+吳立青
+3
+Wed234/R3-112
+選修
+半
+無
+分發條件
+課程綱要
+20002
+SB6012-*
+書報討論II
+Seminar II
+[不開放初選]
+李弘謙
+2
+Thu89/R3-112
+必修
+半
+無
+分發條件
+課程綱要
+20003
+SB6013-*
+生物網路資料庫與生物資料倉儲
+Biological Databases and Data Warehouses
+[不開放初選]
+吳立青
+3
+Wed567/R3-402
+選修
+半
+無
+分發條件
+課程綱要
+20004
+SB7038-*
+進階文獻導讀Ⅱ
+Advanced Journal Review Ⅱ
+與BE5061合班上課
+[不開放初選]
+張彙音
+2
+Tue67/R3-103
+必修
+半
+無
+分發條件
+課程綱要
+20005
+SB7040-*
+專題：分子診斷與藥物開發 Ⅱ
+Special Topic: Molecular Diagnosis and Drug Development Ⅱ
+[不開放初選]
+蘇立仁
+2
+Fri34/R3-117
+選修
+半
+無
+分發條件
+課程綱要
+20006
+SB7053-*
+現代中藥學概論
+Introduction of Modern Chinese Medicines
+[不開放初選]
+蘇立仁
+2
+Thu56/E2-101
+選修
+半
+60
+分發條件
+課程綱要
+20007
+SB7055-*
+臨床腫瘤學
+Clinical Oncology
+[不開放初選]
+劉淑貞
+3
+Mon567/R3-117
+選修
+半
+30
+分發條件
+課程綱要
+20008
+SB7058-*
+生物統計學
+Biostatistics
+[不開放初選]
+王孫崇
+3
+Thu567/R3-112
+必修
+半
+40
+分發條件
+課程綱要
+20009
+SB7061-*
+微型RNA的研究與應用
+MicroRNAs Research and Applications
+[不開放初選]
+馬念涵
+2
+Thu34/S1-226
+選修
+半
+無
+分發條件
+課程綱要
+20010
+SB7074-*
+藥物設計與開發
+Drug design and development
+[不開放初選]
+許藝瓊
+3
+Tue234/R3-117
+選修
+半
+無
+分發條件
+課程綱要
+20011
+SB7089-*
+生成式人工智慧於生醫領域的應用
+Generative AI and its biomedical applications
+[不開放初選]
+王孫崇
+3
+Thu234/R3-113
+選修
+半
+無
+分發條件
+課程綱要
+20012
+SB7093-*
+運動訓練實務管理
+Practical Exercise Management
+[不開放初選]
+林頌凱
+2
+Fri78/R3-117
+選修
+半
+50
+分發條件
+課程綱要
+20013
+SB7094-*
+健康管理運用與疾病預防
+Health management application and disease prevention
+授課教師：張濱璿
+[不開放初選]
+2
+Fri56/R3-117
+選修
+半
+50
+分發條件
+課程綱要
+地址: (32001)桃園縣中壢市五權里2鄰中大路300號 電話: 03-4227151 版權所有: 國立中央大學

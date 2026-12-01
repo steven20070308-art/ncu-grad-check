@@ -1,0 +1,182 @@
+NCU Course Offerings
+Semester: 1152
+Unit: 會計研究所碩士班
+DeptKey: 1152:1-4210-0
+Page: 1
+Source: https://cis.ncu.edu.tw/Course/main/query/byYears?do=showList&deptKey=1152:1-4210-0&semester=1152
+Retrieved: 2026-12-01
+
+English |
+Site Map |
+使用手冊 |
+1152 |
+線上人數: 63 |
+[ 非選課階段 ]
+相關資訊
+課程查詢
+登入系統
+Home >
+新選課登記系統
+> 課程查詢
+> 依年份查詢
+依年份查詢
+搜尋結果：1152 | 會計研究所碩士班(Msc of Accounting)
+流水號
+課號-班別
+課程名稱/備註
+授課教師
+學分
+時間/教室
+選修別
+全/半
+人數限制
+分發條件
+課程綱要
+49001
+AC6010-*
+高等審計學
+Advanced Auditing
+[不開放初選]
+顏如君
+3
+Wed567/I1-509
+必修
+半
+20
+分發條件
+課程綱要
+49002
+AC6011-*
+高等管理會計學
+Advanced Management Accounting
+[不開放初選]
+陳建中
+3
+Fri234/I1-509
+必修
+半
+20
+分發條件
+課程綱要
+49003
+AC6029-*
+會計學術專題討論
+Workshop on Accounting Research
+[不開放初選]
+劉乃熒
+1
+Wed4/I1-521
+必修
+半
+20
+分發條件
+課程綱要
+49004
+AC6031-*
+策略性成本管理
+Strategic cost management
+[不開放初選]
+劉乃熒
+3
+Thu567/I1-509
+選修
+半
+20
+分發條件
+課程綱要
+49005
+ACA108-*
+資料分析
+Data Analysis
+[不開放初選]
+陳建中
+1
+Sat6/I1-521
+選修
+半
+無
+分發條件
+課程綱要
+49006
+ACA109-*
+ERP管理會計模組(I)
+ERP Management Accounting module (I)
+[不開放初選]
+張瑞珠
+3
+Sun234/I1-521
+必修
+半
+無
+分發條件
+課程綱要
+49007
+ACA112-*
+企業資源規劃導論
+Enterprise Resource Planning
+[不開放初選]
+許秉瑜
+陳炫碩
+3
+Sat234/I1-521
+選修
+半
+無
+分發條件
+課程綱要
+49008
+ACA115-*
+論文研究 （II）
+Thesis Study II
+[不開放初選]
+顏如君
+王曉雯
+陳建中
+3
+Sun789/*-***
+必修
+半
+無
+分發條件
+課程綱要
+49009
+ACA119-*
+財經個案研討
+Case Studies in Finance and Economics
+[不開放初選]
+王曉雯
+陳建中
+1
+Sun6/I1-521
+選修
+半
+無
+分發條件
+課程綱要
+49010
+ACA122-*
+會計資訊系統個案研討
+Seminar on Accounting Information Systems
+[不開放初選]
+顏如君
+1
+Sun5/I1-521
+選修
+半
+無
+分發條件
+課程綱要
+49011
+ACA123-*
+公司理財
+Corporate Finance
+[不開放初選]
+劉乃熒
+1
+Sat5/I1-521
+選修
+半
+無
+分發條件
+課程綱要
+地址: (32001)桃園縣中壢市五權里2鄰中大路300號 電話: 03-4227151 版權所有: 國立中央大學

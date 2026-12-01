@@ -1,0 +1,332 @@
+NCU Course Offerings
+Semester: 1152
+Unit: 資訊工程學系
+DeptKey: 1152:1-5002-0
+Page: 2
+Source: https://cis.ncu.edu.tw/Course/main/query/byYears?do=showList&deptKey=1152:1-5002-0&semester=1152
+Retrieved: 2026-12-01
+
+English |
+Site Map |
+使用手冊 |
+1152 |
+線上人數: 63 |
+[ 非選課階段 ]
+相關資訊
+課程查詢
+登入系統
+Home >
+新選課登記系統
+> 課程查詢
+> 依年份查詢
+依年份查詢
+搜尋結果：1152 | 資訊工程學系(Department of Computer Science and Information Engineering)
+« 1 , 2 »
+流水號
+課號-班別
+課程名稱/備註
+授課教師
+學分
+時間/教室
+選修別
+全/半
+人數限制
+分發條件
+課程綱要
+52051
+CE6170-*
+智慧型學習系統理論與設計
+AIED theory and design
+[不開放初選]
+劉晨鐘
+3
+Thu567/E6-B218
+選修
+半
+40
+分發條件
+課程綱要
+52052
+CE6171-*
+機器導航與探索
+Robotic Navigation and Exploration
+[不開放初選]
+吳曉光
+葉士青
+3
+Thu234/E6-A205
+選修
+半
+30
+分發條件
+課程綱要
+52053
+CE7030-*
+無線感測網路協定與應用
+Protocols and Applications for Wireless Sensor Networks
+[不開放初選]
+張貴雲
+3
+Mon567/E6-A210
+選修
+半
+40
+分發條件
+課程綱要
+52054
+CE7066-*
+社群媒體探勘
+Social Media Mining
+[不開放初選]
+蔡宗翰
+3
+Thu567/E6-A209
+選修
+半
+50
+分發條件
+課程綱要
+52055
+CE7067-*
+論文研討
+Thesis Research in Computer Science
+106學年度（含）後資工碩、軟工碩士班適用
+[不開放初選]
+教授群
+1
+SatB/*-***
+必修
+半
+無
+分發條件
+課程綱要
+52056
+CE7068-*
+論文研討
+Thesis Research in Computer Science
+106學年度（含）後資工碩、軟工碩士班適用
+[不開放初選]
+教授群
+1
+SatB/*-***
+必修
+半
+無
+分發條件
+課程綱要
+52057
+CE7069-*
+論文研討
+Thesis Research in Computer Science
+106學年度（含）後資工碩、軟工碩士班適用
+[不開放初選]
+教授群
+1
+SatB/*-***
+必修
+半
+無
+分發條件
+課程綱要
+52058
+CE7070-*
+論文研討
+Thesis Research in Computer Science
+106學年度（含）後資工碩、軟工碩士班適用
+[不開放初選]
+教授群
+1
+Sun12/*-***
+必修
+半
+無
+分發條件
+課程綱要
+52059
+CE7077-*
+影像處理實務
+Practical Image Processing
+[不開放初選]
+王家慶
+3
+Thu234/E6-A203
+選修
+半
+40
+分發條件
+課程綱要
+52060
+CE8013-*
+AI與資訊安全 R&D
+AI for Security R&D
+[不開放初選]
+韓伯維
+3
+Tue678/E6-A210
+選修
+半
+40
+分發條件
+課程綱要
+52061
+CE8014-*
+AI代理系統之設計與開發
+Agentic AI: Foundations and Development
+曾修過人工智慧、機器學習、類神經網路三者之一，再行選修
+[不開放初選]
+張嘉惠
+3
+Thu234/E6-B218
+選修
+半
+40
+分發條件
+課程綱要
+52062
+CEA018-*
+互動科技及3D遊戲技術於醫學工程暨復健的應用
+Interactive Technologies and Serious Games for Rehabilitation
+[不開放初選]
+葉士青
+3
+TueABC/E6-A209
+選修
+半
+40
+分發條件
+課程綱要
+52063
+CEA036-*
+電腦攻擊與防禦
+The Attack and Defense of Computers
+[不開放初選]
+許富皓
+3
+TueABC/E6-A203
+選修
+半
+40
+分發條件
+課程綱要
+52064
+CEA037-*
+嵌入式系統設計
+Embedded System Design
+[不開放初選]
+陳慶瀚
+3
+MonABC/E6-A208
+選修
+半
+40
+分發條件
+課程綱要
+52065
+CEA050-*
+深度學習介紹
+Introduction to Deep Learning
+[不開放初選]
+孫敏德
+3
+WedABC/E6-A203
+選修
+半
+40
+分發條件
+課程綱要
+52066
+CEA051-*
+論文討論Ⅰ
+Thesis Research
+[不開放初選]
+教授群
+3
+必修
+半
+無
+分發條件
+課程綱要
+52067
+CEA052-*
+論文討論Ⅱ
+Thesis Research
+[不開放初選]
+教授群
+3
+SatB/*-***
+必修
+半
+無
+分發條件
+課程綱要
+52068
+CEA055-*
+社群媒體探勘
+Social Media Mining
+[不開放初選]
+蔡宗翰
+3
+ThuABC/E6-A205
+選修
+半
+40
+分發條件
+課程綱要
+52069
+SE6029-*
+物件導向分析與設計
+Object-Oriented Analysis and Design
+[不開放初選]
+鄭永斌
+3
+Thu567/E6-A208
+選修
+半
+40
+分發條件
+課程綱要
+52070
+SE6030-*
+軟體工程實務
+Software engineering practices
+[不開放初選]
+梁德容
+鄭永斌
+3
+Thu234/E6-A209
+選修
+半
+40
+分發條件
+課程綱要
+52071
+SE6032-*
+資料科學實務
+Data Science Practice
+與ME6110合班授課
+[不開放初選]
+梁德容
+林家瑜
+3
+ThuZ56/E6-A206
+選修
+半
+37
+分發條件
+課程綱要
+52072
+SE6033-*
+書報討論
+Seminar
+108學年度（含）後軟工碩班適用。與AI6002合班上課
+[不開放初選]
+林家瑜
+1
+Wed67/E6-A207
+必修
+半
+20
+分發條件
+課程綱要
+« 1 , 2 »
+地址: (32001)桃園縣中壢市五權里2鄰中大路300號 電話: 03-4227151 版權所有: 國立中央大學

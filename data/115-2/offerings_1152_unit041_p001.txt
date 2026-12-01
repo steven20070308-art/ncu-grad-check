@@ -1,0 +1,618 @@
+NCU Course Offerings
+Semester: 1152
+Unit: 資訊管理學系
+DeptKey: 1152:1-4003-0
+Page: 1
+Source: https://cis.ncu.edu.tw/Course/main/query/byYears?do=showList&deptKey=1152:1-4003-0&semester=1152
+Retrieved: 2026-12-01
+
+English |
+Site Map |
+使用手冊 |
+1152 |
+線上人數: 63 |
+[ 非選課階段 ]
+相關資訊
+課程查詢
+登入系統
+Home >
+新選課登記系統
+> 課程查詢
+> 依年份查詢
+依年份查詢
+搜尋結果：1152 | 資訊管理學系(Department of Information Management)
+流水號
+課號-班別
+課程名稱/備註
+授課教師
+學分
+時間/教室
+選修別
+全/半
+人數限制
+分發條件
+課程綱要
+43001
+IM1018-*
+資訊管理導論
+Introduction to Management Information Systems
+[不開放初選]
+蔡家安
+3
+Thu789/I1-017
+必修
+半
+120
+分發條件
+課程綱要
+43002
+IM1023-A
+程式設計
+Program Design
+先修:初階程式設計(IM1013)
+[不開放初選]
+葉羅堯
+3
+Fri234/I1-405-1
+必修
+半
+60
+分發條件
+課程綱要
+43003
+IM1023-B
+程式設計
+Program Design
+先修:初階程式設計（IM1013）
+[不開放初選]
+葉羅堯
+3
+Fri567/I1-405-1
+必修
+半
+60
+分發條件
+課程綱要
+43004
+IM2002-*
+資料庫管理
+Database Management
+[不開放初選]
+許智誠
+蔡志豐
+3
+Thu678/I-204
+必修
+半
+130
+分發條件
+課程綱要
+43005
+IM2037-*
+演算法
+Algorithm
+[不開放初選]
+蘇坤良
+3
+Fri234/I1-017
+必修
+半
+120
+分發條件
+課程綱要
+43006
+IM3026-*
+生產與作業管理
+Production and Operation Management
+[不開放初選]
+陳振明
+3
+Mon234/I1-404
+選修
+半
+50
+分發條件
+課程綱要
+43007
+IM3028-A
+資訊系統發展專題Ｉ
+Information Systems Development Project Ｉ
+先修:系統分析與設計(IM3069),上課時間地點請洽系辦
+[不開放初選]
+胡雅涵
+3
+Sat678/I1-105
+必修
+半
+無
+分發條件
+課程綱要
+43008
+IM3028-B
+資訊系統發展專題Ｉ
+Information Systems Development Project Ｉ
+先修:系統分析與設計(IM3069),上課時間地點請洽系辦
+[不開放初選]
+許文錦
+3
+SatABC/I-314
+必修
+半
+無
+分發條件
+課程綱要
+43009
+IM3028-C
+資訊系統發展專題Ｉ
+Information Systems Development Project Ｉ
+先修:系統分析與設計(IM3069), 上課時間地點請洽系辦
+[不開放初選]
+陳奕明
+3
+SatABC/I1-507-1
+必修
+半
+無
+分發條件
+課程綱要
+43010
+IM3028-D
+資訊系統發展專題Ｉ
+Information Systems Development Project Ｉ
+先修:系統分析與設計(IM3069), 上課時間地點請洽系辦
+[不開放初選]
+葉羅堯
+施皇嘉
+3
+Sat678/I1-507-1
+必修
+半
+無
+分發條件
+課程綱要
+43011
+IM3028-E
+資訊系統發展專題Ｉ
+Information Systems Development Project Ｉ
+先修:系統分析與設計(IM3069), 上課時間地點請洽系辦
+[不開放初選]
+陳仲儼
+3
+Sat678/I1-017
+必修
+半
+無
+分發條件
+課程綱要
+43012
+IM3028-F
+資訊系統發展專題Ｉ
+Information Systems Development Project Ｉ
+先修:系統分析與設計(IM3069), 上課時間地點請洽系辦
+[不開放初選]
+陳彥良
+3
+Sat678/I-314
+必修
+半
+無
+分發條件
+課程綱要
+43013
+IM3028-G
+資訊系統發展專題Ｉ
+Information Systems Development Project Ｉ
+先修:系統分析與設計(IM3069), 上課時間地點請洽系辦
+[不開放初選]
+陳以錚
+3
+Sat678/I-315
+必修
+半
+無
+分發條件
+課程綱要
+43014
+IM3029-A
+網頁程式設計
+Web Programming
+[不開放初選]
+施皇嘉
+3
+Wed234/I1-405-1
+選修
+半
+60
+分發條件
+課程綱要
+43015
+IM3029-B
+網頁程式設計
+Web Programming
+[不開放初選]
+施皇嘉
+3
+Mon567/I1-405-1
+選修
+半
+60
+分發條件
+課程綱要
+43016
+IM3031-*
+電子商務
+Electronic Commerce
+[不開放初選]
+曾筱珽
+3
+Wed234/I1-017
+必修
+半
+120
+分發條件
+課程綱要
+43017
+IM3058-*
+電子商務技術
+Electronic Commerce technology
+[不開放初選]
+林熙禎
+3
+Wed567/I1-404
+選修
+半
+75
+分發條件
+課程綱要
+43018
+IM3061-*
+企業資料通訊
+Business Data Communications
+[不開放初選]
+劉子源
+3
+Tue678/I1-017
+必修
+半
+120
+分發條件
+課程綱要
+43019
+IM3078-*
+人工智慧與機器學習
+Artificial Intelligence and Machine Learning
+[不開放初選]
+陳以錚
+3
+Mon678/I-204
+必修
+半
+120
+分發條件
+課程綱要
+43020
+IM4013-*
+資訊管理重要課題
+Important Issues in Information Management
+[不開放初選]
+何迪亞
+3
+Thu567/I1-107
+選修
+半
+50
+分發條件
+課程綱要
+43021
+IM4055-*
+企業政策
+Strategic Management
+[不開放初選]
+李小梅
+3
+Wed567/I1-107
+選修
+半
+60
+分發條件
+課程綱要
+43022
+IM5002-*
+電子商務技術
+Electronic Commerce Technology
+碩士班系統組應選修
+[不開放初選]
+陳以錚
+3
+Mon234/I-315
+選修
+半
+30
+分發條件
+課程綱要
+43023
+IM5004-*
+資訊技術應用專題
+Information Technology Application Project
+碩博同修
+[不開放初選]
+何迪亞
+3
+Wed234/I1-105
+選修
+半
+50
+分發條件
+課程綱要
+43024
+IM5006-*
+ERP程式設計
+ERP Programming
+[不開放初選]
+許智誠
+3
+Tue678/I1-405-1
+選修
+半
+50
+分發條件
+課程綱要
+43025
+IM5023-*
+數位品牌管理
+Digital Brand Management
+與MB5055合班授課、碩士班管理組應選修
+[不開放初選]
+周恩頤
+3
+Mon234/I1-223
+選修
+半
+20
+分發條件
+課程綱要
+43026
+IM5026-*
+書報研討
+Seminar in Information Management
+[不開放初選]
+蔡家安
+1
+TueABC/I1-117
+必修
+半
+80
+分發條件
+課程綱要
+43027
+IM5030-*
+軟體流程與專案管理
+Software process and project management
+碩士班系統組應選修
+[不開放初選]
+陳仲儼
+3
+Wed234/I1-002
+選修
+半
+50
+分發條件
+課程綱要
+43028
+IM6014-*
+企業策略
+Modern Business Strategy
+碩士班管理組必修六選三
+[不開放初選]
+王存國
+3
+Wed234/I1-404
+選修
+半
+60
+分發條件
+課程綱要
+43029
+IM6016-*
+研究方法
+Research Methods
+[不開放初選]
+王存國
+3
+Wed678/I1-017
+必修
+半
+90
+分發條件
+課程綱要
+43030
+IM6069-*
+財務管理
+Financial Management
+碩士班管理組必修六選三、碩士班系統組必修四選一
+[不開放初選]
+邱信瑜
+3
+Mon567/I1-404
+選修
+半
+70
+分發條件
+課程綱要
+43031
+IM6100-*
+顧客關係管理
+Customer Relationship Management
+碩士班管理組應選修
+[不開放初選]
+范懿文
+許文錦
+3
+Thu234/I1-107
+選修
+半
+70
+分發條件
+課程綱要
+43032
+IM6102-*
+產業組織與智慧企業
+Industrial Organization & Intelligent Enterprise
+碩士班管理組應選修
+[不開放初選]
+張李治華
+3
+Fri234/I1-507-1
+選修
+半
+30
+分發條件
+課程綱要
+43033
+IM7000-*
+管理會計
+Management Accounting
+[不開放初選]
+范懿文
+3
+Wed567/I-314
+選修
+半
+無
+分發條件
+課程綱要
+43034
+IM7036-*
+定性研究法
+Qualitative Reaserch Methods
+碩士班管理組應選修
+[不開放初選]
+蘇雅惠
+3
+Thu567/I1-404
+選修
+半
+無
+分發條件
+課程綱要
+43035
+IM7044-*
+書報研討Ⅱ
+PHD Seminar in Information Management
+[不開放初選]
+黃子菱
+1
+Mon678/I1-507-1
+選修
+半
+無
+分發條件
+課程綱要
+43036
+IM7065-*
+人力資源管理
+Human Resource Management
+碩士班管理組必修六選三、碩士班系統組必修四選一
+[不開放初選]
+周惠文
+3
+Tue234/I1-404
+選修
+半
+70
+分發條件
+課程綱要
+43037
+IMA006-*
+電子商務安全管理
+Security Management in E-Commerce
+[不開放初選]
+陳奕明
+3
+FriABC/I1-002
+必修
+半
+無
+分發條件
+課程綱要
+43038
+IMA007-*
+電子化企業經營模式
+e-Business Model
+[不開放初選]
+曾筱珽
+張李治華
+3
+Sat234/I1-404
+必修
+半
+無
+分發條件
+課程綱要
+43039
+IMA010-*
+電子商務財務管理
+Financial Management in E-Commerce
+[不開放初選]
+邱信瑜
+3
+Sat678/I1-404
+必修
+半
+無
+分發條件
+課程綱要
+43040
+IMA012-*
+實務性論文
+Thesis
+上課教室自訂
+[不開放初選]
+許文錦
+3
+SatABC/*-***
+必修
+半
+無
+分發條件
+課程綱要
+43041
+IMA013-*
+研究方法
+Research Methodology
+[不開放初選]
+王存國
+3
+Sat234/I1-002
+必修
+半
+無
+分發條件
+課程綱要
+43042
+IMA019-*
+電子商務資訊管理
+Information Management in E-Commerce
+[不開放初選]
+許文錦
+3
+Sat678/I1-002
+必修
+半
+無
+分發條件
+課程綱要
+43043
+IMA020-*
+電子商務智慧技術
+Intelligent Technology in E-Commerce
+[不開放初選]
+陳以錚
+3
+Sat234/I1-223
+必修
+半
+無
+分發條件
+課程綱要
+地址: (32001)桃園縣中壢市五權里2鄰中大路300號 電話: 03-4227151 版權所有: 國立中央大學

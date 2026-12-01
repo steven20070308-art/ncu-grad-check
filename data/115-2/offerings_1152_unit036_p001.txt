@@ -1,0 +1,129 @@
+NCU Course Offerings
+Semester: 1152
+Unit: 能源工程研究所碩士班
+DeptKey: 1152:1-3208-0
+Page: 1
+Source: https://cis.ncu.edu.tw/Course/main/query/byYears?do=showList&deptKey=1152:1-3208-0&semester=1152
+Retrieved: 2026-12-01
+
+English |
+Site Map |
+使用手冊 |
+1152 |
+線上人數: 62 |
+[ 非選課階段 ]
+相關資訊
+課程查詢
+登入系統
+Home >
+新選課登記系統
+> 課程查詢
+> 依年份查詢
+依年份查詢
+搜尋結果：1152 | 能源工程研究所碩士班(MSc in Energy Engineering)
+流水號
+課號-班別
+課程名稱/備註
+授課教師
+學分
+時間/教室
+選修別
+全/半
+人數限制
+分發條件
+課程綱要
+38001
+ER5004-*
+專題討論(II)
+Seminar (II)
+[不開放初選]
+0
+Tue78/E2-128
+必修
+半
+無
+分發條件
+課程綱要
+38002
+ER5023-*
+能源技術創意實作Ⅱ
+Research Project on Energy Technology
+[不開放初選]
+詹佳樺
+3
+Wed789/E2-305
+選修
+半
+20
+分發條件
+課程綱要
+38003
+ER6003-*
+熱交換器
+Heat Exchangers
+與SA5017合班授課，本課先修課程為「熱傳學」，未修過者請先修大學部「熱傳學」後再修本課
+[不開放初選]
+楊建裕
+3
+Wed67/E2-410
+Thu5/E2-410
+選修
+半
+無
+分發條件
+課程綱要
+38004
+ER6008-*
+太陽能工程
+Solar Energy Engineering
+與SG5008合班授課
+[不開放初選]
+韋安琪
+3
+Thu34Z/E2-220
+選修
+半
+50
+分發條件
+課程綱要
+38005
+ER6009-*
+高等熱力學
+Advanced and Statistical Thermodynamics
+[不開放初選]
+陳苡榕
+3
+Mon34Z/E2-503
+選修
+半
+80
+分發條件
+課程綱要
+38006
+ER6010-*
+計算流體力學
+Computational Fluid Dynamics
+[不開放初選]
+王淵弘
+3
+TueZ56/E2-410
+選修
+半
+60
+分發條件
+課程綱要
+38007
+ER6011-*
+能源工程
+Energy Engineering
+與SA5016合班授課
+[不開放初選]
+詹佳樺
+3
+Mon789/E2-410
+選修
+半
+50
+分發條件
+課程綱要
+地址: (32001)桃園縣中壢市五權里2鄰中大路300號 電話: 03-4227151 版權所有: 國立中央大學

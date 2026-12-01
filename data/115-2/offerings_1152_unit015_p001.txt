@@ -1,0 +1,602 @@
+NCU Course Offerings
+Semester: 1152
+Unit: 法國語文學系
+DeptKey: 1152:1-1003-0
+Page: 1
+Source: https://cis.ncu.edu.tw/Course/main/query/byYears?do=showList&deptKey=1152:1-1003-0&semester=1152
+Retrieved: 2026-12-01
+
+English |
+Site Map |
+使用手冊 |
+1152 |
+線上人數: 61 |
+[ 非選課階段 ]
+相關資訊
+課程查詢
+登入系統
+Home >
+新選課登記系統
+> 課程查詢
+> 依年份查詢
+依年份查詢
+搜尋結果：1152 | 法國語文學系(Department of French)
+流水號
+課號-班別
+課程名稱/備註
+授課教師
+學分
+時間/教室
+選修別
+全/半
+人數限制
+分發條件
+課程綱要
+13001
+FR1020-A
+口語表達（一）
+Oral Expression Ⅰ
+[不開放初選]
+邱惠佩
+2
+Thu78/A-226
+必修
+全
+50
+分發條件
+課程綱要
+13002
+FR1020-B
+口語表達（一）
+Oral Expression Ⅰ
+[不開放初選]
+陳尚培
+2
+Thu78/C2-216
+必修
+全
+50
+分發條件
+課程綱要
+13003
+FR1024-A
+讀本
+Reading
+[不開放初選]
+史惟筑
+4
+Wed56/C2-217
+Fri34/C2-217
+必修
+全
+50
+分發條件
+課程綱要
+13004
+FR1024-B
+讀本
+Reading
+[不開放初選]
+翁振盛
+4
+Wed56/C2-112
+Fri34/C2-112
+必修
+全
+50
+分發條件
+課程綱要
+13005
+FR1034-A
+文法與寫作
+Grammar and Composition
+[不開放初選]
+徐佳華
+4
+Mon34/C2-103
+Thu34/C2-103
+必修
+全
+50
+分發條件
+課程綱要
+13006
+FR1034-B
+文法與寫作
+Grammar and Composition
+[不開放初選]
+邱惠佩
+4
+Mon34/C2-112
+Thu34/C2-112
+必修
+全
+50
+分發條件
+課程綱要
+13007
+FR1047-*
+法文文選(一)
+French Selected Readings I
+[不開放初選]
+翁振盛
+2
+Tue12/C2-112
+選修
+半
+50
+分發條件
+課程綱要
+13008
+FR2030-A
+口語表達(二)
+Oral Expression (II)
+[不開放初選]
+薛鎵鋐
+2
+Mon56/A-226
+必修
+全
+50
+分發條件
+課程綱要
+13009
+FR2030-B
+口語表達(二)
+Oral Expression (II)
+[不開放初選]
+張雅婷
+2
+Mon56/C2-216
+必修
+全
+50
+分發條件
+課程綱要
+13010
+FR2030-C
+口語表達(二)
+Oral Expression (II)
+[不開放初選]
+洪婕
+2
+Mon56/C2-217
+必修
+全
+50
+分發條件
+課程綱要
+13011
+FR2032-A
+寫作(二)
+Writing (II)
+[不開放初選]
+何玉清
+2
+Thu56/C2-217
+必修
+全
+50
+分發條件
+課程綱要
+13012
+FR2032-B
+寫作(二)
+Writing (II)
+[不開放初選]
+陳尚培
+2
+Thu56/C2-216
+必修
+全
+50
+分發條件
+課程綱要
+13013
+FR2035-*
+中譯法(一)
+Chinese-French Translation (I)
+[不開放初選]
+甘佳平
+2
+Wed78/C2-217
+必修
+半
+50
+分發條件
+課程綱要
+13014
+FR2036-*
+法譯中(一)
+French-Chinese Translation (I)
+[不開放初選]
+何玉清
+2
+Wed78/C2-103
+必修
+半
+50
+分發條件
+課程綱要
+13015
+FR2040-A
+法文文選(二)
+French Selected Readings II
+[不開放初選]
+張雅婷
+2
+Wed34/C2-216
+必修
+全
+50
+分發條件
+課程綱要
+13016
+FR2040-B
+法文文選(二)
+French Selected Readings II
+[不開放初選]
+翁振盛
+2
+Wed34/C2-112
+必修
+全
+50
+分發條件
+課程綱要
+13017
+FR2044-A
+文法(二)
+Grammar II
+[不開放初選]
+林德祐
+2
+Mon78/C2-112
+必修
+全
+50
+分發條件
+課程綱要
+13018
+FR2044-B
+文法(二)
+Grammar II
+[不開放初選]
+張雅婷
+2
+Mon78/C2-216
+必修
+全
+50
+分發條件
+課程綱要
+13019
+FR2046-*
+實用法文II
+Practical French II
+[不開放初選]
+甘佳平
+2
+Thu34/C2-216
+選修
+半
+50
+分發條件
+課程綱要
+13020
+FR2055-*
+社會文化人類學概論
+Introduction to Sociocultural Anthropology
+[不開放初選]
+何玉清
+3
+Tue567/C2-216
+選修
+半
+50
+分發條件
+課程綱要
+13021
+FR2056-*
+圖與文
+Image and Text
+[不開放初選]
+薛鎵鋐
+3
+Mon234/A-226
+選修
+半
+50
+分發條件
+課程綱要
+13022
+FR3014-*
+新聞法文(一)
+Reading the French Newspapers I
+[不開放初選]
+薩支遠
+2
+Thu56/C2-112
+選修
+全
+50
+分發條件
+課程綱要
+13023
+FR3026-*
+法國戲劇
+French Drama
+僅開放參與畢業公演的同學修習，課程實際排演時段由授課老師及修課同學討論。第一次上課時間調整為2/15(一)17:00-18:50。
+[不開放初選]
+洪婕
+2
+Tue9A/C2-108
+選修
+全
+50
+分發條件
+課程綱要
+13024
+FR3042-A
+口語表達(三)
+Oral Expression (III)
+[不開放初選]
+劉柏桑
+2
+Thu34/A-226
+必修
+全
+50
+分發條件
+課程綱要
+13025
+FR3042-B
+口語表達(三)
+Oral Expression (III)
+[不開放初選]
+許樂山
+2
+Thu34/C2-217
+必修
+全
+50
+分發條件
+課程綱要
+13026
+FR3044-A
+寫作(三)
+Writing (III)
+[不開放初選]
+許樂山
+2
+Thu78/C2-217
+必修
+全
+50
+分發條件
+課程綱要
+13027
+FR3044-B
+寫作(三)
+Writing (III)
+[不開放初選]
+薛鎵鋐
+2
+Thu78/C2-103
+必修
+全
+50
+分發條件
+課程綱要
+13028
+FR3047-*
+中譯法(二)
+Chinese-French Translation (II)
+[不開放初選]
+何玉清
+2
+Wed34/C2-217
+必修
+半
+50
+分發條件
+課程綱要
+13029
+FR3048-*
+法譯中(二)
+French-Chinese Translation (II)
+[不開放初選]
+詹文碩
+2
+Wed34/C2-103
+必修
+半
+50
+分發條件
+課程綱要
+13030
+FR3080-*
+國際現勢II
+Basic International Studies in French II
+[不開放初選]
+薩支遠
+2
+Thu78/C2-112
+選修
+半
+50
+分發條件
+課程綱要
+13031
+FR3095-*
+希臘羅馬神話
+Greco-Roman mythology
+[不開放初選]
+劉柏桑
+3
+Fri567/A-226
+選修
+半
+50
+分發條件
+課程綱要
+13032
+FR3099-*
+法文科教材教法II
+Teaching Materials and Methods of French II
+[不開放初選]
+邱惠佩
+3
+Fri234/C2-216
+選修
+半
+50
+分發條件
+課程綱要
+13033
+FR3102-*
+塞托選讀
+Selected Readings from Michel de Certeau
+[不開放初選]
+薛鎵鋐
+2
+Tue56/C2-217
+選修
+半
+50
+分發條件
+課程綱要
+13034
+FR3105-*
+文學與人工智慧
+An Introduction to AI Starting from Literature
+[不開放初選]
+許樂山
+3
+Wed567/A-226
+選修
+半
+50
+分發條件
+課程綱要
+13035
+FR3106-*
+文學與第九藝術
+Literature and the Ninth Art
+[不開放初選]
+林德祐
+2
+Tue78/A-226
+選修
+半
+50
+分發條件
+課程綱要
+13036
+FR4025-*
+口譯
+Oral Translation Technics
+[不開放初選]
+詹文碩
+2
+Mon56/C2-103
+選修
+全
+16
+分發條件
+課程綱要
+13037
+FR4028-*
+戲劇演出
+Performing French Drama
+[不開放初選]
+洪婕
+2
+Mon34/C2-108
+選修
+全
+50
+分發條件
+課程綱要
+13038
+FR4054-*
+高級法文作文
+Advanced French Composition
+[不開放初選]
+劉柏桑
+2
+Thu78/C2-218
+選修
+全
+50
+分發條件
+課程綱要
+13039
+FR4104-*
+專業實習I
+Internship I
+[不開放初選]
+邱惠佩
+2
+ThuZ/C2-218
+FriZ/C2-218
+選修
+半
+50
+分發條件
+課程綱要
+13040
+FR5041-*
+論文方法
+Thesis Methodology
+法四欲上修者前一學期總平均必須在該班前四分之一以內，請拿密碼卡。
+[不開放初選]
+史惟筑
+3
+Fri678/C2-218
+必修
+半
+50
+分發條件
+課程綱要
+13041
+FR5044-*
+自傳與童年敘事
+Autobiography and Childhood Narration
+[不開放初選]
+張雅婷
+3
+Wed678/C2-216
+選修
+半
+50
+分發條件
+課程綱要
+13042
+FR5061-*
+認同理論：法國觀點
+Identity: a view from French social sciences
+[不開放初選]
+劉柏桑
+3
+Tue678/C2-218
+選修
+半
+50
+分發條件
+課程綱要
+13043
+FR5105-*
+資訊的產製
+The Making of Information
+[不開放初選]
+陳尚培
+許樂山
+3
+Fri9AB/C2-216
+選修
+半
+50
+分發條件
+課程綱要
+地址: (32001)桃園縣中壢市五權里2鄰中大路300號 電話: 03-4227151 版權所有: 國立中央大學

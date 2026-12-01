@@ -1,0 +1,320 @@
+NCU Course Offerings
+Semester: 1152
+Unit: 經濟學系
+DeptKey: 1152:1-4009-0
+Page: 1
+Source: https://cis.ncu.edu.tw/Course/main/query/byYears?do=showList&deptKey=1152:1-4009-0&semester=1152
+Retrieved: 2026-12-01
+
+English |
+Site Map |
+使用手冊 |
+1152 |
+線上人數: 63 |
+[ 非選課階段 ]
+相關資訊
+課程查詢
+登入系統
+Home >
+新選課登記系統
+> 課程查詢
+> 依年份查詢
+依年份查詢
+搜尋結果：1152 | 經濟學系(Department of Economics)
+流水號
+課號-班別
+課程名稱/備註
+授課教師
+學分
+時間/教室
+選修別
+全/半
+人數限制
+分發條件
+課程綱要
+44001
+EC1055-*
+邊教邊學遊戲經濟學
+Learning by Teaching Economics Games
+1.密碼卡統一於第一週上課時發放，無須提前寫信給老師。
+2.實際上課時間將在第一週說明，同學請務必出席，若缺席老師有權退選該生。
+[不開放初選]
+鄭保志
+2
+WedABC/I1-308
+選修
+半
+60
+分發條件
+課程綱要
+44002
+EC2004-*
+個體經濟學
+Microeconomics
+(1)密碼卡統一於第一周上課時發放，無須提前寫信給老師。
+(2)第一次上課未出席，需事先跟老師請假，否則扣學期總成績。前兩週未出席者，老師有權退選該生
+[不開放初選]
+鄭保志
+3
+Thu234/I1-005
+必修
+全
+100
+分發條件
+課程綱要
+44003
+EC2006-*
+總體經濟學
+Macroeconomics
+[不開放初選]
+曹真睿
+3
+Fri234/I1-005
+必修
+全
+100
+分發條件
+課程綱要
+44004
+EC2047-*
+經濟發展(一)
+Economic DevelopmentⅠ
+[不開放初選]
+楊志海
+3
+Mon567/I1-308
+選修
+半
+50
+分發條件
+課程綱要
+44005
+EC2054-*
+中央銀行與金融機構
+The Central Bank and Financial Institutions
+[不開放初選]
+廖志興
+3
+Thu234/I1-308
+必修
+半
+70
+分發條件
+課程綱要
+44006
+EC2061-*
+歐洲聯盟經濟議題
+The Economic Affairs in European Union
+[不開放初選]
+陳碧芬
+2
+Mon56/I1-306
+選修
+半
+50
+分發條件
+課程綱要
+44007
+EC3018-*
+計量經濟學(一)
+Econometrics Ⅰ
+[不開放初選]
+姚睿
+3
+Wed234/I1-308
+選修
+半
+50
+分發條件
+課程綱要
+44008
+EC3035-*
+產業經濟學(一)
+Industrial Organization Ⅰ
+[不開放初選]
+邱俊榮
+3
+Wed678/I1-306
+選修
+半
+60
+分發條件
+課程綱要
+44009
+EC3054-*
+商業英語溝通
+Business Communication in English
+本課程上下學期授課內容不同
+[不開放初選]
+戎培芬
+2
+WedZ5/I1-310
+選修
+全
+30
+分發條件
+課程綱要
+44010
+EC3072-*
+國際金融
+International Finance
+[不開放初選]
+徐之強
+3
+Thu567/I1-114
+必修
+半
+70
+分發條件
+課程綱要
+44011
+EC3073-*
+經濟分析與證券投資
+Economic Analysis and Security Investment
+[不開放初選]
+黃泓人
+3
+Fri678/I1-306
+選修
+全
+60
+分發條件
+課程綱要
+44012
+EC3079-*
+財政學
+Public Finance
+[不開放初選]
+陳韻旻
+3
+Fri234/I1-306
+必修
+半
+50
+分發條件
+課程綱要
+44013
+EC3122-*
+企業金融實務、演練與大數據之相關應用
+Corporate Banking Practice, Exercise and the application of BIG DATA
+(1)「智慧數據分析與應用」微學程之課程。(2)密碼卡於第一周公告抽籤方式，第一周請務必到班上課。
+[不開放初選]
+王偉芳
+蔡明熹
+3
+TueABC/I1-310
+選修
+全
+30
+分發條件
+課程綱要
+44014
+EC4018-*
+當前經濟議題
+Current Economic Issues
+[不開放初選]
+曹書誠
+3
+Tue789/I1-308
+必修
+半
+40
+分發條件
+課程綱要
+44015
+EC4080-*
+知行合一：AI的應用與實踐
+Unity of thought and Action: the implication and implementation of AI.
+客座講者:阮榮裕
+「智慧數據分析與應用」微學程之課程
+[不開放初選]
+王偉芳
+蔡明熹
+3
+WedABC/I1-310
+選修
+全
+30
+分發條件
+課程綱要
+44016
+EC5001-*
+個體經濟理論
+Microeconomic Theory
+[不開放初選]
+黃柏澄
+3
+Wed234/I1-306
+必修
+半
+20
+分發條件
+課程綱要
+44017
+EC5025-*
+環境經濟學
+Environmental economics
+[不開放初選]
+曹書誠
+3
+Mon234/I1-308
+選修
+半
+30
+分發條件
+課程綱要
+44018
+EC5028-*
+金融科技專題(二)
+Topics on Financial Technology (II)
+本門課每隔三週上課3小時,第一周會上課
+[不開放初選]
+楊瑞芬
+1
+Wed9AB/I1-306
+選修
+半
+50
+分發條件
+課程綱要
+44019
+EC7007-*
+經濟專題討論(一)
+Seminar in Economics I
+演講課程。實際授課時間依演講公告。
+[不開放初選]
+1
+TueZ56/I1-306
+必修
+半
+30
+分發條件
+課程綱要
+44020
+EC7016-*
+時間序列分析
+Time Series Analysis
+FM8003合班上課
+[不開放初選]
+姚睿
+3
+Thu234/I1-408
+選修
+半
+15
+分發條件
+課程綱要
+44021
+EC7052-*
+公共經濟專題研究
+Topics in Public Economics
+[不開放初選]
+陳韻旻
+3
+Mon678/I1-526
+選修
+半
+10
+分發條件
+課程綱要
+地址: (32001)桃園縣中壢市五權里2鄰中大路300號 電話: 03-4227151 版權所有: 國立中央大學

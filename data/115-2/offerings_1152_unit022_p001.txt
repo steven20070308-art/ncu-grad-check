@@ -1,0 +1,76 @@
+NCU Course Offerings
+Semester: 1152
+Unit: 理學院
+DeptKey: 1152:1-2000-0
+Page: 1
+Source: https://cis.ncu.edu.tw/Course/main/query/byYears?do=showList&deptKey=1152:1-2000-0&semester=1152
+Retrieved: 2026-12-01
+
+English |
+Site Map |
+使用手冊 |
+1152 |
+線上人數: 62 |
+[ 非選課階段 ]
+相關資訊
+課程查詢
+登入系統
+Home >
+新選課登記系統
+> 課程查詢
+> 依年份查詢
+依年份查詢
+搜尋結果：1152 | 理學院(College of Science)
+流水號
+課號-班別
+課程名稱/備註
+授課教師
+學分
+時間/教室
+選修別
+全/半
+人數限制
+分發條件
+課程綱要
+92001
+SH4021-*
+自然科學領域探究與實作專題及課程設計
+Curriculum design for inquiry and practice:Natural science
+[不開放初選]
+林欣達
+2
+Mon89/LS-519
+必修
+全
+50
+分發條件
+課程綱要
+92002
+SH5002-*
+量子計算
+Quantum Computation
+[不開放初選]
+程思誠
+3
+Tue678/S4-204
+選修
+半
+30
+分發條件
+課程綱要
+92003
+SH5004-*
+量子實驗與實作
+Quantum Experiments and Exercises
+[不開放初選]
+程思誠
+陳彥宏
+陳永富
+3
+Thu234/IL-116
+選修
+半
+無
+分發條件
+課程綱要
+地址: (32001)桃園縣中壢市五權里2鄰中大路300號 電話: 03-4227151 版權所有: 國立中央大學

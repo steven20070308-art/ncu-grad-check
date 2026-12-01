@@ -1,0 +1,111 @@
+NCU Course Offerings
+Semester: 1152
+Unit: 人工智慧國際碩士學位學程
+DeptKey: 1152:1-5207-0
+Page: 1
+Source: https://cis.ncu.edu.tw/Course/main/query/byYears?do=showList&deptKey=1152:1-5207-0&semester=1152
+Retrieved: 2026-12-01
+
+English |
+Site Map |
+使用手冊 |
+1152 |
+線上人數: 63 |
+[ 非選課階段 ]
+相關資訊
+課程查詢
+登入系統
+Home >
+新選課登記系統
+> 課程查詢
+> 依年份查詢
+依年份查詢
+搜尋結果：1152 | 人工智慧國際碩士學位學程(International Graduate Program in Artificial Intelligence)
+流水號
+課號-班別
+課程名稱/備註
+授課教師
+學分
+時間/教室
+選修別
+全/半
+人數限制
+分發條件
+課程綱要
+57001
+AI6002-*
+書報討論 II
+Seminar II
+與SE6033合班上課
+[不開放初選]
+林家瑜
+0
+Wed67/E6-A207
+必修
+半
+無
+分發條件
+課程綱要
+57002
+AI6004-*
+專題討論 II
+Special Topics in Learning Technology II
+[不開放初選]
+蔡宗翰
+鄭旭詠
+孫敏德
+王家慶
+陳弘軒
+韓伯維
+張嘉惠
+許鈞瓏
+王文俊
+鄭永斌
+吳俊緯
+劉晨鐘
+陳慶瀚
+蘇柏齊
+0
+Sat56/*-***
+必修
+半
+無
+分發條件
+課程綱要
+57003
+AI6006-*
+專題討論IV
+Special Topics in Learning Technology IV
+[不開放初選]
+梁德容
+施國琛
+蔡宗翰
+楊鎮華
+陳昱嘉
+楊晧琮
+王家慶
+陳弘軒
+吳俊緯
+陳慶瀚
+蘇柏齊
+0
+Sat56/*-***
+必修
+半
+無
+分發條件
+課程綱要
+57004
+AI6007-*
+人工智慧產業實習
+AI Industry and Internship
+[不開放初選]
+龔存雄
+3
+Sat234/*-***
+必修
+半
+無
+分發條件
+課程綱要
+地址: (32001)桃園縣中壢市五權里2鄰中大路300號 電話: 03-4227151 版權所有: 國立中央大學
