@@ -46,7 +46,7 @@
 - 網頁會依使用環境選擇 AI：在 Claude 中開啟時可使用 Claude；其他情況使用已設定的 Gemini 中繼站，或改貼自己的 Gemini API 金鑰。金鑰只保存在該瀏覽器的 `localStorage`，由瀏覽器直接呼叫 Google。中繼站金鑰存於 Cloudflare Secret，並限制來源網站與每個 IP 的每日呼叫次數，詳見 [`worker/README.md`](worker/README.md)。
 - 課程評價：伺服器只存「無法還原的帳號代碼＋課號＋老師＋選項」，不存信箱、姓名或成績單；登入使用 Firebase Authentication（Google 登入），評價存在 Cloudflare D1；設定步驟見 [`worker/README.md`](worker/README.md)。兩個設定值（`REVIEW_API`、`FIREBASE_CONFIG`）沒填時，網頁不會出現評價功能。
 - 有產生排課建議時，網頁會將該建議附給 AI，讓回答依照試算課表說明。
-- 排課使用內建的 115-1 開課資料（示範用）；要用其他學期，在「更新開課資料」貼上課程查詢頁的內容即可。網頁不會直接連線選課系統。
+- 排課依所選學期使用對應資料：上學期使用 `data/115-1/` 的 115-1 開課資料，下學期使用 `data/115-2/` 的 115-2 開課資料。要用其他學期，可在「更新開課資料」貼上課程查詢頁的內容；網頁不會直接連線選課系統。
 - 網頁核心邏輯 `web/gradcheck.js` 與 Python 規則引擎可用 `node web/test_parity.js` 逐項比對畢業檢核與學分學程結果（下表網頁版獨有的功能不在比對範圍內）。
 
 ### 網頁版與 Python CLI 的功能差異
@@ -183,7 +183,8 @@ Firebase 的 `apiKey` 只用來識別是哪個 Firebase 專案，不是密碼，
 | `rules/*.json` | 各科系、學分學程與領域專長／微學程規則 |
 | `rules/src/` | 科學院規則來源資料與產生程式 |
 | `data/sample_*` | 範例成績資料；課程清單為真實資料，成績為隨機產生 |
-| `data/offerings_*.txt` | 115-1 學期課程查詢資料，供網頁排課建議使用 |
+| `data/115-1/` | 115-1 上學期開課資料，供上學期排課建議使用 |
+| `data/115-2/` | 115-2 下學期開課資料，供下學期排課建議使用 |
 | `web/gradcheck.js` | 網頁版解析、檢核、試算與排課邏輯 |
 | `web/template.html` | 網頁介面模板 |
 | `web/build.py` | 將規則、程式與範例資料組合成 `docs/index.html` |
