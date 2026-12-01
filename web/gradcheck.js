@@ -601,7 +601,46 @@
     return `${Math.floor(idx / 2) + 1}-${idx % 2 + 1}`;
   }
 
-  const api = { guessNextYear: (transcript) => Number(guessNextTerm(transcript).split("-")[0]), guessNextTerm,
+  // ---------- AI 回答顯示：把常見的 Markdown（粗體、條列、標題）轉成 HTML ----------
+  // 先跳脫所有 HTML，再只轉換少數安全的格式，AI 回答裡就算有 <script> 也只會顯示成文字。
+  function renderAnswer(text) {
+    const escHtml = (t) => String(t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const inline = (t) => escHtml(t)
+      .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+      .replace(/__(.+?)__/g, "<strong>$1</strong>")
+      .replace(/`([^`]+)`/g, "<code>$1</code>");
+    const out = [];
+    const stack = [];  // 目前開著的清單：{ tag, indent }
+    const closeTo = (indent) => {
+      while (stack.length && stack[stack.length - 1].indent >= indent) out.push(`</li></${stack.pop().tag}>`);
+    };
+    for (const raw of String(text || "").replace(/\r/g, "").split("\n")) {
+      const item = raw.match(/^(\s*)(?:([*\-•+])|(\d+)[.)、])\s+(.*)$/);
+      if (item) {
+        const indent = item[1].replace(/\t/g, "  ").length, tag = item[2] ? "ul" : "ol";
+        const top = stack[stack.length - 1];
+        if (top && indent > top.indent) {
+          out.push(`<${tag}>`); stack.push({ tag, indent });
+        } else {
+          closeTo(indent + 1);  // 關掉比這一項更深的清單
+          const cur = stack[stack.length - 1];
+          if (cur && cur.indent === indent && cur.tag === tag) out.push("</li>");
+          else { if (cur && cur.indent === indent) closeTo(indent); out.push(`<${tag}>`); stack.push({ tag, indent }); }
+        }
+        out.push(`<li>${inline(item[4])}`);
+        continue;
+      }
+      if (!raw.trim()) { closeTo(0); continue; }
+      const head = raw.match(/^\s*#{1,6}\s+(.*)$/);
+      if (stack.length && /^\s+\S/.test(raw) && !head) { out.push(`<br>${inline(raw.trim())}`); continue; }  // 清單項目的接續行
+      closeTo(0);
+      out.push(head ? `<p><strong>${inline(head[1])}</strong></p>` : `<p>${inline(raw.trim())}</p>`);
+    }
+    closeTo(0);
+    return out.join("");
+  }
+
+  const api = { renderAnswer, guessNextYear: (transcript) => Number(guessNextTerm(transcript).split("-")[0]), guessNextTerm,
                 parseOfferings, planNextTerm, DAYS, PERIODS, passed, countedRecords, duplicateCodes, parse, parseTable, parseManual, buildCatalog, check, checkProgram,
                 slimReport, audit, SYSTEM_PROMPT, IN_PROGRESS };
   if (typeof module !== "undefined") module.exports = api;

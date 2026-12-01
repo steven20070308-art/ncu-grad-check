@@ -169,5 +169,13 @@ for (const id of DEPTS) {
   eq(`${id}：min_more 不會低估分類缺口`, bad, 0);
 }
 
+// AI 回答顯示：粗體、條列、巢狀條列轉成 HTML，且一律先跳脫 HTML
+eq("AI 回答：粗體", G.renderAnswer("結論：**還不能畢業**！"), "<p>結論：<strong>還不能畢業</strong>！</p>");
+eq("AI 回答：巢狀條列", G.renderAnswer("* **未完成**：\n  * 院訂必修還差 3 學分\n* 提醒"),
+  "<ul><li><strong>未完成</strong>：<ul><li>院訂必修還差 3 學分</li></ul></li><li>提醒</li></ul>");
+eq("AI 回答：編號清單", G.renderAnswer("1. 甲\n2. 乙"), "<ol><li>甲</li><li>乙</li></ol>");
+eq("AI 回答：HTML 一律跳脫", G.renderAnswer("<img src=x onerror=alert(1)> **<b>x</b>**"),
+  "<p>&lt;img src=x onerror=alert(1)&gt; <strong>&lt;b&gt;x&lt;/b&gt;</strong></p>");
+
 console.log(fail ? `✗ ${fail} / ${total} 項不一致` : `✓ ${total} 項全部一致：${DEPTS.length} 個科系 × 60 份隨機成績單 × 2 種模式，加上解析與稽核`);
 process.exit(fail ? 1 : 0);

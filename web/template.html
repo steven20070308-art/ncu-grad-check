@@ -161,7 +161,12 @@ details .chips { margin-top: 8px; }
 .rv-stars span { font-size: 26px; line-height: 1; color: var(--line); padding: 2px; }
 .rv-stars span.on { color: var(--warn); }
 .rv-stars input:focus-visible + span { outline: 2px solid var(--accent); border-radius: 4px; }
-.answer { white-space: pre-wrap; font-size: 14.5px; line-height: 1.75; margin: 0; }
+.answer { font-size: 14.5px; line-height: 1.75; margin: 0; }
+.answer p { margin: 0 0 8px; }
+.answer ul, .answer ol { margin: 0 0 8px; padding-left: 1.4em; }
+.answer li { margin: 2px 0; }
+.answer li > ul, .answer li > ol { margin: 2px 0 4px; }
+.answer code { font-size: 13px; background: var(--chip, #eef2f1); padding: 0 4px; border-radius: 4px; }
 .notes { margin: 0; padding-left: 18px; font-size: 13px; color: var(--muted); display: grid; gap: 4px; }
 footer { font-size: 12.5px; color: var(--muted); }
 footer a { color: var(--accent); }
@@ -328,7 +333,7 @@ footer a { color: var(--accent); }
             <p class="hint">金鑰只存在這台裝置的瀏覽器裡，網頁會直接拿它向 Google 送出問題，不會經過其他伺服器、也不會上傳到 GitHub。送出的只有檢核摘要，沒有原始成績單。用公用電腦記得按「清除」。</p>
           </details>
           <p class="hint" id="ai-status">AI 只能引用檢核結果裡的數字；回答後會自動稽核。</p>
-          <p class="answer" id="ai-answer"></p>
+          <div class="answer" id="ai-answer"></div>
         </section>
       </div>
 
@@ -1346,11 +1351,11 @@ async function initAI() {
       let res;
       if (sample) {
         setStatus("AI 回答中…");
-        const r = await sample(input, { modelTier: "quick", cache: false, onText: ({ text }) => { out.textContent = text; } });
+        const r = await sample(input, { modelTier: "quick", cache: false, onText: ({ text }) => { out.innerHTML = G.renderAnswer(text); } });
         res = { text: r.text, via: "Claude" };
       } else if (AI_PROXY && !key) res = await askProxy(input, setStatus);
       else res = await askGemini(input, key, setStatus);
-      out.textContent = res.text;
+      out.innerHTML = G.renderAnswer(res.text);  // 粗體、條列正常顯示；內容先跳脫，不會執行 HTML
       const flags = G.audit(res.text, report, q);
       status.innerHTML = (flags.length
         ? `<span class="pill ask">稽核</span> 回答中的數字 ${flags.join("、")} 不在檢核結果裡，請自行確認。`
