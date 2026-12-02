@@ -1,0 +1,36 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: ET
+Retrieved: 2026-12-02
+Course rows: 2
+Source pages: See sources.csv
+
+04001
+ET7002-*
+書報討論
+Seminar
+與ET7004合班上課。
+[不開放初選]
+黃春嘉
+1
+Wed34/R2-203
+必修
+半
+無
+分發條件
+課程綱要
+
+04002
+ET7004-*
+書報討論
+Seminar
+與ET7002合班上課。
+[不開放初選]
+黃春嘉
+1
+Wed34/R2-203
+必修
+半
+無
+分發條件
+課程綱要

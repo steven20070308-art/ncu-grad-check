@@ -1,0 +1,71 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: NLA
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 5
+Source pages: See sources.csv
+54011
+NLA001-*
+書報討論
+Seminar
+施如齡
+2
+ThuAB/E6-A406
+必修
+半
+無
+分發條件
+課程綱要
+
+54012
+NLA003-*
+學習深論
+Advanced Seminar in Learning Theories
+廖長彥
+3
+TueABC/E6-A408
+選修
+半
+無
+分發條件
+課程綱要
+
+54013
+NLA005-*
+互動設計
+Interaction Design
+[已停開]
+陳攸華
+3
+WedABC/E6-A406
+選修
+半
+無
+分發條件
+課程綱要
+
+54014
+NLA007-*
+數位遊戲式學習設計
+Design of digital game-based learning
+楊接期
+3
+MonABC/E6-A408
+選修
+半
+無
+分發條件
+課程綱要
+
+54015
+NLA036-*
+人工智慧與學習科技
+Artificial Intelligence and Learning Technology
+吳穎沺
+3
+FriABC/E6-A406
+選修
+半
+無
+分發條件
+課程綱要

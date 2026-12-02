@@ -1,0 +1,106 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: BAA
+Retrieved: 2026-12-02
+Course rows: 7
+Source pages: See sources.csv
+
+41055
+BAA001-*
+管理會計
+Management Accounting
+另行安排時間表
+[不開放初選]
+蔡文賢
+3
+Sat567/I1-305
+必修
+半
+無
+分發條件
+課程綱要
+
+41056
+BAA006-*
+財報分析與企業評價
+Financial Statement Analysis and Business Valuation
+[不開放初選]
+黃承祖
+3
+ThuABC/I1-305
+選修
+半
+無
+分發條件
+課程綱要
+
+41057
+BAA007-*
+組織變革與管理
+Organizational change and management
+[不開放初選]
+李憶萱
+3
+WedABC/I1-007
+選修
+半
+無
+分發條件
+課程綱要
+
+41058
+BAA031-*
+生產與作業管理
+Production and Operations Management
+[不開放初選]
+何應欽
+3
+WedABC/I1-305
+必修
+半
+無
+分發條件
+課程綱要
+
+41059
+BAA034-*
+策略管理
+Strategic Management
+[不開放初選]
+蕭義棋
+3
+TueABC/I1-305
+必修
+半
+無
+分發條件
+課程綱要
+
+41060
+BAA041-*
+資訊技術管理
+Managing Information Technology
+[不開放初選]
+呂俊德
+3
+FriABC/I1-305
+必修
+半
+無
+分發條件
+課程綱要
+
+41061
+BAA052-*
+研究論文寫作Ⅱ
+Research Methodology Ⅱ
+選課前須已繳交論文指導同意書
+[不開放初選]
+沈建文
+3
+SunABC/I1-305
+必修
+半
+無
+分發條件
+課程綱要

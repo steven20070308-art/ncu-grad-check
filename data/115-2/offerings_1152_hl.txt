@@ -1,0 +1,75 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: HL
+Retrieved: 2026-12-02
+Course rows: 5
+Source pages: See sources.csv
+
+72001
+HL5008-*
+歷史語言學
+Historical Linguistics
+[不開放初選]
+鄭曉峯
+3
+Thu567/HK-303
+選修
+半
+無
+分發條件
+課程綱要
+
+72002
+HL5022-*
+漢文典籍之客語音讀研究
+Seminar on Hakka Literary Pronunciations
+[不開放初選]
+3
+Thu234/HK-418
+選修
+半
+無
+分發條件
+課程綱要
+
+72003
+HL5030-*
+漢語方言通論
+Introduction to Chinese Dialects
+[不開放初選]
+陳秀琪
+3
+Wed678/HK-502
+必修
+半
+無
+分發條件
+課程綱要
+
+72004
+HL5032-*
+語言學方法論
+Linguistic Theories and Methodology
+[不開放初選]
+鄭曉峯
+3
+Wed234/HK-303
+必修
+半
+無
+分發條件
+課程綱要
+
+72005
+HL5034-*
+專題討論
+Seminar on Special Issues
+[不開放初選]
+黃菊芳
+3
+Tue234/HK-315
+必修
+半
+無
+分發條件
+課程綱要

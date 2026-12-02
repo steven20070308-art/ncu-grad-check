@@ -1,0 +1,147 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: SG
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 9
+Source pages: See sources.csv
+87001
+SG5001-*
+電力電子電路分析與設計
+Analysis and Design of Power Electronics
+與EE8090合班授課
+廖益弘
+3
+Thu234/E6-B518
+選修
+半
+25
+分發條件
+課程綱要
+
+87002
+SG5002-*
+電力系統故障分析
+Power System Fault Analysis
+與EE8070合班授課
+陳正一
+3
+Mon234/E1-223
+選修
+半
+無
+分發條件
+課程綱要
+
+87003
+SG5004-*
+電力品質訊號處理
+Signal Processing of Power Quality Disturbances
+與EE8077合班授課
+陳正一
+3
+Wed234/E1-223
+選修
+半
+無
+分發條件
+課程綱要
+
+87004
+SG5005-*
+智慧型控制系統設計與應用
+Design and Applications of Intelligent Control Systems
+與EE8058合班授課
+林法正
+3
+Fri234/E1-120
+選修
+半
+25
+分發條件
+課程綱要
+
+87005
+SG5006-*
+人工智慧
+Artificial Intelligence
+[已停開]
+與CE6020、MB5077合班授課
+張嘉惠
+3
+Thu234/E6-A306
+選修
+半
+無
+分發條件
+課程綱要
+
+87006
+SG5007-*
+物聯網技術
+Internet of Things Technology
+與CO6060合班授課
+胡誌麟
+3
+Mon567/E1-219
+選修
+半
+15
+分發條件
+課程綱要
+
+87007
+SG5009-*
+氫能與燃料電池
+Hydrogen Energy and Fuel Cells
+與ER6017合班授課
+曾重仁
+3
+Mon567/E2-411
+選修
+半
+10
+分發條件
+課程綱要
+
+87008
+SG5015-*
+書報討論
+Seminar
+實際上課時間及地點將另行通知。
+林志棟
+江康鈺
+錢樺
+李勝偉
+高嘉謙
+韋安琪
+胡誌麟
+陳震宇
+曾重仁
+何旻哲
+陳正一
+江姿萱
+張君名
+林景崎
+廖益弘
+林智揚
+0
+Tue1/TR-501
+Wed1/TR-501
+必修
+半
+無
+分發條件
+課程綱要
+
+87009
+SG5026-*
+電動車整合系統
+Electric vehicle Integration System
+賴慶明
+3
+Tue567/TR-503
+選修
+半
+10
+分發條件
+課程綱要

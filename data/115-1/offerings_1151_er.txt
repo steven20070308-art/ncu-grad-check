@@ -1,0 +1,100 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: ER
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 7
+Source pages: See sources.csv
+38001
+ER5003-*
+專題討論(I)
+Seminar (I)
+陳苡榕
+0
+Tue78/E4-251
+必修
+半
+無
+分發條件
+課程綱要
+
+38002
+ER5042-*
+照明系統
+Lighting System
+韋安琪
+3
+Wed34Z/E2-410
+選修
+半
+40
+分發條件
+課程綱要
+
+38003
+ER5050-*
+能源技術創意實作Ⅰ
+Research Project on Energy Technology Ⅰ
+陳震宇
+3
+WedZ56/E2-305
+選修
+半
+25
+分發條件
+課程綱要
+
+38004
+ER6010-*
+計算流體力學
+Computational Fluid Dynamics
+[已停開]
+王淵弘
+3
+TueZ5/E2-410
+Tue6/E1-410
+選修
+半
+60
+分發條件
+課程綱要
+
+38005
+ER6017-*
+氫能與燃料電池
+Hydrogen Energy and Fuel Cells
+全部使用密碼卡，請於第一節上課領取。與SG5009合班
+曾重仁
+3
+Mon567/E2-411
+選修
+半
+40
+分發條件
+課程綱要
+
+38006
+ER6021-*
+微流體導論
+Introduction to Microfluidics
+曹嘉文
+3
+Fri234/E2-306
+選修
+半
+30
+分發條件
+課程綱要
+
+38007
+ER5052-*
+電化學能源系統
+Electrochemical Energy Systems
+建議先修(ME2071)熱力學
+陳震宇
+3
+Thu234/E2-411
+選修
+半
+30
+分發條件
+課程綱要

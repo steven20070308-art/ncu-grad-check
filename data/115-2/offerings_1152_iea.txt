@@ -1,0 +1,95 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: IEA
+Retrieved: 2026-12-02
+Course rows: 6
+Source pages: See sources.csv
+
+81011
+IEA004-*
+產業經濟分析(一)
+Industrial Economics Analysis I
+時間：六或日整天9:00~17:00(所辦排定後通知)，教室：I-406
+[不開放初選]
+蔡栢昇
+邱俊榮
+3
+Sat234/I-406
+必修
+半
+無
+分發條件
+課程綱要
+
+81012
+IEA005-*
+計量經濟分析
+Economics Analysis
+時間：六或日9:00~17:00(所辦排定後通知)，教室：I-406
+[不開放初選]
+劉家樺
+3
+Sun234/I-406
+必修
+半
+無
+分發條件
+課程綱要
+
+81013
+IEA009-*
+碩士論文(一)
+Topics in Thesis Research Ⅰ
+[不開放初選]
+鄭婷嫻
+3
+Fri788/I-823
+必修
+半
+無
+分發條件
+課程綱要
+
+81014
+IEA012-*
+碩士論文(二)
+Topics in Thesis Research Ⅱ
+[不開放初選]
+鄭婷嫻
+3
+FriABC/I-406
+必修
+半
+無
+分發條件
+課程綱要
+
+81015
+IEA021-*
+國際經濟與企業創新
+International Economics and Enterprise Innovation
+六或日9:00~17:00整天或晚上(所辦排定後通知)
+[不開放初選]
+鄒孟文
+3
+Sat567/I-807
+選修
+半
+無
+分發條件
+課程綱要
+
+81016
+IEA025-*
+國際公司治理專題
+Seminar on International Corporate Governance
+時間：六或日整天9:00~17:00(所辦排定後通知)
+[不開放初選]
+鄭婷嫻
+3
+Sun234/I-907
+選修
+半
+無
+分發條件
+課程綱要

@@ -1,0 +1,97 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: AS
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 7
+Source pages: See sources.csv
+29001
+AS6001-*
+書報討論 I
+Seminar I
+陳婷琬
+1
+Wed34/S4-914
+必修
+半
+無
+分發條件
+課程綱要
+
+29002
+AS6047-*
+觀測天文學
+Observational Astronomy
+陳婷琬
+3
+Tue567/S4-914
+必修
+半
+無
+分發條件
+課程綱要
+
+29003
+AS6074-*
+星球大氣與結構
+Stellar Atmosphere and Structure
+101學年起博士班必選
+陳文屏
+3
+Thu678/S4-914
+必修
+半
+無
+分發條件
+課程綱要
+
+29004
+AS6076-*
+大尺度結構與宇宙論
+Large-scale Structure and Cosmology
+潘彥丞
+3
+Mon567/S4-914
+選修
+半
+無
+分發條件
+課程綱要
+
+29005
+AS6081-*
+太陽系外行星系統
+Exoplanets
+葉永烜
+2
+Thu34/S4-914
+選修
+半
+無
+分發條件
+課程綱要
+
+29006
+AS6095-*
+天文資訊分析
+Astroinformatics
+木下大輔
+3
+Mon234/S4-914
+選修
+半
+無
+分發條件
+課程綱要
+
+29007
+AS8010-*
+天文學前緣研討I
+Frontiers in Astronomy I
+潘彥丞
+1
+Fri6/S4-1013
+選修
+半
+無
+分發條件
+課程綱要

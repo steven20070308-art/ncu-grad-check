@@ -1,0 +1,84 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: BMA
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 6
+Source pages: See sources.csv
+85030
+BMA001-*
+微型化生醫感測設計與臨床應用
+Design of Wearable /Personal Monitoring Devices
+羅孟宗
+3
+Sat678/R3-106
+選修
+半
+無
+分發條件
+課程綱要
+
+85031
+BMA002-*
+統計機器學習基礎與案例實作
+Introduction to statistical machine learning and its application
+林澂
+3
+Sat34Z/R3-106
+選修
+半
+無
+分發條件
+課程綱要
+
+85032
+BMA003-*
+嵌入式系統
+Embedded system
+黃貞翰
+3
+WedABC/R3-106
+選修
+半
+無
+分發條件
+課程綱要
+
+85033
+BMA007-*
+深度學習程式入門
+Introduction to programming skills of deep learning
+上課時間：6月27日~8月30日每週六10:00-13:00、14:00-17:00；7月25日、8月1日彈性教學三小時
+陳健章
+3
+Sun234/R3-106
+選修
+半
+無
+分發條件
+課程綱要
+
+85034
+BMA008-*
+微奈米科技暨感測元件導論
+Introduction to Nanosensor Technology
+楊伯康
+3
+ThuABC/R3-106
+選修
+半
+無
+分發條件
+課程綱要
+
+85035
+BMA009-*
+論文研究I
+Thesis Research I
+教授群
+3
+Sat9AB/*-***
+必修
+半
+無
+分發條件
+課程綱要

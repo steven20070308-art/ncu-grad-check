@@ -1,0 +1,145 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: MEA
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 10
+Source pages: See sources.csv
+33074
+MEA001-*
+專題討論(I)
+Seminar I
+上課時間:11:30-12:20
+崔海平
+1
+Sat4/E2-221
+必修
+半
+無
+分發條件
+課程綱要
+
+33075
+MEA003-*
+專題討論(Ⅲ)
+Seminar III
+上課時間:13:00-13:50
+鍾志昂
+1
+Sat5/E2-221
+必修
+半
+無
+分發條件
+課程綱要
+
+33076
+MEA005-*
+論文研究(Ⅱ)
+Thesis Research II
+上課時間地點另與指導教授約定
+教授群
+3
+必修
+半
+無
+分發條件
+課程綱要
+
+33077
+MEA012-*
+放電加工
+Electrical Discharge Machining
+上課時間:8:30~11:20
+崔海平
+3
+Sat123/E2-221
+選修
+半
+無
+分發條件
+課程綱要
+
+33078
+MEA023-*
+創意工程設計與發明
+Innovative Engineering Design and Invention
+上課時間:18:40~21:30
+蕭述三
+3
+MonABC/E4-452
+選修
+半
+無
+分發條件
+課程綱要
+
+33079
+MEA028-*
+應用光學
+Applied Optics
+上課時間:18:40~21:30
+陳奇夆
+3
+ThuABC/E2-221
+選修
+半
+無
+分發條件
+課程綱要
+
+33080
+MEA040-*
+工程數值方法
+Engineering Numerical Methods
+上課時間:14:00~16:50
+鍾志昂
+3
+Sat678/E2-221
+選修
+半
+無
+分發條件
+課程綱要
+
+33081
+MEA048-*
+光學機構設計實務
+Opto-Mechanical Design
+[已停開]
+上課時間:18:40~21:30
+陳怡呈
+3
+WedABC/E4-452
+選修
+半
+無
+分發條件
+課程綱要
+
+33082
+MEA058-*
+深度學習
+Deep Learning
+上課時間:18:40~21:30
+林智揚
+3
+TueABC/E2-308
+選修
+半
+無
+分發條件
+課程綱要
+
+33083
+MEA060-*
+數位建模與製造
+Digital modeling and fabrication
+上課時間:18:40~21:30
+廖昭仰
+3
+FriABC/E2-308
+選修
+半
+無
+分發條件
+課程綱要

@@ -1,0 +1,67 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: NI
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 4
+Source pages: See sources.csv
+82001
+NI5001-*
+基礎神經科學入門
+Introduction to Neuroscience
+教室：中研院跨領域研究大樓C101
+陳志成
+3
+Wed5/*-中7 *
+Wed6/中-7 *
+Wed7/中7-
+必修
+半
+無
+分發條件
+課程綱要
+
+82002
+NI5003-*
+跨領域神經科學講座(一)
+Interdisciplinary Lecture I
+教室：中研院跨領域研究大樓B100
+郭紘志
+1
+Fri6/*-中7 *
+Fri7/中-7 *
+Fri8/中7-
+必修
+半
+無
+分發條件
+課程綱要
+
+82003
+NI5005-*
+專題討論(一)
+Neuroscience Seminar I
+教室：中研院跨領域研究大樓B100
+黃怡萱
+1
+Mon5/*-中7 *
+Mon6/中-7
+必修
+半
+無
+分發條件
+課程綱要
+
+82004
+NI5011-*
+進階專題討論(一)
+Neuroscience Seminar
+教室：中研院跨領域研究大樓C101
+郭紘志
+1
+Tue5/*-中7 *
+Tue6/中-7
+必修
+半
+無
+分發條件
+課程綱要

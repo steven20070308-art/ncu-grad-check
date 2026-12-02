@@ -1,0 +1,228 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: LG
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 17
+Source pages: See sources.csv
+74001
+LG0017-*
+地方政治與文化
+Local politics and culture in Taiwan
+傅寶玉
+2
+Mon56/HK-116
+選修
+半
+50
+分發條件
+課程綱要
+
+74002
+LG1001-*
+憲法(一)
+Constitutional Law(一)
+董保城
+3
+Thu678/HK-116
+必修
+半
+50
+分發條件
+課程綱要
+
+74003
+LG1003-*
+民法總則(一)
+Civil Code - General Principles(Ⅰ)
+黃育玲
+2
+Thu34/HK-116
+必修
+半
+50
+分發條件
+課程綱要
+
+74004
+LG1008-*
+行政學
+Public Administration
+許雲翔
+2
+Wed34/HK-116
+必修
+半
+50
+分發條件
+課程綱要
+
+74005
+LG1010-*
+社會學
+Introductory Sociology
+李廣均
+2
+Wed78/HK-210
+必修
+半
+50
+分發條件
+課程綱要
+
+74006
+LG5028-*
+憲法研究專題
+Seminar on Constitution
+鍾國允
+3
+Mon678/HK-103
+選修
+半
+無
+分發條件
+課程綱要
+
+74007
+LG5042-*
+公司法專題研究
+Seminar on Company Law
+楊君仁
+3
+Wed234/HK-513
+選修
+半
+無
+分發條件
+課程綱要
+
+74008
+LG5060-*
+公共行政專題
+Seminar on Public Administration
+黃之棟
+3
+Thu567/HK-103
+選修
+半
+無
+分發條件
+課程綱要
+
+74009
+LG5079-*
+公共管理專題
+Seminar on Public Management
+許雲翔
+3
+Tue567/HK-103
+選修
+半
+無
+分發條件
+課程綱要
+
+74010
+LG5122-*
+科技偵查與隱私權
+High Tech Investigation and Privacy
+溫祖德
+3
+Tue678/HK-513
+選修
+半
+無
+分發條件
+課程綱要
+
+74011
+LG5126-*
+勞動政策專題
+Seminar on Labor Policy
+許雲翔
+3
+Fri234/HK-513
+選修
+半
+無
+分發條件
+課程綱要
+
+74012
+LG5134-*
+公共政策專題
+Seminar on public policy
+黃之棟
+3
+Wed567/HK-513
+選修
+半
+15
+分發條件
+課程綱要
+
+74013
+LG5135-*
+族群政治與文化專題研究
+Seminar on Ethnic Politics and Culture
+傅寶玉
+3
+Wed567/HK-304
+選修
+半
+無
+分發條件
+課程綱要
+
+74014
+LG5136-*
+移民、社會與政策：1949專題
+Migrants, Society and Policy: Selected Topics of 1949
+[已停開]
+李廣均
+3
+Mon567/HK-513
+選修
+半
+20
+分發條件
+課程綱要
+
+74015
+LG5141-*
+保險法專題研究
+Seminar on Insurance Law
+Hybrid Class
+陳俊元
+3
+Wed9AB/HK-103
+選修
+半
+無
+分發條件
+課程綱要
+
+74025
+LG1005-*
+刑法總則(一)
+Criminal Law-General Principles(Ⅰ)
+楊廼軒
+3
+Fri567/HK-115
+必修
+半
+無
+分發條件
+課程綱要
+
+74026
+LG0008-*
+刑事訴訟法
+Criminal Procedure Law
+楊廼軒
+3
+Tue567/HK-204
+選修
+半
+無
+分發條件
+課程綱要

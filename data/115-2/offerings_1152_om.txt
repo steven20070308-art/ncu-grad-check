@@ -1,0 +1,61 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: OM
+Retrieved: 2026-12-02
+Course rows: 4
+Source pages: See sources.csv
+
+33084
+OM5003-*
+自動化光學檢測
+Automatic Optical Inspection
+[不開放初選]
+李朱育
+3
+WedZ56/E2-308
+選修
+半
+60
+分發條件
+課程綱要
+
+33085
+OM5006-*
+光學機構系統設計與分析
+Design and Analysis of Opto-Mechanical Systems
+[不開放初選]
+陳怡呈
+3
+WedZ56/E4-452
+選修
+半
+50
+分發條件
+課程綱要
+
+33086
+OM6002-*
+書報討論(II)
+Seminar II
+[不開放初選]
+0
+Tue78/E4-251
+必修
+半
+無
+分發條件
+課程綱要
+
+33087
+OM6030-*
+光機電技術應用之創新實作
+Innovative Implementation of Opto-Mechatronics Technology Application
+[不開放初選]
+陳奇夆
+3
+Mon234/E2-305
+選修
+半
+25
+分發條件
+課程綱要

@@ -1,0 +1,115 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: LI
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 8
+Source pages: See sources.csv
+17001
+LI6014-*
+教育研究法
+Methods of Educational Research
+學習所碩一生預選
+張立杰
+3
+Wed234/LS-420
+必修
+半
+無
+分發條件
+課程綱要
+
+17002
+LI6040-*
+書報討論
+Seminar
+學習所學生優先
+張佩芬
+0
+Wed89/LS-502
+必修
+半
+無
+分發條件
+課程綱要
+
+17003
+LI6042-*
+認知心理學總論
+General Cognitive Psychology
+學習所學生優先
+趙子揚
+3
+Thu234/LS-519
+選修
+半
+無
+分發條件
+課程綱要
+
+17004
+LI6044-*
+學習與教學導論
+Introduction to learning and instruction
+學習所碩一生預選
+劉旨峯
+3
+Wed567/LS-419
+必修
+半
+無
+分發條件
+課程綱要
+
+17005
+LI7044-*
+多元、平等、融合：理論與實務思辨
+Diversity, equity, and inclusive education: Theories and practices
+學習所學生優先
+呂依蓉
+3
+Mon567/LS-419
+選修
+半
+無
+分發條件
+課程綱要
+
+17006
+LI7061-*
+課程設計與評鑑
+The Framework of Instructional Design
+學習所學生優先
+張佩芬
+3
+Wed567/LS-405
+選修
+半
+無
+分發條件
+課程綱要
+
+17007
+LI7084-*
+新興教育議題專題研究
+Study on Emerging Issues in Education
+許宏儒
+3
+Tue678/LS-502
+選修
+半
+無
+分發條件
+課程綱要
+
+17008
+LI8002-*
+高等質性研究
+Advanced issues in Qualitative Research
+詹明峯
+3
+Wed234/LS-519
+選修
+半
+無
+分發條件
+課程綱要

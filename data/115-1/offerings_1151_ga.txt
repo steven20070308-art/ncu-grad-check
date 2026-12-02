@@ -1,0 +1,91 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: GA
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 4
+Source pages: See sources.csv
+65001
+GA1001-*
+地球系統科學研究專題導論
+Introduction to Earth System Science Research
+吳祚任
+趙吉光
+郭力維
+鍾高陞
+王儷樵
+王士榮
+葉一慶
+陳婷琬
+鄭芳怡
+莊佩涓
+黃志誠
+林映岑
+倪春發
+1
+Mon6/S-118
+必修
+半
+無
+分發條件
+課程綱要
+
+65002
+GA1002-*
+基礎程式語言
+Programming language
+1.限地科院學士班
+2.人數上限24人
+林彥宇
+陳建志
+2
+Mon78/S-218
+選修
+半
+24
+分發條件
+課程綱要
+
+65003
+GA3001-*
+專題研究I
+Special Topics I
+顏宏元
+吳祚任
+趙吉光
+張起維
+董家鈞
+朱延祥
+張偉裕
+黃文正
+林映岑
+2
+Sat56/S-112
+必修
+半
+無
+分發條件
+課程綱要
+
+65004
+GA4001-*
+專題研究III
+Special Topics III
+吳祚任
+趙吉光
+郭力維
+林彥宇
+王儷樵
+董家鈞
+鄭芳怡
+葉永烜
+詹忠翰
+莊佩涓
+林殿順
+黃文正
+2
+Sat12/*-***
+必修
+半
+無
+分發條件
+課程綱要

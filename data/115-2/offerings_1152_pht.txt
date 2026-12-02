@@ -1,0 +1,271 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: PHT
+Retrieved: 2026-12-02
+Course rows: 16
+Source pages: See sources.csv
+
+22072
+PHT010-*
+計算材料
+Computational Materials Science
+限中研院國際研究生院MST學程學生修習，Thursday 9:10-12:00，中研院原分所311室
+[不開放初選]
+陳賜原
+3
+Thu2/*-中2 *
+Thu3/中-2 *
+Thu4/中2-
+選修
+半
+無
+分發條件
+課程綱要
+
+22073
+PHT016-*
+高等物理化學II
+Advanced Physical Chemistry (II)
+限中研院國際研究生院MST學程學生修習。一/9:10-10:00、三/10:10-12:00, 台大化學館121R
+[不開放初選]
+陳賜原
+3
+Mon2/*-台3 *
+Wed3/台-3 *
+Wed4/台3-
+選修
+半
+無
+分發條件
+課程綱要
+
+22074
+PHT020-*
+高等材料化學
+Advanced Chemistry of Materials
+限中研院國際研究生院MST學程學生修習。Tuesday 13:30-16:20。中研院化學所B105
+[不開放初選]
+陳賜原
+3
+Tue5/*-中8 *
+Tue6/中-8 *
+Tue7/中8-
+選修
+半
+無
+分發條件
+課程綱要
+
+22075
+PHT031-*
+專題演講I
+Colloquium I
+限中研院國際研究生院MST學程學生修習。與PHT032合班上課，六/15:30-17:30，中研院原分所浦大邦紀念講堂。實際上課時間，依任課老師規定。
+[不開放初選]
+陳賜原
+0
+Sat7/*-中3 *
+Sat8/中-3
+選修
+半
+無
+分發條件
+課程綱要
+
+22076
+PHT032-*
+專題演講II
+Colloquium II
+限中研院國際研究生院MST學程學生修習。與PHT031合班上課，六/15:30-17:30，中研院原分所浦大邦紀念講堂。實際上課時間，依任課老師規定。
+[不開放初選]
+陳賜原
+0
+Sat7/*-中3 *
+Sat8/中-3
+選修
+半
+無
+分發條件
+課程綱要
+
+22077
+PHT043-*
+固態物理專題：進階與應用
+Special Topics on Solid State Physics: Advances and Applications
+限中研院國際研究生院MST學程學生修習。Monday 14:20~17:20。台大物理R618
+[不開放初選]
+陳賜原
+3
+Mon6/*-台5 *
+Mon7/台-5 *
+Mon8/台5-
+選修
+半
+無
+分發條件
+課程綱要
+
+22078
+PHT062-*
+奈米科技進階_化學
+Advanced Nanotechnology_Chemistry
+限中研院國際研究生院MST學程學生修習。五/9:30-12:30,中研院物理所P101 (for Chemistry Background students: Course content is Basic Physics)
+[不開放初選]
+陳賜原
+3
+Fri2/*-中4 *
+Fri3/中-4 *
+Fri4/中4-
+選修
+半
+無
+分發條件
+課程綱要
+
+22079
+PHT064-A
+初級中文二
+Elementary Chinese II
+限中研院國際研究生院MST學程學生修習。外籍生必修。二/18:30-21:30,中研院國際研究生教學研究大樓
+[不開放初選]
+陳賜原
+0
+TueA/*-中5 *
+TueB/中-5 *
+TueC/中5-
+選修
+半
+無
+分發條件
+課程綱要
+
+22080
+PHT064-B
+初級中文二
+Elementary Chinese II
+限中研院國際研究生院MST學程學生修習 三/18:30~21:30。中研院國際生教學研究大樓R207
+[不開放初選]
+陳賜原
+0
+WedA/*-中5 *
+WedB/中-5 *
+WedC/中5-
+選修
+半
+無
+分發條件
+課程綱要
+
+22081
+PHT072-*
+分子科學與技術專題研究II
+Special Studies on Topics about Molecular Science and Technology II
+限中研院國際研究生院MST學程學生修習。六/12:00~15:00，中研院原分所311室。實際上課時間，依任課老師規定。
+[不開放初選]
+陳賜原
+0
+SatZ/*-中2 *
+Sat5/中-2 *
+Sat6/中2-
+選修
+半
+無
+分發條件
+課程綱要
+
+22082
+PHT073-*
+分子科學與技術書報討論暨演練I
+Seminar Presentation on Topics about Molecular Science and Technology I
+限中研院國際研究生院MST學程學生修習。與PHT074、PHT075合班上課，六/9:00-11:00，中研院原分所311室。實際上課時間，依任課老師規定。
+[不開放初選]
+陳賜原
+2
+Sat2/*-中2 *
+Sat3/中-2
+選修
+半
+無
+分發條件
+課程綱要
+
+22083
+PHT074-*
+分子科學與技術書報討論暨演練II
+Seminar Presentation on Topics about Molecular Science and Technology II
+限中研院國際研究生院MST學程學生修習。與PHT073、PHT075合班上課，六/9:00-11:00，中研院原分所311室。實際上課時間，依任課老師規定。
+[不開放初選]
+陳賜原
+2
+Sat2/*-中2 *
+Sat3/中-2
+選修
+半
+無
+分發條件
+課程綱要
+
+22084
+PHT075-*
+分子科學與技術書報討論暨演練III
+Seminar Presentation on Topics about Molecular Science and Technology III
+限中研院國際研究生院MST學程學生修習。與PHT074、PHT073合班上課，六/9:00-11:00，中研院原分所311室。實際上課時間，依任課老師規定。
+[不開放初選]
+陳賜原
+2
+Sat2/*-中2 *
+Sat3/中-2
+選修
+半
+無
+分發條件
+課程綱要
+
+22085
+PHT077-*
+尖端材料之基礎與應用
+Advanced Materials: Fundamentals and Applications
+限中研院國際研究生院MST學程學生修習。一/9:10-12:10。台大凝態中心212室。
+[不開放初選]
+陳賜原
+3
+Mon234/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+22086
+PHT085-*
+量子材料的對稱性與電子結構
+Symmetry and Electronic Structure in Quantum Materials: From Tight-Binding to Spintronics
+限中研院國際研究生院MST學程學生修習。五/9:10-12:00. 中研院原分所311室
+[不開放初選]
+陳賜原
+3
+Fri2/*-中2 *
+Fri3/中-2 *
+Fri4/中2-
+選修
+半
+無
+分發條件
+課程綱要
+
+22087
+PHT087-*
+振動光譜分析：實驗與第一性原理方法
+Vibrational Spectroscopy Analysis: Experimental and First-Principles Methods
+限中研院國際研究生院MST學程學生修習。Tuesday 9:10~12:00。中研院原分所311室
+[不開放初選]
+陳賜原
+3
+Tue2/*-中2 *
+Tue3/中-2 *
+Tue4/中2-
+選修
+半
+無
+分發條件
+課程綱要

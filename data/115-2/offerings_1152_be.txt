@@ -1,0 +1,147 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: BE
+Retrieved: 2026-12-02
+Course rows: 10
+Source pages: See sources.csv
+
+90001
+BE5008-*
+生物技術概論
+Introduction to Biotechnology
+[不開放初選]
+鄭宇哲
+3
+Wed789/R3-117
+選修
+半
+30
+分發條件
+課程綱要
+
+90002
+BE5013-*
+統計與實驗設計
+Statistics and Experimental Design
+[不開放初選]
+林澂
+3
+Mon567/R3-113
+選修
+半
+無
+分發條件
+課程綱要
+
+90003
+BE5022-*
+奈米科技應用導論
+Introduction of Nanotechnology
+[不開放初選]
+李宇翔
+3
+Thu234/R3-112
+選修
+半
+20
+分發條件
+課程綱要
+
+90004
+BE5026-*
+表面分析與工程
+Surface characterization and Engineering
+[不開放初選]
+楊伯康
+3
+Tue234/R3-113
+選修
+半
+20
+分發條件
+課程綱要
+
+90005
+BE5041-*
+生技醫材設計與開發
+Biotechnology medical design and development
+[不開放初選]
+黃貞翰
+3
+Wed234/R3-106
+選修
+半
+無
+分發條件
+課程綱要
+
+90006
+BE5053-*
+動物及非動物檢測技術應用於再生醫療
+Application of Animal and Non-Animal Testing Technologies in Regenerative Medicine
+[不開放初選]
+陳靖昀
+2
+Tue34/R3-106
+選修
+半
+30
+分發條件
+課程綱要
+
+90007
+BE5054-*
+體外細胞培養設計應用於非動物替代模型
+In-vitro Cell Culture Design Applied to Non-Animal Alternative Models
+[不開放初選]
+陳靖昀
+3
+Fri234/R3-112
+選修
+半
+30
+分發條件
+課程綱要
+
+90008
+BE5059-*
+數位精準醫療之生醫資料處理
+Biomedical Data Processing in Digital Health
+[不開放初選]
+陳純娟
+3
+Wed234/R3-117
+選修
+半
+無
+分發條件
+課程綱要
+
+90009
+BE5061-*
+進階文獻導讀II
+Advanced Journal Review II
+與SB7038合班上課
+[不開放初選]
+楊伯康
+0
+Tue67/R3-103
+必修
+半
+無
+分發條件
+課程綱要
+
+90010
+BE5062-*
+永續生醫與生醫新創實務
+Sustainable Biomedical Science and Innovation Practice
+[不開放初選]
+陳靖昀
+3
+Thu234/R3-117
+選修
+半
+無
+分發條件
+課程綱要

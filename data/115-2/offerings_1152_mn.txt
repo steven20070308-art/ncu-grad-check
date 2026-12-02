@@ -1,0 +1,64 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: MN
+Retrieved: 2026-12-02
+Course rows: 4
+Source pages: See sources.csv
+
+05001
+MN3001-*
+全民國防教育軍事訓練-國防政策
+All-out Defense Education Military Training - National Defense Policies
+曾修過同一科課程、外籍生(含陸生)不得選修本門課程。授課教師：謝淳良
+[不開放初選]
+1
+Tue78/TR-A205
+選修
+半
+60
+分發條件
+課程綱要
+
+05002
+MN3002-*
+全民國防教育軍事訓練-國際情勢
+All-out Defense Education Military Training - International Situations
+曾修過同一科課程、外籍生(含陸生)不得選修本門課程。授課教師：謝淳良
+[不開放初選]
+1
+Tue56/TR-A203
+選修
+半
+100
+分發條件
+課程綱要
+
+05003
+MN3004-*
+全民國防教育軍事訓練-國防科技
+All-out Defense Education Military Training - Defense Technology
+曾修過同一科課程、外籍生(含陸生)不得選修本門課程
+[不開放初選]
+藍建武
+1
+Tue56/TR-A204
+選修
+半
+60
+分發條件
+課程綱要
+
+05004
+MN3005-*
+全民國防教育軍事訓練-全民國防
+All-out Defense Education Military Training - Civil Defense
+曾修過同一科課程、外籍生(含陸生)不得選修本門課程
+[不開放初選]
+曾有志
+1
+Tue56/TR-A205
+選修
+半
+60
+分發條件
+課程綱要

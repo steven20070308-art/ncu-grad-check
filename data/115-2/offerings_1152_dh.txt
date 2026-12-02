@@ -1,0 +1,48 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: DH
+Retrieved: 2026-12-02
+Course rows: 3
+Source pages: See sources.csv
+
+79001
+DH7017-*
+客家語文進階(含方法論)專題
+Seminar on Advanced Hakka linguistics
+[不開放初選]
+羅肇錦
+3
+Fri678/HK-502
+選修
+半
+無
+分發條件
+課程綱要
+
+79002
+DH7018-*
+客家政治經濟進階(含方法論)專題
+Seminar on Advanced Political Economy (Methodology)
+[不開放初選]
+周錦宏
+3
+Wed567/HK-303
+選修
+半
+無
+分發條件
+課程綱要
+
+79003
+DH7028-*
+書報討論
+Seminar
+[不開放初選]
+張翰璧
+3
+Tue567/HK-502
+選修
+半
+無
+分發條件
+課程綱要

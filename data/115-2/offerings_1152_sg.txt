@@ -1,0 +1,108 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: SG
+Retrieved: 2026-12-02
+Course rows: 7
+Source pages: See sources.csv
+
+87001
+SG5003-*
+切換式電能轉換器
+Switching Mode Power Converters
+與EE8086合班授課
+[不開放初選]
+廖益弘
+3
+Thu234/E6-B518
+選修
+半
+無
+分發條件
+課程綱要
+
+87002
+SG5008-*
+太陽能工程
+Solar Energy Engineering
+與ER6008合班授課
+[不開放初選]
+韋安琪
+3
+Thu34Z/E2-220
+選修
+半
+4
+分發條件
+課程綱要
+
+87003
+SG5010-*
+高等電機控制
+Advanced Electric Motor Drives and Control
+與EE8052合班授課
+[不開放初選]
+林法正
+3
+Fri234/E1-123
+選修
+半
+無
+分發條件
+課程綱要
+
+87004
+SG5016-*
+書報討論
+Seminar
+[不開放初選]
+許樹坤
+0
+Mon1/TR-503
+Tue1/TR-503
+必修
+半
+無
+分發條件
+課程綱要
+
+87005
+SG5027-*
+綠能總論
+General introduction to green energy
+[不開放初選]
+許樹坤
+3
+Tue789/S-215-1
+必修
+半
+30
+分發條件
+課程綱要
+
+87006
+SG5028-*
+綠能科技專題研討
+Seminar on Green Energy Technology
+[不開放初選]
+賴慶明
+3
+Thu567/TR-503
+選修
+半
+10
+分發條件
+課程綱要
+
+87007
+SG5029-*
+深度學習
+Deep Learning
+[不開放初選]
+林智揚
+3
+Mon678/TR-501
+選修
+半
+20
+分發條件
+課程綱要

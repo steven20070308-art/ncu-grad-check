@@ -1,0 +1,196 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: SL
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 13
+Source pages: See sources.csv
+99001
+SL5001-*
+永續發展專題探討
+Seminar on Sustainable Development
+[已停開]
+與MB5076合班授課
+李河清
+3
+Tue567/TR-501
+選修
+半
+無
+分發條件
+課程綱要
+
+99002
+SL5002-*
+永續製造與企業資源規劃
+Sustainable Manufacturing and ERP
+與MB5064合班授課
+雷鴻村
+3
+Mon234/TR-503
+選修
+半
+35
+分發條件
+課程綱要
+
+99003
+SL5004-*
+企業社會責任
+Corporate Social Responsibility
+SL5004、MB5014、FM6113合班授課
+彭淑卿
+3
+Tue234/I1-406
+選修
+半
+35
+分發條件
+課程綱要
+
+99004
+SL5011-*
+空間資訊數位研究
+Geospatial Digital Study
+與RS5054、HP5054、MB5073合班授課
+劉說安
+3
+Mon678/R2-203
+選修
+半
+30
+分發條件
+課程綱要
+
+99005
+SL5012-*
+永續發展見習：企業與社會部門
+Sustainability in Practice: Corporate and Social Sector
+沈建文
+3
+Mon1/TR-502
+Tue1/TR-502
+Wed1/TR-502
+選修
+半
+35
+分發條件
+課程綱要
+
+99006
+SL5013-*
+永續發展社會實踐專題
+Field Projects in Sustainability
+沈建文
+3
+TueABC/TR-503
+選修
+半
+35
+分發條件
+課程綱要
+
+99007
+SL5014-*
+永續領導力基礎
+Sustainability Leadership Essentials
+SL5014、MB5074合班
+張詠晴
+王群孝
+阮美心
+連婉茜
+劉世慶
+3
+WedABC/TR-501
+必修
+半
+35
+分發條件
+課程綱要
+
+99008
+SL5015-*
+DEI多元平等共融概論
+Introduction to DEI: Diversity, Equity, and Inclusion
+許華倚
+3
+Tue234/TR-503
+選修
+半
+35
+分發條件
+課程綱要
+
+99009
+SL5017-*
+教學課程
+Teaching Experience course
+李韋憲
+王群孝
+沈建文
+劉說安
+1
+MonZ/TR-502
+必修
+半
+無
+分發條件
+課程綱要
+
+99010
+SL5020-*
+永續領導力博士討論班
+Sustainability Leadership Ph.D. Semenar
+李韋憲
+沈建文
+劉說安
+1
+TueZ/TR-502
+必修
+半
+無
+分發條件
+課程綱要
+
+99011
+SL5021-*
+書報討論(國際瞭望大師講座)
+Global Master Lecture Series
+實際課程時間將公告於院網頁 https://sage.ncu.edu.tw/
+沈建文
+0
+Thu1/TR-503
+Fri1/TR-503
+必修
+半
+無
+分發條件
+課程綱要
+
+99012
+SL5022-*
+跨文化管理
+Cross-Cultural Management
+SL5022、HR6094、MB5023合班授課
+杜可婷
+3
+Wed234/I1-505
+選修
+半
+10
+分發條件
+課程綱要
+
+99013
+SL5023-*
+策略管理
+Strategic Management
+[已停開]
+與BA5035合班授課
+鄒承廷
+3
+Mon567/I1-304
+選修
+半
+5
+分發條件
+課程綱要

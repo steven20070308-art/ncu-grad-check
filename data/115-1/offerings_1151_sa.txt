@@ -1,0 +1,184 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: SA
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 13
+Source pages: See sources.csv
+80001
+SA5001-*
+地球環境
+Earth Environment
+張國楨
+3
+Mon678/S-135
+必修
+半
+無
+分發條件
+課程綱要
+
+80002
+SA5005-*
+跨領域空間資料分析與永續應用
+Interdisciplinary Spatial Data Analysis and Sustainable Applications
+陳冠廷
+3
+Thu234/TR-501
+選修
+半
+20
+分發條件
+課程綱要
+
+80003
+SA5020-*
+綠營建產業永續發展
+Green Building Industry Sustainable Development
+與CI6100合班授課
+林志棟
+3
+Mon234/E-117
+選修
+半
+無
+分發條件
+課程綱要
+
+80004
+SA5022-*
+智慧製造實作與專題(I)
+Intelligent manufacturing in practice
+[已停開]
+與ME5205合班授課
+林錦德
+3
+Wed234/E2-308
+選修
+半
+無
+分發條件
+課程綱要
+
+80005
+SA5023-*
+廢棄物處理與循環工程
+Waste Treatment and Recycling Engineering
+與EN6310合班授課
+江康鈺
+3
+Thu678/E3-207
+選修
+半
+5
+分發條件
+課程綱要
+
+80006
+SA5025-*
+分散式網路
+Distributed Networks
+[已停開]
+與CO6055合班授課
+胡誌麟
+3
+Fri234/E1-101
+選修
+半
+25
+分發條件
+課程綱要
+
+80007
+SA5026-*
+離岸風電與多維環境參數與評估
+Offshore Wind Power and Multidimensional Environmental Parameters and Assessment
+高嘉謙
+3
+Wed34Z/TR-503
+選修
+半
+40
+分發條件
+課程綱要
+
+80008
+SA5029-*
+鋰離子電池技術與材料
+Lithium-ion battery technology and materials
+[已停開]
+與CH8126合班授課
+劉奕宏
+3
+Thu567/E-360
+選修
+半
+15
+分發條件
+課程綱要
+
+80009
+SA5030-*
+地球工程概論
+Fundamentals of Geoengineering
+張國楨
+3
+Thu678/TR-503
+選修
+半
+30
+分發條件
+課程綱要
+
+80010
+SA5031-*
+無人機攝影測量
+UAV Photogrammetry
+張國楨
+3
+Wed678/TR-503
+選修
+半
+30
+分發條件
+課程綱要
+
+80011
+SA5040-*
+能源安全
+Energy Security
+趙恭岳老師
+趙恭岳
+3
+Tue678/S-315
+選修
+半
+10
+分發條件
+課程綱要
+
+80012
+SA5041-*
+災害管理中的創新技術與策略
+Innovative Technologies and Strategies in Disaster Management
+鄭錦桐
+3
+Mon9AB/TR-501
+選修
+半
+30
+分發條件
+課程綱要
+
+80013
+SA5042-*
+分析化學於產業排放與溫室氣體監測之應用
+Applications of analytical chemistry in industrial emissions and greenhouse gas monitoring
+授課教室為S254。
+王介亨
+3
+Wed678/*-***
+選修
+半
+無
+分發條件
+課程綱要

@@ -1,0 +1,97 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: AC
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 7
+Source pages: See sources.csv
+49001
+AC6003-*
+財務會計理論
+Financial Accounting
+王曉雯
+3
+Thu234/I1-509
+必修
+半
+20
+分發條件
+課程綱要
+
+49002
+AC6012-*
+資本市場會計
+Accounting Research in the Capital Market
+盧佳琪
+3
+Tue567/I1-509
+選修
+半
+20
+分發條件
+課程綱要
+
+49003
+AC6018-*
+會計研究方法
+Accounting research methods
+陳建中
+3
+Fri234/I1-509
+選修
+半
+20
+分發條件
+課程綱要
+
+49004
+AC6022-*
+會計實務專題Ⅰ
+Seminar on Accounting ApplicationsⅠ
+王曉雯
+1
+Wed3/I1-521
+必修
+半
+20
+分發條件
+課程綱要
+
+49005
+AC6027-*
+會計專題討論
+Seminar on Accounting Application
+顏如君
+1
+Wed4/I1-521
+必修
+半
+20
+分發條件
+課程綱要
+
+49006
+AC6028-*
+財務報表分析
+Financial Statement Analysis
+劉乃熒
+3
+Thu567/I1-509
+選修
+半
+20
+分發條件
+課程綱要
+
+49007
+AC6032-*
+會計資訊系統
+Accounting Information Systems
+與MB5061合班授課
+顏如君
+3
+Wed567/I1-509
+選修
+半
+20
+分發條件
+課程綱要

@@ -1,0 +1,127 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: IL
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 9
+Source pages: See sources.csv
+18001
+IL2401-*
+臺灣電影
+Taiwan Cinemas
+與FR4103合班上課
+倪娃法
+史惟筑
+3
+Tue567/C2-104
+選修
+半
+25
+分發條件
+課程綱要
+
+18002
+IL4202-*
+人文應用專題：歷史導覽
+Project in Humanities: Historical Tour
+已修習通過HI4906歷史導覽者，不得再修此科目。
+陳家豪
+3
+Thu567/A-104
+選修
+半
+50
+分發條件
+課程綱要
+
+18003
+IL4401-*
+動態影像拍攝剪輯
+Filmmaking Basics
+莎瓏．伊斯哈罕布德
+3
+Thu234/C2-104
+選修
+半
+50
+分發條件
+課程綱要
+
+18004
+IL4403-*
+國際電影合作
+International Film Coproduction
+倪娃法
+3
+Wed567/C2-104
+選修
+半
+50
+分發條件
+課程綱要
+
+18005
+IL4404-*
+劇本寫作
+Screenwriting
+莎瓏．伊斯哈罕布德
+3
+Thu678/C2-104
+選修
+半
+50
+分發條件
+課程綱要
+
+18006
+IL4405-*
+電影研究專題
+Seminar on Film Studies
+與EL3070合班上課，此課程為國科會補助美國明尼蘇達大學Jason McGrath教授合作課程
+林文淇
+3
+Wed234/A-116
+選修
+半
+25
+分發條件
+課程綱要
+
+18007
+IL4408-*
+電影研究專題：紀錄片
+Seminar on Film Studies: Documentary Films
+倪娃法
+3
+Mon567/C2-104
+選修
+半
+50
+分發條件
+課程綱要
+
+18008
+IL4601-*
+業界實習
+Internship
+欲選課同學請主動與授課老師聯繫 wafa.ghermani@gmail.com
+倪娃法
+2
+Mon4Z/C2-104
+選修
+半
+10
+分發條件
+課程綱要
+
+18009
+IL1701-*
+人文社會與服務學習一
+Humanities, Social Sciences, and Service-Learning 1
+莎瓏．伊斯哈罕布德
+2
+WedZ5/A-104
+選修
+半
+無
+分發條件
+課程綱要

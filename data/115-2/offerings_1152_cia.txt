@@ -1,0 +1,88 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: CIA
+Retrieved: 2026-12-02
+Course rows: 6
+Source pages: See sources.csv
+
+32077
+CIA003-*
+營建工程品質管理
+Quality Management in Construction Engineering
+[不開放初選]
+林志棟
+3
+Sat234/E-117
+選修
+半
+無
+分發條件
+課程綱要
+
+32078
+CIA021-*
+論文專題(一)
+Topic Research(一)
+[不開放初選]
+3
+SatABC/E-106
+選修
+半
+無
+分發條件
+課程綱要
+
+32079
+CIA033-*
+論文專題(二)
+Topic Research (二)
+[不開放初選]
+3
+SatABC/E-117
+選修
+半
+無
+分發條件
+課程綱要
+
+32080
+CIA034-*
+最佳化理論在土木工程之應用
+Application of Optimal Theory to Civil Engineering
+[不開放初選]
+顏上堯
+3
+Sat678/E-254
+選修
+半
+無
+分發條件
+課程綱要
+
+32081
+CIA050-*
+災害風險管理
+Disaster Risk Management
+[不開放初選]
+許文科
+3
+WedABC/E-254
+選修
+半
+無
+分發條件
+課程綱要
+
+32082
+CIA059-*
+山坡地工程
+Slopeland Engineering
+[不開放初選]
+洪汶宜
+3
+MonABC/E-254
+選修
+半
+無
+分發條件
+課程綱要

@@ -1,0 +1,83 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: IP
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 5
+Source pages: See sources.csv
+56001
+IP1001-*
+資電工程概論
+Introduction to Electrical and Computer Engineering
+[已停開]
+陳聿廣
+2
+Fri78/E1-111
+必修
+半
+120
+分發條件
+課程綱要
+
+56002
+IP2001-*
+資電專題實作(I)
+Independent study of electrical and computer engineering (I)
+選修此門課同學請務必填寫「大學部專題修課同意書」、「大學部專題指導教授確認表」並於加退選結束前交回系辦領取密碼卡。
+周立德
+傅家相
+龔存雄
+陳昱嘉
+吳曉光
+黃郁惠
+鄭國興
+鄭永斌
+葉士青
+唐英瓚
+李進福
+3
+Sat789/E1-107
+必修
+半
+無
+分發條件
+課程綱要
+
+56003
+IP1002-*
+大師論壇
+Masters Forum
+龔存雄
+2
+Fri78/E1-111
+必修
+半
+120
+分發條件
+課程綱要
+
+56004
+IP1003-*
+資訊平權與社會服務修復實踐I
+Information Equity and Social Service Restorative Practices I
+鼓勵外院系(非資電院學士班)學生修讀，須對USR及人文社會關懷感興趣，請務必於第一週上課出席拿取密碼卡，事先mail授課老師了解課程內容。
+龔存雄
+3
+Tue789/E1-111
+必修
+半
+無
+分發條件
+課程綱要
+
+56005
+IP1004-*
+資訊平權與社會服務修復實踐II
+Information Equity and Social Service Restorative Practices II
+[已停開]
+龔存雄
+3
+必修
+半
+無
+分發條件
+課程綱要

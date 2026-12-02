@@ -1,0 +1,126 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: LGA
+Retrieved: 2026-12-02
+Course rows: 8
+Source pages: See sources.csv
+
+74013
+LGA004-*
+公私協力專題
+Seminar on Public-private Collaboration
+[不開放初選]
+孫煒
+3
+WedABC/HK-418
+選修
+半
+無
+分發條件
+課程綱要
+
+74014
+LGA006-*
+論文寫作專題
+Seminar of Thesis Writing
+[不開放初選]
+鍾國允
+3
+FriABC/HK-103
+必修
+半
+無
+分發條件
+課程綱要
+
+74015
+LGA008-*
+社會科學方法論
+Seminar on Social Science Research Methods
+[不開放初選]
+李廣均
+3
+MonABC/HK-103
+選修
+半
+16
+分發條件
+課程綱要
+
+74016
+LGA010-*
+行政法專題研究
+Seminar on Administrative Law
+[不開放初選]
+陳英鈐
+3
+TueABC/HK-103
+選修
+半
+無
+分發條件
+課程綱要
+
+74017
+LGA016-*
+碩士論文Ⅱ
+Topics in Thesis Research Ⅱ
+詳細上課時間及地點請依各指導教授規定
+[不開放初選]
+許雲翔
+傅寶玉
+鍾國允
+陳英鈐
+楊廼軒
+李廣均
+溫祖德
+黃之棟
+3
+SatABC/HK-103
+必修
+半
+無
+分發條件
+課程綱要
+
+74018
+LGA017-*
+稅法專題研究
+[已停開]
+Seminar on Tax Law
+[不開放初選]
+3
+FriABC/HK-103
+選修
+半
+無
+分發條件
+課程綱要
+
+74019
+LGA018-*
+證據法專題研究
+Seminar on Evidence law
+[不開放初選]
+溫祖德
+3
+ThuABC/HK-103
+選修
+半
+無
+分發條件
+課程綱要
+
+74020
+LGA021-*
+公司法專題研究
+Seminar on Company Law
+[不開放初選]
+楊君仁
+3
+WedABC/HK-103
+選修
+半
+無
+分發條件
+課程綱要

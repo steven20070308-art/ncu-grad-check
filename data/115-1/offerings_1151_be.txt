@@ -1,0 +1,144 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: BE
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 10
+Source pages: See sources.csv
+90001
+BE5007-*
+細胞生理學與細胞培養
+Cell Physiology and Cell Culture
+鄭宇哲
+3
+Wed789/R3-112
+選修
+半
+30
+分發條件
+課程綱要
+
+90002
+BE5017-*
+醫學影像處理
+Biomedical Image Processing
+陳純娟
+3
+Mon567/R3-113
+選修
+半
+30
+分發條件
+課程綱要
+
+90003
+BE5018-*
+系統神經科學
+Systems Neuroscience
+陳純娟
+3
+Thu234/R3-117
+選修
+半
+30
+分發條件
+課程綱要
+
+90004
+BE5029-*
+電腦輔助醫學診斷
+Computer-aided diagnosis on medical imaging
+黃輝揚
+3
+Mon234/R3-113
+選修
+半
+無
+分發條件
+課程綱要
+
+90005
+BE5036-*
+解剖生理與臨床醫學工程
+Anatomy, Physiology and Medical Engineering
+林澂
+陳純娟
+黃貞翰
+李宇翔
+楊伯康
+黃輝揚
+羅孟宗
+陳健章
+陳靖昀
+3
+Wed234/R3-113
+選修
+半
+無
+分發條件
+課程綱要
+
+90006
+BE5046-*
+奈米生醫光電
+Bionanophotonics
+黃貞翰
+3
+Fri234/R3-117
+選修
+半
+25
+分發條件
+課程綱要
+
+90007
+BE5047-*
+生醫研究之商化與法規概述
+Overview of Commercialization and Regulations in Biomedical Research
+陳靖昀
+3
+Fri234/S1-226
+選修
+半
+30
+分發條件
+課程綱要
+
+90008
+BE5050-*
+微奈米材料暨元件技術導論
+Introduction to Nanomaterials & Device Technology
+楊伯康
+3
+Mon678/R3-402
+選修
+半
+30
+分發條件
+課程綱要
+
+90009
+BE5058-*
+生成式人工智慧模型簡介
+Introduction to Generative AI Models
+陳健章
+3
+Thu567/R3-112
+選修
+半
+無
+分發條件
+課程綱要
+
+90010
+BE5060-*
+進階文獻導讀I
+Advanced Journal Review I
+與SB7029合班授課
+陳靖昀
+0
+Tue67/R3-103
+必修
+半
+無
+分發條件
+課程綱要

@@ -1,0 +1,116 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: SD
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 7
+Source pages: See sources.csv
+86001
+SD5001-*
+淨零碳排實務探討
+Practical Discussion on Net Zero Emission
+鍾文杰
+郭子鈺
+3
+Thu567/TR-501
+選修
+半
+30
+分發條件
+課程綱要
+
+86002
+SD5004-*
+工程材料之減碳減排原理與其應用
+The principal and application of Carbon emission reduction for engineering material
+授課教師:陳世晃、鄭以揚
+陳世晃
+3
+Mon234/TR-501
+選修
+半
+30
+分發條件
+課程綱要
+
+86003
+SD5009-*
+材料電化學
+Electrochemistry of Materials
+與MS5045合班授課
+江姿萱
+3
+Thu234/E6-B142
+選修
+半
+20
+分發條件
+課程綱要
+
+86004
+SD5011-*
+地熱資源調查與實作
+Geothermal Resource Survey and Implementation
+與AG7123合班授課
+盧乙嘉
+2
+Wed56/S-130
+選修
+半
+20
+分發條件
+課程綱要
+
+86005
+SD5014-*
+儲氫技術
+Hydrogen Storage Technologies
+沈家傑
+3
+Wed234/TR-501
+選修
+半
+30
+分發條件
+課程綱要
+
+86006
+SD5025-*
+書報討論
+Seminar
+實際上課時間及地點將另行通知。
+江康鈺
+李勝偉
+王冠文
+曾重仁
+何旻哲
+張嘉惠
+沈家傑
+江姿萱
+林殿順
+蘇清源
+洪緯璿
+盧乙嘉
+陳世晃
+黃柏榮
+0
+Tue1/TR-503
+Wed1/TR-503
+必修
+半
+無
+分發條件
+課程綱要
+
+86007
+SD5017-*
+材料物理化學
+Physical Chemistry of Materials
+與MS5028合班授課
+洪緯璿
+3
+Tue234/E6-B142
+選修
+半
+10
+分發條件
+課程綱要

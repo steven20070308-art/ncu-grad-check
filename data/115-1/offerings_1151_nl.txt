@@ -1,0 +1,143 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: NL
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 10
+Source pages: See sources.csv
+54001
+NL6001-*
+書報討論
+Seminar
+陳攸華
+0
+Thu56/E6-A406
+必修
+半
+無
+分發條件
+課程綱要
+
+54002
+NL6011-*
+專題討論
+Special Topics in Learning Technology
+陳攸華
+洪暉鈞
+吳穎沺
+黃武元
+施如齡
+陳德懷
+廖長彥
+楊接期
+0
+Sat78/*-***
+選修
+全
+無
+分發條件
+課程綱要
+
+54003
+NL6032-*
+學習深論
+Advanced Seminar in Learning Theories
+廖長彥
+3
+Tue567/E6-A408
+選修
+半
+30
+分發條件
+課程綱要
+
+54004
+NL6046-*
+數位遊戲式學習設計
+Design of Digital Game-Based Learning
+楊接期
+3
+Mon567/E6-A408
+選修
+半
+30
+分發條件
+課程綱要
+
+54005
+NL6048-*
+高互動多媒體之研究
+High Interaction in Multimedia
+黃武元
+3
+Tue234/E6-A408
+選修
+半
+30
+分發條件
+課程綱要
+
+54006
+NL7034-*
+人工智慧在教育的應用
+Artificial Intelligence in Education
+[已停開]
+吳穎沺
+3
+Thu789/E6-A406
+選修
+半
+30
+分發條件
+課程綱要
+
+54007
+NL7037-*
+學術英文
+Academic English
+陳攸華
+3
+Wed789/E6-A406
+選修
+半
+無
+分發條件
+課程綱要
+
+54008
+NL7047-*
+跨域設計與創新科技
+Interdisciplinary Design and Innovative Technology
+施如齡
+3
+Wed567/E6-A408
+選修
+半
+30
+分發條件
+課程綱要
+
+54009
+NL7053-*
+人文AI之厚數據學習分析
+Humanistic AI and Thick Data Learning
+施如齡
+3
+Thu234/E6-A406
+選修
+半
+30
+分發條件
+課程綱要
+
+54016
+NL7032-*
+資訊科技在科學教育上的應用
+Application of Information Technology in Science Education
+吳穎沺
+3
+Fri789/E6-A406
+選修
+半
+30
+分發條件
+課程綱要

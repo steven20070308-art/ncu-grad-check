@@ -1,0 +1,91 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: COA
+Retrieved: 2026-12-02
+Course rows: 6
+Source pages: See sources.csv
+
+53027
+COA021-*
+論文Ⅱ
+Thesis Ⅱ
+請務必找到指導教授後，方可修此課程。
+[不開放初選]
+陳逸民
+3
+SatABC/E1-101
+必修
+半
+50
+分發條件
+課程綱要
+
+53028
+COA026-*
+數位通訊基頻電路設計
+Design of Digital Baseband Circuit for Digital Communications
+[不開放初選]
+陳逸民
+3
+FriABC/E1-101
+選修
+半
+50
+分發條件
+課程綱要
+
+53029
+COA029-*
+行動通訊系統架構技術
+Mobile Network Architecture
+[不開放初選]
+許獻聰
+3
+ThuABC/E1-105
+選修
+半
+50
+分發條件
+課程綱要
+
+53030
+COA031-*
+寬頻傳輸技術
+Broadband Transmission Technology
+[不開放初選]
+張大中
+3
+TueABC/E1-304
+選修
+半
+20
+分發條件
+課程綱要
+
+53031
+COA033-*
+通訊人工智慧
+Artificial Intelligence for Communications
+[不開放初選]
+沈立翔
+3
+MonABC/E1-101
+選修
+半
+50
+分發條件
+課程綱要
+
+53032
+COA102-*
+專題討論
+Seminar
+[不開放初選]
+陳逸民
+1
+Sat34/E1-101
+必修
+半
+50
+分發條件
+課程綱要

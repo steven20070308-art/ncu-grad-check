@@ -1,0 +1,96 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: EI
+Retrieved: 2026-12-02
+Course rows: 6
+Source pages: See sources.csv
+
+31001
+EI2101-*
+專題製作Ⅰ
+Special Projects I
+實際上課時間依指導教授規定
+[不開放初選]
+蔡錫錚
+1
+SatB/*-***
+必修
+半
+無
+分發條件
+課程綱要
+
+31002
+EI2202-*
+專題製作Ⅱ
+Special ProjectsⅡ
+實際上課時間依指導教授規定
+[不開放初選]
+蔡錫錚
+1
+SatA/*-***
+必修
+半
+無
+分發條件
+課程綱要
+
+31003
+EI3103-*
+社會實踐專題 I
+Social Practice Project I
+[不開放初選]
+蔡錫錚
+3
+SatABC/*-***
+必修
+半
+無
+分發條件
+課程綱要
+
+31004
+EI3104-*
+社會實踐專題 II
+Social Practice Project II
+實際上課時間依指導教授規定。
+※分發條件：(1)系所：限工學院學士班。
+[不開放初選]
+蔡錫錚
+3
+SunZ/*-***
+必修
+半
+無
+分發條件
+課程綱要
+
+31005
+EI3202-*
+專題製作 IV
+Special Projects IV
+實際上課時間依指導教授規定
+[不開放初選]
+蔡錫錚
+1
+SatA/*-***
+必修
+半
+無
+分發條件
+課程綱要
+
+31006
+EI4301-*
+畢業專題
+Capstone Project
+實際上課時間依指導教授規定
+[不開放初選]
+蔡錫錚
+3
+SatA/*-***
+必修
+半
+無
+分發條件
+課程綱要

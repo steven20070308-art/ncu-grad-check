@@ -1,0 +1,188 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: PD
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 14
+Source pages: See sources.csv
+14001
+PD1101-*
+哲學概論
+Introduction to Philosophy
+潘怡帆
+3
+Mon234/C2-101
+選修
+半
+50
+分發條件
+課程綱要
+
+14002
+PD2203-*
+哲思方法
+Philosophical Methodology
+黃雅嫺
+3
+Wed234/A-110
+選修
+半
+50
+分發條件
+課程綱要
+
+14003
+PD5053-*
+中國哲學史專題I
+Topics on the History of Chinese Philosophy I
+蘇子媖
+3
+Wed678/LS-301
+選修
+半
+15
+分發條件
+課程綱要
+
+14004
+PD5150-*
+宗教哲學與生命教育
+Philosophy of Religion and Life Education
+115學年度起僅限學士班修習
+陸敬忠
+3
+Mon789/C2-112
+選修
+半
+50
+分發條件
+課程綱要
+
+14005
+PD6009-*
+中國哲學專題Ⅰ
+Seminar in Chinese PhilosophyⅠ
+黃崇修
+3
+Thu678/LS-322
+選修
+半
+25
+分發條件
+課程綱要
+
+14006
+PD6035-*
+宋明儒學專家研究IV
+Seminar of Song-Ming Philosophers IV
+楊祖漢
+3
+Thu234/LS-301
+選修
+半
+15
+分發條件
+課程綱要
+
+14007
+PD6360-*
+中國哲學經典詮釋
+Interpretation of Classics of Chinese Philosophy
+蘇子媖
+3
+Mon234/LS-322
+選修
+半
+25
+分發條件
+課程綱要
+
+14008
+PD7259-*
+西方哲學專題I
+Seminar in Western Philosophy I
+黃雅嫺
+3
+Wed678/C2-439
+選修
+半
+25
+分發條件
+課程綱要
+
+14009
+PD8010-*
+高達美詮釋學之體系性研究
+Systemic Thinking of Gadamer’s Hermeneutics
+陸敬忠
+3
+Wed234/LS-322
+選修
+半
+25
+分發條件
+課程綱要
+
+14010
+PD8030-*
+海德格的《存有與時間》
+Heidegger’s Being and Time
+孫雲平
+3
+Thu234/LS-322
+選修
+半
+25
+分發條件
+課程綱要
+
+14011
+PD8040-*
+美德倫理學與儒家
+Virtue Ethics and Confucianism
+李彥儀
+3
+Wed234/LS-301
+選修
+半
+15
+分發條件
+課程綱要
+
+14012
+PD8041-*
+荀子哲學
+The Philosophy of Xunzi
+李彥儀
+3
+Wed678/LS-322
+選修
+半
+15
+分發條件
+課程綱要
+
+14013
+PD8050-*
+布朗肖專題研究 I
+Blanchot Studies I
+潘怡帆
+3
+Mon678/LS-322
+選修
+半
+25
+分發條件
+課程綱要
+
+14014
+PD8051-*
+梅洛龐蒂哲學
+Philosophy of Merleau-Ponty
+潘怡帆
+3
+Tue678/LS-322
+選修
+半
+25
+分發條件
+課程綱要

@@ -1,0 +1,121 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: CNA
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 8
+Source pages: See sources.csv
+35008
+CNA001-*
+專案人力資源管理
+Project Human Resource Management
+上課時間:星期四18:30~21:30
+王群孝
+3
+ThuABC/E6-A413
+必修
+半
+無
+分發條件
+課程綱要
+
+35009
+CNA005-*
+專案成本管理
+Project Cost Management
+上課時間:星期四18:30~21:30
+陳介豪
+3
+ThuABC/E6-A422
+必修
+半
+無
+分發條件
+課程綱要
+
+35010
+CNA006-*
+專案採購管理
+Project Procurement Management
+楊智斌
+3
+Sat567/E6-A422
+必修
+半
+無
+分發條件
+課程綱要
+
+35011
+CNA007-*
+專案品質管理
+Project Quality Management
+王翰翔
+3
+Sat567/E6-A413
+必修
+半
+無
+分發條件
+課程綱要
+
+35012
+CNA008-*
+專案合約管理
+Project Contract Management
+王伯儉
+3
+Sat234/E6-A413
+選修
+半
+無
+分發條件
+課程綱要
+
+35013
+CNA011-*
+論文專題(一)
+Topic Research I
+王翰翔
+謝定亞
+陳介豪
+楊智斌
+3
+SatABC/E6-A416
+必修
+半
+無
+分發條件
+課程綱要
+
+35014
+CNA012-*
+論文專題(二)
+Topic Research II
+王翰翔
+謝定亞
+陳介豪
+楊智斌
+3
+SunABC/E6-A416
+必修
+半
+無
+分發條件
+課程綱要
+
+35015
+CNA013-*
+工程研究方法與專題討論
+Engineering Research Methodology & Special Topics
+王翰翔
+謝定亞
+陳介豪
+姚乃嘉
+楊智斌
+3
+Sat234/E6-A422
+選修
+半
+無
+分發條件
+課程綱要

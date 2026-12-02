@@ -1,0 +1,102 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: NLA
+Retrieved: 2026-12-02
+Course rows: 6
+Source pages: See sources.csv
+
+54009
+NLA008-*
+論文研究（Ⅱ）
+Thesis Study（Ⅱ）
+[不開放初選]
+陳攸華
+洪暉鈞
+吳穎沺
+黃武元
+施如齡
+陳德懷
+廖長彥
+楊接期
+3
+選修
+半
+無
+分發條件
+課程綱要
+
+54010
+NLA016-*
+論文研究（Ⅰ）
+Thesis Study（Ⅰ）
+[不開放初選]
+陳攸華
+洪暉鈞
+吳穎沺
+黃武元
+施如齡
+陳德懷
+廖長彥
+楊接期
+3
+選修
+半
+無
+分發條件
+課程綱要
+
+54011
+NLA018-*
+數位學習研究方法
+Research methods of e-learning
+[不開放初選]
+洪暉鈞
+3
+WedABC/E6-A406
+選修
+半
+無
+分發條件
+課程綱要
+
+54012
+NLA030-*
+科技輔助知識創新教育
+Technology-Supported Education for Knowledge Creation and Innovation
+[不開放初選]
+吳穎沺
+3
+ThuABC/E6-A406
+選修
+半
+無
+分發條件
+課程綱要
+
+54013
+NLA040-*
+數位學習質性研究
+Qualitative Research of Digital Learning
+[不開放初選]
+施如齡
+3
+MonABC/E6-A406
+選修
+半
+無
+分發條件
+課程綱要
+
+54014
+NLA046-*
+議題實境遊戲設計
+Issue-Based Reality Games Design
+[不開放初選]
+廖長彥
+3
+TueABC/E6-A408
+選修
+半
+無
+分發條件
+課程綱要

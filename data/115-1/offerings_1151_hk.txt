@@ -1,0 +1,337 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: HK
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 25
+Source pages: See sources.csv
+77001
+HK1001-A
+基礎客語Ⅰ
+Basic Hakka DialectⅠ
+1.第一次上課未出席，務必向授課教師請假，否則扣學期總成績。 2.前兩週未出席者，授課教師有權退選該生。3.另有課後練習須與老師約定時間參與
+賴維凱
+2
+Wed78/HK-216
+必修
+全
+50
+分發條件
+課程綱要
+
+77002
+HK1001-B
+基礎客語Ⅰ
+Basic Hakka DialectⅠ
+黃雯君
+2
+Wed78/HK-116
+必修
+全
+50
+分發條件
+課程綱要
+
+77003
+HK1005-*
+社會學
+Sociology
+賴守誠
+2
+Thu34/HK-115
+必修
+全
+50
+分發條件
+課程綱要
+
+77004
+HK1009-*
+客家文化概論
+Hakka Culture
+周錦宏
+2
+Mon67/HK-115
+必修
+全
+50
+分發條件
+課程綱要
+
+77005
+HK2001-A
+進階客語Ⅰ
+Advanced Hakka dialect
+1.第一次上課未出席，務必向授課教師請假，否則扣學期總成績。 2.前兩週未出席者，授課教師有權退選該生。3.另有課後練習須與老師約定時間參與
+賴維凱
+2
+Tue56/HK-216
+必修
+全
+50
+分發條件
+課程綱要
+
+77006
+HK2001-B
+進階客語Ⅰ
+Advanced Hakka dialect
+黃雯君
+2
+Thu56/HK-104
+必修
+全
+50
+分發條件
+課程綱要
+
+77007
+HK2023-*
+地方政府與自治
+Local Government and Politics
+王保鍵
+3
+Fri567/HK-104
+選修
+半
+50
+分發條件
+課程綱要
+
+77008
+HK2025-*
+語言學概論
+Introduction to Linguistics
+鄭曉峯
+3
+Thu234/HK-104
+必修
+半
+50
+分發條件
+課程綱要
+
+77009
+HK2027-*
+客語概論
+An Introduction to Hakka
+黃雯君
+3
+Mon234/HK-104
+必修
+半
+50
+分發條件
+課程綱要
+
+77010
+HK2029-*
+文學概論與客家文學
+ntroduction to Literature and Hakka Literature
+黃菊芳
+3
+Thu567/HK-115
+必修
+半
+50
+分發條件
+課程綱要
+
+77011
+HK2031-*
+傳播理論與數位行銷
+Communication theory and Digital marketing
+黃文珊
+3
+Fri234/HK-116
+必修
+半
+50
+分發條件
+課程綱要
+
+77012
+HK2035-*
+文化人類學
+Cultural Anthropology
+蔡芬芳
+3
+Wed567/HK-115
+必修
+半
+50
+分發條件
+課程綱要
+
+77013
+HK2039-*
+政治學
+Political Science
+周錦宏
+3
+Wed234/HK-115
+必修
+半
+50
+分發條件
+課程綱要
+
+77014
+HK2043-*
+客家語文創作
+Hakka Language and Literature Creation
+1.第一次上課未出席，務必向授課教師請假，否則扣學期總成績。 2.前兩週未出席者，授課教師有權退選該生。
+賴維凱
+2
+Tue78/HK-216
+選修
+半
+50
+分發條件
+課程綱要
+
+77015
+HK3023-*
+環境資源與地方活化
+Environmental Resources and Regional Regeneration
+劉小蘭
+3
+Thu567/HK-210
+選修
+半
+50
+分發條件
+課程綱要
+
+77016
+HK3024-*
+閩南語概論
+Introduction to Taiwanese (Southern Min)
+鄭曉峯
+2
+Mon34/HK-115
+選修
+半
+50
+分發條件
+課程綱要
+
+77017
+HK3037-*
+社會調查與統計
+Social Survey and Statistics
+張陳基
+3
+Thu234/HK-216
+必修
+半
+50
+分發條件
+課程綱要
+
+77018
+HK4006-*
+英文寫作與口說
+English Writing and Speaking
+闕郁軒
+0
+Tue9A/HK-204
+選修
+半
+50
+分發條件
+課程綱要
+
+77019
+HK4019-*
+綠色產業與地方社會
+Green Industries and Regional Development
+劉小蘭
+3
+Mon567/HK-104
+選修
+半
+50
+分發條件
+課程綱要
+
+77020
+HK4021-*
+專題製作與實習
+Seminar and Internship Program
+蔡芬芳
+鄭曉峯
+黃雯君
+賴守誠
+2
+Sat34/HK-115
+必修
+半
+無
+分發條件
+課程綱要
+
+77021
+HK4027-*
+企業與環境倫理
+Business and Environmental Ethics
+[已停開]
+石慧瑩
+3
+Fri234/HK-104
+選修
+半
+50
+分發條件
+課程綱要
+
+77022
+HK4032-*
+治理與客庄發展
+Governance and Development in Hakka region
+劉小蘭
+3
+Tue567/HK-210
+選修
+半
+50
+分發條件
+課程綱要
+
+77023
+HK4033-*
+公共管理
+Public Management
+曾建元
+3
+Wed678/HK-104
+選修
+半
+50
+分發條件
+課程綱要
+
+77024
+HK4042-*
+認同研究
+Study on Identity
+蔡芬芳
+3
+Tue567/HK-104
+選修
+半
+50
+分發條件
+課程綱要
+
+77025
+HK4048-*
+客家民間文學與田野調查
+Hakka Folk Literature and Field Research
+賴文英
+3
+Wed234/HK-104
+選修
+半
+50
+分發條件
+課程綱要

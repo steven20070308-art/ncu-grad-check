@@ -1,0 +1,115 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: NI
+Retrieved: 2026-12-02
+Course rows: 7
+Source pages: See sources.csv
+
+82001
+NI5004-*
+跨領域神經科學講座(二)
+Interdisciplinary Lecture
+[不開放初選]
+張智宏
+1
+Fri789/S5-603-1
+必修
+半
+無
+分發條件
+課程綱要
+
+82002
+NI5006-*
+神經科學論文的寫作與表達
+Neuroscience thesis writing and presentation
+中研院跨領域研究大樓B100，授課教師：簡正鼎
+[不開放初選]
+簡正鼎
+2
+Mon5/*-中7 *
+Mon6/中-7
+選修
+半
+無
+分發條件
+課程綱要
+
+82003
+NI5008-*
+進階專題討論(二)
+Neuroscience Seminar
+與NS5014、NS6004合班上課
+[不開放初選]
+梁偉光
+1
+Tue78/S1-226
+必修
+半
+無
+分發條件
+課程綱要
+
+82004
+NI5010-*
+遺傳性與退化性神經疾病-從醫生角度出發
+Clinical Perspectives of Neurological Disorders
+※分發條件：(1)學制：限博士班、系所：限跨領域神經科學國際研究生博士學位學程。
+[不開放初選]
+陳志成
+郭紘志
+2
+Mon3/*-中7 *
+Mon4/中-7
+選修
+半
+無
+分發條件
+課程綱要
+
+82005
+NI5012-*
+神經影像技術
+Neuroimaging Technique
+※分發條件：(1)學制：限博士班、系所：限跨領域神經科學國際研究生博士學位學程。
+[不開放初選]
+鄭珮琳
+吳玉威
+3
+Thu3/*-中7 *
+Thu4/中-7
+選修
+半
+無
+分發條件
+課程綱要
+
+82006
+NI5014-*
+實驗室輪習
+Laboratory Rotation
+[不開放初選]
+郭紘志
+2
+Thu8/*-中7 *
+Thu9/中-7
+必修
+半
+無
+分發條件
+課程綱要
+
+82007
+NI5016-*
+專題討論(二)
+Neuroscience Seminar II
+與NS5012、NS6002合班上課
+[不開放初選]
+徐慈妤
+1
+Tue78/S5-607-1
+必修
+半
+無
+分發條件
+課程綱要

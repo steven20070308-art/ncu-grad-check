@@ -1,0 +1,125 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: IS
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 8
+Source pages: See sources.csv
+19001
+IS5001-*
+亞際文化研究導論
+Introduction to Inter-Asia Cultural Studies
+與EL6109合班上課
+林建廷
+3
+Mon678/A-105
+必修
+半
+15
+分發條件
+課程綱要
+
+19002
+IS9998-*
+研究實習
+Research Training
+實際上課時間，依授課老師規定
+白瑞梅
+0
+Mon1/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+19003
+IS5102-*
+台灣文學與文化研究專題
+Seminar on Taiwan Literary and Cultural Studies
+[已停開]
+限亞際學程碩士生
+上課地點:政治大學百年330409
+陳佩甄
+3
+Fri678/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+19004
+IS5103-*
+全球議題在亞洲
+Global Issues in Asia
+限亞際學程碩士生
+上課地點:政治大學綜北270106
+歐子綺
+3
+Tue234/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+19005
+IS5104-*
+數位天下與專制慾望
+Digital Tianxia and the Authoritarian Desire
+限亞際學程碩士生
+上課地點:陽明交大光復校區人社二館HB106A
+劉紀蕙
+3
+Mon34Z/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+19006
+IS5105-*
+媒介環境：從自然到虛擬
+Media Environments: from Natural to Virtual
+限亞際學程碩士生
+上課地點:陽明交大光復校區人社三館HC102
+楊子樵
+3
+Thu567/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+19007
+IS5106-*
+國家形成與文化建構
+Nation-States in Interdisciplinary, Cross-Cultural Perspective
+限亞際學程碩士生
+上課地點:陽明交大光復校區人社二館HB212-3R
+陳奕麟
+3
+Wed567/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+19008
+IS5107-*
+島嶼東亞：帝國、身體、空間政治
+Archipelagic East Asia: Empire, Body, and Spatial Politics
+[已停開]
+限亞際學程碩士生
+上課地點:陽明交大光復校區人社二館HB106A
+詹亞訓
+3
+Mon567/*-***
+選修
+半
+無
+分發條件
+課程綱要

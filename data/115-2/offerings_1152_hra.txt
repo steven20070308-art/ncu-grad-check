@@ -1,0 +1,99 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: HRA
+Retrieved: 2026-12-02
+Course rows: 6
+Source pages: See sources.csv
+
+47015
+HRA002-*
+績效管理
+Perfomance Management
+[不開放初選]
+吳祉芸
+3
+Sat567/I1-507
+選修
+半
+20
+分發條件
+課程綱要
+
+47016
+HRA003-*
+組織理論與管理
+Organizational Theory Management
+[不開放初選]
+劉念琪
+3
+Sat234/I1-410
+必修
+半
+30
+分發條件
+課程綱要
+
+47017
+HRA012-*
+國際人力資源管理
+International Human Resource Management
+[不開放初選]
+王群孝
+3
+Sat567/I1-410
+選修
+半
+20
+分發條件
+課程綱要
+
+47018
+HRA018-*
+研究論文寫作Ⅱ
+Research Methodology Ⅱ
+上課時間自訂,教室:I1-508-1
+[不開放初選]
+鄭晉昌
+林文政
+吳祉芸
+王群孝
+楊文芬
+連婉茜
+陳明園
+潘世偉
+3
+Sat8/I1-508-1
+必修
+半
+無
+分發條件
+課程綱要
+
+47019
+HRA024-*
+訓練與組織發展
+Training & Organization Development
+[不開放初選]
+鄭晉昌
+連婉茜
+3
+Sat567/I1-505
+選修
+半
+20
+分發條件
+課程綱要
+
+47020
+HRA028-*
+勞動政策與人力資源經濟學
+Labor Policy and Human Resource Economics
+[不開放初選]
+辛炳隆
+3
+Sat234/I1-505
+選修
+半
+30
+分發條件
+課程綱要

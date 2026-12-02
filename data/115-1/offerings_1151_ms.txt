@@ -1,0 +1,100 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: MS
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 7
+Source pages: See sources.csv
+39001
+MS5001-*
+書報討論I
+Seminar I
+李勝偉
+0
+Tue67/E6-B142
+必修
+半
+無
+分發條件
+課程綱要
+
+39002
+MS5028-*
+材料物理化學
+Physical Chemistry of Materials
+與SD5017合併授課
+洪緯璿
+3
+Tue234/E6-B142
+選修
+半
+30
+分發條件
+課程綱要
+
+39003
+MS5033-*
+薄膜物理簡介
+Introduction to Thin Film Physics
+陳一塵
+3
+Wed678/E6-B142
+選修
+半
+無
+分發條件
+課程綱要
+
+39004
+MS5037-*
+固態材料物理
+Materials Physics of Solid
+鄭憲清
+3
+Mon678/E6-B142
+選修
+半
+50
+分發條件
+課程綱要
+
+39005
+MS5045-*
+材料電化學
+Electrochemistry of Materials
+與SD5009合班
+江姿萱
+3
+Thu234/E6-B142
+選修
+半
+50
+分發條件
+課程綱要
+
+39006
+MS5047-*
+專題研究
+Monographic Study
+上課時間及教室洽所辦
+教授群
+0
+Mon1/E6-B142
+Fri1/E6-B142
+必修
+半
+無
+分發條件
+課程綱要
+
+39007
+MS9998-*
+研究技術實習
+Research Technology Training
+實際上課時間，依授課老師規定
+教授群
+0
+選修
+半
+無
+分發條件
+課程綱要

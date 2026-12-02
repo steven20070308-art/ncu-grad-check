@@ -1,0 +1,103 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: CEA
+Retrieved: 2026-12-02
+Course rows: 7
+Source pages: See sources.csv
+
+52062
+CEA018-*
+互動科技及3D遊戲技術於醫學工程暨復健的應用
+Interactive Technologies and Serious Games for Rehabilitation
+[不開放初選]
+葉士青
+3
+TueABC/E6-A209
+選修
+半
+40
+分發條件
+課程綱要
+
+52063
+CEA036-*
+電腦攻擊與防禦
+The Attack and Defense of Computers
+[不開放初選]
+許富皓
+3
+TueABC/E6-A203
+選修
+半
+40
+分發條件
+課程綱要
+
+52064
+CEA037-*
+嵌入式系統設計
+Embedded System Design
+[不開放初選]
+陳慶瀚
+3
+MonABC/E6-A208
+選修
+半
+40
+分發條件
+課程綱要
+
+52065
+CEA050-*
+深度學習介紹
+Introduction to Deep Learning
+[不開放初選]
+孫敏德
+3
+WedABC/E6-A203
+選修
+半
+40
+分發條件
+課程綱要
+
+52066
+CEA051-*
+論文討論Ⅰ
+Thesis Research
+[不開放初選]
+教授群
+3
+必修
+半
+無
+分發條件
+課程綱要
+
+52067
+CEA052-*
+論文討論Ⅱ
+Thesis Research
+[不開放初選]
+教授群
+3
+SatB/*-***
+必修
+半
+無
+分發條件
+課程綱要
+
+52068
+CEA055-*
+社群媒體探勘
+Social Media Mining
+[不開放初選]
+蔡宗翰
+3
+ThuABC/E6-A205
+選修
+半
+40
+分發條件
+課程綱要

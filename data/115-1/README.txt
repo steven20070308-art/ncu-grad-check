@@ -1,6 +1,8 @@
-中央大學開課資料：115-1
+NCU Course Offerings — Semester 1151
 
-本資料夾收錄專案原有的 115-1 開課頁面文字檔，全部 25 份，內容由 ncu-grad-check GitHub 主分支 data/offerings_1151_*.txt 複製而來。
+Current source checked: https://cis.ncu.edu.tw/Course/main/query/byYears?do=showDept&semester=1151
+Retrieved: 2026-12-02 (Asia/Taipei)
 
-manifest.csv 列出每個檔案的原始路徑、來源連結、大小與 Git blob SHA。
-來源專案：https://github.com/steven20070308-art/ncu-grad-check
+The official directory contained 82 units and 99 result pages. The root-level offerings_1151_<prefix>.txt files group all 2333 course rows by the alphabetic prefix in the course code. Repeated rows from overlapping official listings are retained.
+
+manifest.csv lists prefix group totals. sources.csv maps every grouped course row to its official unit and result page. pages/ keeps normalized text captures for each official result page; pages/manifest.csv records page provenance.

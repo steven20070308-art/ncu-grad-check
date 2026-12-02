@@ -1,0 +1,104 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: IEA
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 7
+Source pages: See sources.csv
+81018
+IEA001-*
+管理經濟分析
+Managerial Economics
+上課時間：星期六或日9:00~17:00，課表及教室安排後將另發通知
+蔡栢昇
+3
+Sat567/I-406
+必修
+半
+無
+分發條件
+課程綱要
+
+81019
+IEA007-*
+產業經濟分析(二)
+Industrial Economics AnalysisⅡ
+上課時間：星期六或日9:00~17:00，課表及教室安排後將另發通知。
+鄒孟文
+劉家樺
+3
+Sun234/I-406
+必修
+半
+無
+分發條件
+課程綱要
+
+81020
+IEA008-*
+企業組織與智財法分析
+Seminar on the Corporate Law and Intellectual Property Law
+王明禮
+3
+Sat234/I-907
+選修
+半
+無
+分發條件
+課程綱要
+
+81021
+IEA009-*
+碩士論文(一)
+Topics in Thesis Research Ⅰ
+自行上網選課
+鄭婷嫻
+3
+FriABC/I-406
+必修
+半
+無
+分發條件
+課程綱要
+
+81022
+IEA012-*
+碩士論文(二)
+Topics in Thesis Research Ⅱ
+[已停開]
+鄭婷嫻
+3
+FriABC/I-406
+必修
+半
+無
+分發條件
+課程綱要
+
+81023
+IEA013-*
+經濟分析與應用
+Economic Analysis and Applications
+上課時間：星期六或日9:00~17:00，課表及教室安排後將另發通知
+吳大任
+3
+Sun567/I-406
+必修
+半
+無
+分發條件
+課程綱要
+
+81024
+IEA019-*
+民商法研究
+Seminar on the Civil Law and Business Law
+上課時間：星期六或日9:00~17:00，課表及教室安排後將另發通知
+鄭有為
+鄭婷嫻
+3
+Sun234/I-402
+必修
+半
+無
+分發條件
+課程綱要

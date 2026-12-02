@@ -1,0 +1,143 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: IMA
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 10
+Source pages: See sources.csv
+43043
+IMA002-*
+電子商務管理
+E-Commerce Management
+陳仲儼
+3
+FriABC/I1-002
+必修
+半
+無
+分發條件
+課程綱要
+
+43044
+IMA003-*
+電子商務網際網路技術
+Internet Technology in E-Commerce
+蘇坤良
+3
+Sat234/I1-002
+必修
+半
+無
+分發條件
+課程綱要
+
+43045
+IMA004-*
+電子商務供應鏈管理
+Supply chain Management in E-Commerce
+張李治華
+陳仲儼
+3
+Sat234/I1-404
+必修
+半
+無
+分發條件
+課程綱要
+
+43046
+IMA005-*
+電子商務行銷管理
+Marketing Management In E-Commerce
+暑假密集上課
+周恩頤
+3
+SatABC/I1-404
+必修
+半
+無
+分發條件
+課程綱要
+
+43047
+IMA008-*
+企業網路規劃與管理
+Enterprise Network Planning and Management
+陳奕明
+林熙禎
+3
+Sat789/I1-404
+必修
+半
+無
+分發條件
+課程綱要
+
+43048
+IMA009-*
+電子商務資料管理
+Database Management in E-Commerce
+蔡志豐
+胡雅涵
+3
+Sat789/I1-002
+必修
+半
+無
+分發條件
+課程綱要
+
+43049
+IMA011-*
+電子商務人力資源管理
+Human Resource Management in E-Commerce
+暑假密集上課
+蔡家安
+黃子菱
+3
+FriABC/I1-404
+必修
+半
+40
+分發條件
+課程綱要
+
+43050
+IMA021-*
+當代資訊管理課題
+Contemporary Issues in Information Management
+許文錦
+0
+Sat56/I1-002
+必修
+半
+無
+分發條件
+課程綱要
+
+43051
+IMA022-*
+電子商務智慧技術應用課題
+E-commerce intelligent technology and applications
+暑假密集上課
+蔡志豐
+胡雅涵
+3
+FriABC/I1-223
+必修
+半
+20
+分發條件
+課程綱要
+
+43052
+IMA023-*
+物聯網與大數據
+Internet of Things and Big Data Analysis
+施皇嘉
+3
+Sat234/I1-405-1
+必修
+半
+30
+分發條件
+課程綱要

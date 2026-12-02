@@ -1,0 +1,122 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: HRA
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 8
+Source pages: See sources.csv
+47019
+HRA001-*
+人力資源管理
+Humam Resource Management
+林文政
+王群孝
+房美玉
+李秉懿
+連婉茜
+陳明園
+3
+MonABC/I1-410
+必修
+半
+30
+分發條件
+課程綱要
+
+47020
+HRA006-*
+招募與任用
+Staffing
+[已停開]
+楊文芬
+3
+Sat567/I1-410
+選修
+半
+24
+分發條件
+課程綱要
+
+47021
+HRA007-*
+企業研究法
+Business Research Methods
+陳明園
+3
+Sat234/I1-410
+必修
+半
+30
+分發條件
+課程綱要
+
+47022
+HRA016-*
+組織行為
+Organization Behavior
+陳春希
+3
+ThuABC/I1-505
+選修
+半
+30
+分發條件
+課程綱要
+
+47023
+HRA017-*
+研究論文寫作 I
+Research Methodology Ⅰ
+鄭晉昌
+林文政
+吳祉芸
+王群孝
+楊文芬
+連婉茜
+陳明園
+潘世偉
+3
+FriABC/I1-507
+必修
+半
+30
+分發條件
+課程綱要
+
+47024
+HRA025-*
+薪酬管理
+Compensation
+林文政
+3
+Sat234/I1-505
+選修
+半
+30
+分發條件
+課程綱要
+
+47025
+HRA027-*
+勞資關係
+Labor-Management Relations
+潘世偉
+3
+Sat567/I1-507
+選修
+半
+無
+分發條件
+課程綱要
+
+47026
+HRA030-*
+協商之體驗式學習
+Experiential Learning in Negotiations
+房美玉
+3
+Sat567/I1-505
+選修
+半
+無
+分發條件
+課程綱要

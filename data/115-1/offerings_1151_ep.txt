@@ -1,0 +1,228 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: EP
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 17
+Source pages: See sources.csv
+06001
+EP1003-*
+教育社會學
+Sociology of Education
+許宏儒
+2
+Mon34/LS-502
+必修
+半
+50
+分發條件
+課程綱要
+
+06002
+EP1034-*
+教育行政與法規
+Educational Administration and regulations
+林振清
+2
+Thu78/LS-502
+選修
+半
+50
+分發條件
+課程綱要
+
+06003
+EP2002-*
+輔導原理與實務
+Theory & Practice of Counseling
+張佩芬
+2
+Tue56/LS-518
+必修
+半
+50
+分發條件
+課程綱要
+
+06004
+EP2003-*
+班級經營
+Classroom Management
+呂依蓉
+2
+Wed34/LS-502
+必修
+半
+50
+分發條件
+課程綱要
+
+06005
+EP2005-*
+教學與學習原理
+Introduction to Principles of Teaching and Learning
+詹明峯
+2
+Thu34/LS-502
+必修
+半
+50
+分發條件
+課程綱要
+
+06006
+EP2006-*
+教學與學習科技素養
+Literacy of learning and instructional technology
+張立杰
+2
+Mon78/LS-502
+必修
+半
+50
+分發條件
+課程綱要
+
+06007
+EP2021-*
+課程發展與設計
+Curriculum Development and Design
+張佩芬
+2
+Tue78/LS-419
+必修
+半
+50
+分發條件
+課程綱要
+
+06008
+EP2044-*
+學習評量
+Learning & Evaluation
+趙子揚
+2
+Wed56/LS-502
+必修
+半
+50
+分發條件
+課程綱要
+
+06009
+EP2046-*
+運算思維
+Computational Thinking
+劉旨峯
+2
+Thu56/LS-502
+選修
+半
+50
+分發條件
+課程綱要
+
+06010
+EP2049-*
+中學數學課程
+Mathematics Curriculum for Secondary and High Schools
+單維彰
+2
+Tue78/LS-518
+選修
+半
+50
+分發條件
+課程綱要
+
+06011
+EP3020-*
+國文科教材教法
+Chinese: Teaching Materials
+劉庭豪
+3
+Wed234/LS-405
+必修
+半
+50
+分發條件
+課程綱要
+
+06012
+EP3021-*
+英文科教材教法
+Teaching English as a Second Language
+樊可瑜
+3
+ThuABC/LS-502
+必修
+半
+50
+分發條件
+課程綱要
+
+06013
+EP3022-*
+數學科教材教法
+Teaching Materials and Methods of Mathematics
+單維彰
+3
+Wed234/LS-518
+必修
+半
+50
+分發條件
+課程綱要
+
+06014
+EP3024-*
+自然領域教材教法
+Teaching materials and methods of natural science
+趙秀嫻
+3
+Mon567/LS-519
+必修
+半
+50
+分發條件
+課程綱要
+
+06015
+EP3042-*
+自然領域探究與實作
+Inquiry-based and Hands-on Learning in Natural Sciences
+張立杰
+2
+Fri56/LS-519
+選修
+半
+50
+分發條件
+課程綱要
+
+06016
+EP3051-*
+客語文教材教法
+Hakka Language and Literature Teaching Materials and Methods
+賴維凱
+3
+Wed234/HK-303
+必修
+半
+50
+分發條件
+課程綱要
+
+06017
+EP4001-*
+教育實習
+Educational Practice
+限當學期參加實習同學
+趙子揚
+劉旨峯
+4
+Fri234Z/LS-502
+必修
+半
+無
+分發條件
+課程綱要

@@ -1,0 +1,59 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: DH
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 4
+Source pages: See sources.csv
+79001
+DH7010-*
+客家社會文化進階(含方法論)專題
+Advanced Topic on Hakka culture and Society
+張翰璧
+3
+Tue567/HK-502
+選修
+半
+無
+分發條件
+課程綱要
+
+79002
+DH7011-*
+客家文化研究專題
+Seminar in Hakka Culture Studies
+羅肇錦
+3
+Fri678/HK-502
+必修
+半
+無
+分發條件
+課程綱要
+
+79003
+DH7024-*
+客語語法專題
+Seminar on the Grammar of Hakka
+江敏華
+3
+Tue678/HK-303
+選修
+半
+無
+分發條件
+課程綱要
+
+79004
+DH7025-*
+客家研究經典選讀
+Selective Classics in Hakka Studies
+蔡芬芳
+鄭曉峯
+王保鍵
+3
+Fri234/HK-502
+必修
+半
+無
+分發條件
+課程綱要

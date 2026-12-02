@@ -1,0 +1,68 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: PDA
+Retrieved: 2026-12-02
+Course rows: 4
+Source pages: See sources.csv
+
+14013
+PDA037-*
+生死學
+Thanatology
+[不開放初選]
+潘怡帆
+3
+MonABC/LS-322
+選修
+半
+25
+分發條件
+課程綱要
+
+14014
+PDA062-*
+論文寫作Ⅱ
+Thesis Writing Ⅱ
+[不開放初選]
+孫雲平
+1
+TueA/LS-322
+必修
+半
+25
+分發條件
+課程綱要
+
+14015
+PDA064-*
+論文指導
+Dissertation Research
+[不開放初選]
+黃雅嫺
+潘怡帆
+陸敬忠
+李彥儀
+孫雲平
+蘇子媖
+黃崇修
+3
+ThuABC/LS-322
+必修
+半
+無
+分發條件
+課程綱要
+
+14016
+PDA075-*
+中國哲學專題III
+Seminar in Chinese Philosophy III
+[不開放初選]
+黃崇修
+3
+WedABC/LS-322
+選修
+半
+25
+分發條件
+課程綱要

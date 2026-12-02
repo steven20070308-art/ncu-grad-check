@@ -1,0 +1,60 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: HT
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 4
+Source pages: See sources.csv
+98001
+HT3001-A
+生物統計學-R語言應用
+Biostatistics-the Application of R language
+如需上機實作，則改到志希館I202電腦教室上課，教師會告知到電腦教室之上課日期。
+粘仲毅
+3
+Thu234/S5-113
+必修
+半
+50
+分發條件
+課程綱要
+
+98002
+HT3001-B
+生物統計學-R語言應用
+Biostatistics-the Application of R language
+如需上機實作，則改到志希館I202電腦教室上課，教師會告知到電腦教室之上課日期。
+張智宏
+3
+Thu234/S1-226
+必修
+半
+50
+分發條件
+課程綱要
+
+98003
+HT5001-*
+企業優質人才學用培育課程
+Talent Optimization Program
+李宇翔
+3
+Mon678/S1-226
+選修
+半
+60
+分發條件
+課程綱要
+
+98004
+HT3002-*
+生醫人工智慧
+AI-assisted Biomedical methods
+徐峻賢
+陳健章
+3
+Wed234/S1-226
+選修
+半
+50
+分發條件
+課程綱要

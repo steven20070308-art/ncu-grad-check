@@ -1,0 +1,154 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: IE
+Retrieved: 2026-12-02
+Course rows: 10
+Source pages: See sources.csv
+
+81001
+IE5016-*
+智慧財產權法
+Intellectual Property Law
+[不開放初選]
+王明禮
+3
+Thu34Z/I-823
+選修
+半
+無
+分發條件
+課程綱要
+
+81002
+IE6002-*
+產業經濟學（二）
+Industrial Economics Ⅱ
+先修IE6001，經組必修，先修大學部統計學
+[不開放初選]
+鄒孟文
+3
+Wed567/I-406
+必修
+半
+無
+分發條件
+課程綱要
+
+81003
+IE6003-*
+個體經濟學（一）
+Microeconomics I
+產經組必修，請自行選課
+與MB5068合班授課。
+[不開放初選]
+蔡栢昇
+3
+Mon567/I-406
+必修
+半
+無
+分發條件
+課程綱要
+
+81004
+IE6010-*
+產業經濟專題討論（二）
+Seminar on Industrial Economics Ⅱ
+碩一、博班必選,與IE7050、IE8010合班
+[不開放初選]
+鄭婷嫻
+1
+Tue67/I-406
+選修
+半
+無
+分發條件
+課程綱要
+
+81005
+IE6089-*
+賽局理論(二)
+Game Theory Ⅱ
+IE6089與SL5025合班授課
+[不開放初選]
+蔡栢昇
+3
+Wed234/I-907
+選修
+半
+無
+分發條件
+課程綱要
+
+81006
+IE6096-*
+法律經濟分析
+Economic Analysis of Law
+法律組必修，自行上網選課
+[不開放初選]
+王明禮
+3
+Wed567/I-823
+必修
+半
+無
+分發條件
+課程綱要
+
+81007
+IE7027-*
+破產法
+Bankruptcy Law
+[不開放初選]
+鄭有為
+3
+Tue89A/I-823
+選修
+半
+無
+分發條件
+課程綱要
+
+81008
+IE7034-*
+證券交易法
+Securities Regulation
+[不開放初選]
+鄭婷嫻
+3
+Mon234/I-406
+選修
+半
+無
+分發條件
+課程綱要
+
+81009
+IE7050-*
+產業經濟專題討論(四)
+Seminar on Industrial Economics IV
+碩二必修，與IE6010、IE8010合班
+[不開放初選]
+鄭婷嫻
+1
+Tue67/I-406
+選修
+半
+無
+分發條件
+課程綱要
+
+81010
+IE9998-*
+研究實習
+Research Training
+實際上課時間依老師規定
+[不開放初選]
+鄭婷嫻
+0
+Sat1/*-***
+選修
+半
+無
+分發條件
+課程綱要

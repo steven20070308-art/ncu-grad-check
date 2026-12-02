@@ -1,0 +1,69 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: GA
+Retrieved: 2026-12-02
+Course rows: 3
+Source pages: See sources.csv
+
+65001
+GA2002-*
+研究計畫寫作
+Research Project Planning and Proposal Writing
+[不開放初選]
+李明旭
+1
+MonZ/S-118
+必修
+半
+無
+分發條件
+課程綱要
+
+65002
+GA3002-*
+專題研究II
+Special Topics II
+限地科院學士班專題生修課
+[不開放初選]
+顏宏元
+吳祚任
+趙吉光
+張起維
+董家鈞
+朱延祥
+張偉裕
+黃文正
+林映岑
+2
+SatB/*-***
+必修
+半
+無
+分發條件
+課程綱要
+
+65003
+GA4002-*
+專題研究IV
+Special Topics IV
+限地科院學士班專題生修課
+[不開放初選]
+吳祚任
+趙吉光
+郭力維
+林彥宇
+王儷樵
+董家鈞
+鄭芳怡
+葉永烜
+詹忠翰
+莊佩涓
+林殿順
+黃文正
+2
+SatB/*-***
+必修
+半
+無
+分發條件
+課程綱要

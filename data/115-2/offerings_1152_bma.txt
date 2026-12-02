@@ -1,0 +1,62 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: BMA
+Retrieved: 2026-12-02
+Course rows: 4
+Source pages: See sources.csv
+
+85020
+BMA004-*
+自然語言處理與機器視覺
+Natural Language Processing and Machine Vision
+[不開放初選]
+黃輝揚
+3
+TueABC/R3-106
+選修
+半
+無
+分發條件
+課程綱要
+
+85021
+BMA005-*
+生醫資料探勘
+Biomedical Data Mining
+[不開放初選]
+張彙音
+3
+Sat234/R3-106
+選修
+半
+無
+分發條件
+課程綱要
+
+85022
+BMA006-*
+高通量生物實驗技術設計與分析
+High Throughput Biotechnology Design and Analysis
+[不開放初選]
+蘇立仁
+3
+Sat567/R3-106
+選修
+半
+無
+分發條件
+課程綱要
+
+85023
+BMA010-*
+論文研究II
+Thesis Research II
+[不開放初選]
+陳健章
+3
+Sat89A/*-***
+必修
+半
+無
+分發條件
+課程綱要
