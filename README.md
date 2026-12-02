@@ -97,7 +97,7 @@
 | AI（網頁） | Google Gemini（主模型忙碌時自動換備援模型）；透過 Cloudflare Workers 中繼站保管金鑰，或使用者自備金鑰；在 Claude 中開啟時改用 Claude |
 | AI（CLI） | OpenAI 相容 API，可設定 Google Gemini、Azure OpenAI、OpenAI 或本機 Ollama |
 | 可信度 | 規則引擎計算、AI 只負責說明；數字稽核；AI 無法使用時檢核與排課照常運作 |
-| 測試 | `test_agent.py`（解析、路由、稽核、及格判定）；`web/test_parity.js`（Python 與網頁版逐項比對，目前 1,356 項） |
+| 測試 | `test_agent.py`（解析、路由、稽核、及格判定）；`web/test_parity.js`（Python 與網頁版逐項比對，目前 1,360 項） |
 - 規則來源包括各系應修科目表，以及中央大學公告的學分學程、領域專長與微學程資料；來源連結收錄在 `rules/*.json`。
 
 ## 安裝與執行
