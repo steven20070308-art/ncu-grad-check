@@ -1,0 +1,86 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: AI
+Retrieved: 2026-12-02
+Course rows: 4
+Source pages: See sources.csv
+
+57001
+AI6002-*
+書報討論 II
+Seminar II
+與SE6033合班上課
+[不開放初選]
+林家瑜
+0
+Wed67/E6-A207
+必修
+半
+無
+分發條件
+課程綱要
+
+57002
+AI6004-*
+專題討論 II
+Special Topics in Learning Technology II
+[不開放初選]
+蔡宗翰
+鄭旭詠
+孫敏德
+王家慶
+陳弘軒
+韓伯維
+張嘉惠
+許鈞瓏
+王文俊
+鄭永斌
+吳俊緯
+劉晨鐘
+陳慶瀚
+蘇柏齊
+0
+Sat56/*-***
+必修
+半
+無
+分發條件
+課程綱要
+
+57003
+AI6006-*
+專題討論IV
+Special Topics in Learning Technology IV
+[不開放初選]
+梁德容
+施國琛
+蔡宗翰
+楊鎮華
+陳昱嘉
+楊晧琮
+王家慶
+陳弘軒
+吳俊緯
+陳慶瀚
+蘇柏齊
+0
+Sat56/*-***
+必修
+半
+無
+分發條件
+課程綱要
+
+57004
+AI6007-*
+人工智慧產業實習
+AI Industry and Internship
+[不開放初選]
+龔存雄
+3
+Sat234/*-***
+必修
+半
+無
+分發條件
+課程綱要

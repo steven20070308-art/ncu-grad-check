@@ -1,0 +1,166 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: SD
+Retrieved: 2026-12-02
+Course rows: 11
+Source pages: See sources.csv
+
+86001
+SD5002-*
+碳排放與盤查
+Carbon Emissions and Footprint Verification
+[不開放初選]
+江姿萱
+3
+Wed567/TR-501
+必修
+半
+30
+分發條件
+課程綱要
+
+86002
+SD5007-*
+氫能材料
+Materials for Hydrogen Energy
+與MS5012合班授課
+[不開放初選]
+洪緯璿
+3
+Wed234/E6-B142
+選修
+半
+15
+分發條件
+課程綱要
+
+86003
+SD5008-*
+循環經濟與綠色技術實務
+Circular Economic and Green Technology Practices
+[不開放初選]
+黃柏榮
+3
+TueABC/TR-501
+選修
+半
+30
+分發條件
+課程綱要
+
+86004
+SD5010-*
+材料熱力學
+Thermodynamics of Materials
+與MS5021合班授課
+[不開放初選]
+李勝偉
+3
+Mon678/E6-B142
+選修
+半
+8
+分發條件
+課程綱要
+
+86005
+SD5012-*
+人工智慧
+Artificial Intelligence
+與ME5302合班授課
+[不開放初選]
+林苑婷
+3
+Wed678/E4-153
+選修
+半
+8
+分發條件
+課程綱要
+
+86006
+SD5015-*
+奈米材料製程與檢測技術
+Processing and Characterization of Nanomaterials
+與MS5019合班授課
+[不開放初選]
+王冠文
+3
+Mon234/E6-B142
+選修
+半
+無
+分發條件
+課程綱要
+
+86007
+SD5016-*
+創意性工程設計
+Innovative Engineering Design
+與ME5041合班授課
+[不開放初選]
+吳育仁
+3
+Wed678/E2-128
+選修
+半
+30
+分發條件
+課程綱要
+
+86008
+SD5018-*
+電化學分析與應用實務
+Electrochemical Analysis and Practical Applications
+[不開放初選]
+江姿萱
+3
+Fri234/TR-501
+選修
+半
+30
+分發條件
+課程綱要
+
+86009
+SD5019-*
+相變化
+Phase Transformation
+[不開放初選]
+沈家傑
+3
+Thu234/E6-B142
+選修
+半
+50
+分發條件
+課程綱要
+
+86010
+SD5020-*
+材料物理冶金基礎與應用
+Fundamentals and Applications of Physical Metallurgy of Materials
+[不開放初選]
+沈家傑
+3
+Thu678/E-358
+選修
+半
+無
+分發條件
+課程綱要
+
+86011
+SD5026-*
+書報討論
+Seminar
+[不開放初選]
+許樹坤
+0
+Thu1/TR-501
+Fri1/TR-501
+選修
+半
+無
+分發條件
+課程綱要

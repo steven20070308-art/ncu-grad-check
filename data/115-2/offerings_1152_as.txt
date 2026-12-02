@@ -1,0 +1,90 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: AS
+Retrieved: 2026-12-02
+Course rows: 6
+Source pages: See sources.csv
+
+29001
+AS6002-*
+書報討論Ⅱ
+Seminar Ⅱ
+[不開放初選]
+潘彥丞
+1
+Wed34/S4-914
+必修
+半
+無
+分發條件
+課程綱要
+
+29002
+AS6044-*
+資料分析
+Data Analysis
+[不開放初選]
+周翊
+3
+Mon234/S4-914
+選修
+半
+無
+分發條件
+課程綱要
+
+29003
+AS6059-*
+星團與星族
+Star Clusters and Stellar Population
+[不開放初選]
+陳文屏
+3
+Fri234/S4-903
+選修
+半
+無
+分發條件
+課程綱要
+
+29004
+AS6075-*
+星系天文物理
+Astrophysics of Galaxies
+[不開放初選]
+潘彥丞
+3
+Tue567/S4-914
+必修
+半
+無
+分發條件
+課程綱要
+
+29005
+AS6077-*
+恆星形成與演化
+Stellar Formation and Evolution
+[不開放初選]
+木下大輔
+3
+Thu678/S4-914
+選修
+半
+無
+分發條件
+課程綱要
+
+29006
+AS8011-*
+天文學前緣研討 II
+Frontiers in Astronomy II
+[不開放初選]
+陳文屏
+1
+Fri6/S4-914
+選修
+半
+無
+分發條件
+課程綱要

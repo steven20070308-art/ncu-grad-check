@@ -1,0 +1,90 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: TM
+Retrieved: 2026-12-02
+Course rows: 6
+Source pages: See sources.csv
+
+84001
+TM7004-*
+專題討論
+Seminar
+[不開放初選]
+羅孟宗
+1
+WedZ/R3-113
+必修
+半
+無
+分發條件
+課程綱要
+
+84002
+TM7010-*
+電腦輔助醫學診斷
+Computer-Aided Diagnosis
+[不開放初選]
+黃輝揚
+3
+Fri234/R3-113
+選修
+半
+30
+分發條件
+課程綱要
+
+84003
+TM7036-*
+高等醫學訊號分析與進階臨床醫學統計
+Advanced Signal Analysis and Biostatistics in Medicine
+[不開放初選]
+林澂
+3
+Wed567/R3-113
+選修
+半
+無
+分發條件
+課程綱要
+
+84004
+TM7042-*
+高等數位訊號處理與可適性濾波原理
+Advanced digital signal processing and adaptive noise reduction
+[不開放初選]
+羅孟宗
+3
+Tue234/R3-112
+選修
+半
+無
+分發條件
+課程綱要
+
+84005
+TM7044-8
+幾何深度學習數學基礎
+The mathematical foundation of geometric deep learning
+寒假密集上課：115/12/28~116/1/8每週一至週五09:00~12:00、13:00~16:00
+[不開放初選]
+陳健章
+3
+選修
+半
+無
+分發條件
+課程綱要
+
+84006
+TM7045-*
+臨床醫學工程轉譯特論
+Special Issues on Translational Clinical Medical Engineering
+[不開放初選]
+林澂
+2
+Wed89/R3-113
+選修
+半
+無
+分發條件
+課程綱要

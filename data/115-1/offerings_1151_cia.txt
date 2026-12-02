@@ -1,0 +1,83 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: CIA
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 6
+Source pages: See sources.csv
+32088
+CIA004-*
+最佳化設計與管理
+Optimum Design and Management
+顏上堯
+3
+Sat678/E-254
+選修
+半
+無
+分發條件
+課程綱要
+
+32089
+CIA021-*
+論文專題(一)
+Topic Research(一)
+洪汶宜
+3
+SatABC/E-115
+選修
+半
+無
+分發條件
+課程綱要
+
+32090
+CIA033-*
+論文專題(二)
+Topic Research (二)
+洪汶宜
+3
+SatABC/E-117
+選修
+半
+無
+分發條件
+課程綱要
+
+32091
+CIA043-*
+災害防救體系與法令
+System operation and Regulations on Disaster Response and Reduction
+李維森
+3
+WedABC/E-250
+選修
+半
+無
+分發條件
+課程綱要
+
+32092
+CIA053-*
+綠營建產業永續發展
+Green Building Industry Sustainable Development
+林志棟
+3
+Sat234/E-117
+選修
+半
+無
+分發條件
+課程綱要
+
+32093
+CIA054-*
+資訊應用軟體在防災應用實務
+The Applicaton of Information Software on Hazard Prevention
+許文科
+3
+MonABC/E-315
+選修
+半
+無
+分發條件
+課程綱要

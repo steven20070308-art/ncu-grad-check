@@ -1,0 +1,98 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: FMA
+Retrieved: 2026-12-02
+Course rows: 6
+Source pages: See sources.csv
+
+48039
+FMA022-*
+財務報表分析
+Financial Statement Analysis
+密集授課
+[不開放初選]
+李韋憲
+王曉雯
+2
+Sat78/I1-408
+選修
+半
+40
+分發條件
+課程綱要
+
+48040
+FMA024-*
+期貨與選擇權
+Futures and Options
+密集授課
+[不開放初選]
+駱建陵
+2
+Sat34/I1-408
+必修
+半
+35
+分發條件
+課程綱要
+
+48041
+FMA026-*
+國際財務管理
+International Financial Management
+密集授課
+[不開放初選]
+高櫻芬
+2
+Sun23/I1-408
+選修
+半
+40
+分發條件
+課程綱要
+
+48042
+FMA029-*
+論文研究II
+Research Methods II
+[不開放初選]
+黃瑞卿
+2
+SatAB/I1-408
+必修
+半
+40
+分發條件
+課程綱要
+
+48043
+FMA103-*
+金融行銷
+Financial Services Marketing
+密集授課
+[不開放初選]
+葉錦徽
+鄭明松
+2
+SunAB/I1-408
+選修
+半
+40
+分發條件
+課程綱要
+
+48044
+FMA108-*
+企業社會責任
+Corporate Social Responsibility
+密集授課
+[不開放初選]
+沈建文
+黃泓人
+2
+Sat56/I1-408
+選修
+半
+40
+分發條件
+課程綱要

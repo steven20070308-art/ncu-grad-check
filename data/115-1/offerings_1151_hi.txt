@@ -1,0 +1,163 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: HI
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 12
+Source pages: See sources.csv
+15001
+HI1901-*
+史學導論
+Introduction to History
+蔣竹山
+3
+Wed234/C2-104
+選修
+半
+50
+分發條件
+課程綱要
+
+15002
+HI4908-*
+臺灣社會經濟史
+Scocial & Economic History of Taiwan
+李力庸
+3
+Wed678/A-104
+選修
+半
+50
+分發條件
+課程綱要
+
+15003
+HI5015-*
+歐洲社會史研究
+Seminar on European Social History
+賴澤涵
+3
+Mon789/C2-341
+選修
+半
+12
+分發條件
+課程綱要
+
+15004
+HI5081-*
+研究與實習
+Historiography Proseminar
+歷史所碩一必修課程
+皮國立
+0
+Mon56/LS-321
+必修
+全
+15
+分發條件
+課程綱要
+
+15005
+HI6006-*
+台灣經濟史專題
+Topics on Taiwan Economic History
+李力庸
+3
+Tue678/C2-341
+選修
+半
+20
+分發條件
+課程綱要
+
+15006
+HI6013-*
+當代兩岸關係史及相關人物專題研究
+Seminar on Cross-Strait Relations and Its Leading Figures
+齊茂吉
+3
+Mon234/C2-341
+選修
+半
+14
+分發條件
+課程綱要
+
+15007
+HI6052-*
+近代台灣教育史研究
+Seminar on Modern Taiwan Education History
+鄭政誠
+3
+Wed678/LS-321
+選修
+半
+12
+分發條件
+課程綱要
+
+15008
+HI6059-*
+近代中國的醫療、疾病與社會
+Medical care, disease and society in modern China
+皮國立
+3
+Tue678/LS-321
+選修
+半
+20
+分發條件
+課程綱要
+
+15009
+HI6060-*
+明清社會文化史專題研究
+Special Research on the Social and Cultural History of Ming and Qing Dynasties
+[已停開]
+李孝悌
+3
+Tue678/LS-321
+選修
+半
+20
+分發條件
+課程綱要
+
+15010
+HI6062-*
+史學方法
+Historical Methods
+蔣竹山
+3
+Thu678/LS-321
+選修
+半
+20
+分發條件
+課程綱要
+
+15011
+HI6064-*
+歷史人類學導論
+Introduction to Historical Anthropology
+傅寶玉
+3
+Thu678/C2-341
+選修
+半
+12
+分發條件
+課程綱要
+
+15012
+HI6065-*
+近代企業發展史
+The Development of Modern Enterprise
+陳家豪
+3
+Tue234/LS-321
+選修
+半
+20
+分發條件
+課程綱要

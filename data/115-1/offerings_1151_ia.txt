@@ -1,0 +1,195 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: IA
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 14
+Source pages: See sources.csv
+46001
+IA5001-*
+作業研究一
+Operations Research I
+王啟泰
+3
+Fri678/I1-504
+必修
+半
+35
+分發條件
+課程綱要
+
+46002
+IA5011-*
+作業管理
+Operations Management
+葉英傑
+3
+Wed234/I1-504
+必修
+半
+35
+分發條件
+課程綱要
+
+46003
+IA5021-*
+全面品質管理
+Total Quality Management
+王姿惠
+3
+Thu567/I1-504
+選修
+半
+無
+分發條件
+課程綱要
+
+46004
+IA5022-*
+品質工程
+Quality Engineering
+王姿惠
+3
+Wed567/I1-504
+選修
+半
+無
+分發條件
+課程綱要
+
+46005
+IA5091-*
+書報討論一
+Seminar I
+與IA5095合班上課
+葉英傑
+陳振明
+1
+Fri34/I1-114
+必修
+半
+無
+分發條件
+課程綱要
+
+46006
+IA5095-*
+書報討論二
+Seminar Ⅱ
+與IA5091合班上課
+葉英傑
+陳振明
+1
+Fri34/I1-114
+必修
+半
+無
+分發條件
+課程綱要
+
+46007
+IA6091-*
+書報研討一
+Seminar I
+與IA6093合班
+王姿惠
+1
+Fri34/I1-506
+必修
+半
+無
+分發條件
+課程綱要
+
+46008
+IA6093-*
+書報研討三
+Seminar Ⅲ
+[已停開]
+與IA6091合班
+王姿惠
+1
+Fri34/I1-506
+必修
+半
+無
+分發條件
+課程綱要
+
+46009
+IA7027-*
+作業研究一實習
+Operations Research Ⅰ Lab
+王啟泰
+0
+Mon89/I1-405-1
+選修
+半
+35
+分發條件
+課程綱要
+
+46010
+IA7039-*
+自動化物料搬運系統
+Automated Material Handling System
+何應欽
+3
+Wed789/I1-623
+選修
+半
+無
+分發條件
+課程綱要
+
+46011
+IA7041-*
+永續供應鏈
+Sustainable Supply Chains
+王啟泰
+3
+Thu234/I1-504
+選修
+半
+無
+分發條件
+課程綱要
+
+46012
+IA7042-*
+作業研究III
+Operations Research III
+葉英傑
+3
+Tue234/I1-506
+選修
+半
+20
+分發條件
+課程綱要
+
+46013
+IA7049-*
+專案管理與實務
+Project management and application cases
+與BA7119合班上課
+蒲澤春
+3
+Mon567/I1-114
+選修
+半
+35
+分發條件
+課程綱要
+
+46014
+IA7060-*
+數據分析與建模
+Data Analysis and Modeling
+曾富祥
+3
+Tue678/I1-504
+必修
+半
+35
+分發條件
+課程綱要

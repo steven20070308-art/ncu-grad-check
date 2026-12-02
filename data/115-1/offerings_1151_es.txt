@@ -1,0 +1,192 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: ES
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 13
+Source pages: See sources.csv
+60001
+ES7001-*
+地球系統科學通論
+Introductory Earth System Science
+上課地點：中研院地球所305室
+李時雨
+3
+Wed2/*-中10 *
+Wed3/中-10 *
+Wed4/中1-0
+必修
+半
+無
+分發條件
+課程綱要
+
+60002
+ES7011-*
+海洋生物地球化學
+Marine Biogeochemistry
+[已停開]
+何東垣
+3
+Thu2/*-中13 *
+Thu3/中-13 *
+Thu4/中1-3
+選修
+半
+無
+分發條件
+課程綱要
+
+60003
+ES7029-*
+書報討論III
+SeminarIII
+劉千義
+1
+Wed5/*-中10
+必修
+半
+無
+分發條件
+課程綱要
+
+60004
+ES7063-*
+初級中文(I)B
+Elementary Chinese I (B)
+上課地點：中研院教研大樓204室,一年級外籍生必修
+何東垣
+0
+TueABC/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+60005
+ES7065-*
+初級中文(II)B
+Elementary Chinese II (B)
+上課地點：中研院教研大樓204室,一年級外籍生必修
+何東垣
+0
+WedABC/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+60006
+ES7071-*
+地震危害分析
+Seismic Hazard Assessment
+詹忠翰
+2
+Wed7/*-中11 *
+Wed8/中-11
+選修
+半
+無
+分發條件
+課程綱要
+
+60007
+ES7079-*
+固體地球
+The Solid Earth
+上課地點：中研院地球所3-303室
+彭君能
+3
+Tue678/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+60008
+ES7081-*
+全球水循環
+Global Hydrological Cycles
+上課地點：中研院環變大樓2034會議室
+李時雨
+3
+Thu234/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+60009
+ES7087-*
+火山作用導論
+Introduction to Volcanic Processes
+上課地點：中研院環變大樓4031會議室
+柯士達
+2
+Mon34/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+60010
+ES7093-*
+古湖沼學
+Paleolimnology
+上課地點：中研院環變中心4031
+施路易
+3
+Mon789/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+60011
+ES7105-*
+高等電磁探勘學
+Advanced Electromagnetic Praspecting
+上課地點：中研院環變中心2031
+張竝瑜
+2
+Tue6/*-中 *
+Tue7/中-
+選修
+半
+無
+分發條件
+課程綱要
+
+60012
+ES7107-*
+同位素地球化學
+Isotope geochemistry
+上課地點：中研院地球所611室
+黃國芳
+3
+Tue234/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+60013
+ES7117-*
+科學計算
+Scientific Programming
+上課地點：中研院 IES 511A
+譚諤
+2
+Mon6/*-中 *
+Mon7/中-
+選修
+半
+無
+分發條件
+課程綱要

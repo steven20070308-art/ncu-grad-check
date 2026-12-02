@@ -1,0 +1,248 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: HS
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 18
+Source pages: See sources.csv
+66001
+HS6001-*
+專題討論Ⅰ
+Seminar (Ⅰ)
+吳祚任
+0
+Tue78/S-325
+必修
+半
+無
+分發條件
+課程綱要
+
+66002
+HS6003-*
+專題討論 Ⅲ
+Seminar(Ⅲ)
+錢樺
+0
+Tue78/S-354
+必修
+半
+無
+分發條件
+課程綱要
+
+66003
+HS6005-*
+專題研究 Ⅰ
+Special Topics (Ⅰ)
+吳祚任
+錢樺
+陳沛芫
+李明旭
+潘任飛
+黃志誠
+1
+Mon1/S-325
+必修
+半
+無
+分發條件
+課程綱要
+
+66004
+HS6023-*
+書報討論I
+Journal Study I
+錢樺
+0
+Tue56/S-325
+必修
+半
+無
+分發條件
+課程綱要
+
+66005
+HS6025-*
+書報討論III
+Journal Study III
+陳沛芫
+0
+Tue56/S-354
+必修
+半
+無
+分發條件
+課程綱要
+
+66006
+HS6027-*
+陸地水文過程
+Land Hydrological Processes
+李明旭
+潘任飛
+3
+Thu678/S-325
+選修
+半
+無
+分發條件
+課程綱要
+
+66007
+HS6091-*
+科學計算
+Scientific Computing
+吳祚任
+3
+Thu234/S-325
+選修
+半
+無
+分發條件
+課程綱要
+
+66008
+HS6092-*
+計算流體力學
+Computational Fluid Dynamics
+吳祚任
+3
+Thu567/S-315
+選修
+半
+無
+分發條件
+課程綱要
+
+66009
+HS6113-*
+無線電海洋學
+Radio Oceanography
+[已停開]
+錢樺
+3
+Fri234/S-315
+選修
+半
+無
+分發條件
+課程綱要
+
+66010
+HS6114-*
+區域海洋學
+Regional oceanography in Taiwan waters
+毛正氣
+3
+Thu234/S-313-1
+選修
+半
+無
+分發條件
+課程綱要
+
+66011
+HS6130-*
+海洋衛星資料處理與分析
+Satellite Oceanographic Data Processing and Analysis
+潘任飛
+3
+Wed234/S-315
+選修
+半
+無
+分發條件
+課程綱要
+
+66012
+HS6151-*
+水文分析
+Hydrological analysis
+陳沛芫
+3
+Thu234/S-315
+選修
+半
+無
+分發條件
+課程綱要
+
+66013
+HS6160-*
+港灣工程
+Harbor Engineering
+張君名
+3
+Wed567/S-315
+選修
+半
+無
+分發條件
+課程綱要
+
+66014
+HS8001-*
+專題討論Ⅰ
+SeminarⅠ
+陳沛芫
+潘任飛
+0
+Tue78/S-313-1
+必修
+半
+無
+分發條件
+課程綱要
+
+66015
+HS8011-*
+書報討論Ⅰ
+Journal Study Ⅰ
+潘任飛
+1
+Tue56/S-313-1
+必修
+半
+無
+分發條件
+課程綱要
+
+66016
+HS8013-*
+書報討論Ⅲ
+Journal Study Ⅲ
+李明旭
+1
+Tue56/S-330-1
+必修
+半
+無
+分發條件
+課程綱要
+
+66017
+HS8021-*
+專題研究Ⅰ
+Special Topics Ⅰ
+陳沛芫
+1
+Mon1/S-315
+必修
+半
+無
+分發條件
+課程綱要
+
+66018
+HS8023-*
+專題研究Ⅲ
+Special Topics Ⅲ
+錢樺
+李明旭
+1
+Mon1/S-313-1
+必修
+半
+無
+分發條件
+課程綱要

@@ -1,0 +1,114 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: IAA
+Retrieved: 2026-12-02
+Course rows: 7
+Source pages: See sources.csv
+
+46015
+IAA008-*
+研究論文寫作Ⅰ
+Independent Study Ⅰ
+[不開放初選]
+葉英傑
+陳振明
+王啟泰
+曾富祥
+王姿惠
+何應欽
+3
+SatABC/I1-506
+必修
+半
+無
+分發條件
+課程綱要
+
+46016
+IAA010-*
+研究論文寫作Ⅱ
+Independent Study Ⅱ
+[不開放初選]
+葉英傑
+陳振明
+王啟泰
+曾富祥
+王姿惠
+何應欽
+3
+Sat567/I1-506
+必修
+半
+無
+分發條件
+課程綱要
+
+46017
+IAA014-*
+供應鏈管理
+Supply Chain Management
+[不開放初選]
+王啟泰
+3
+FriABC/I1-504
+選修
+半
+無
+分發條件
+課程綱要
+
+46018
+IAA016-*
+資料管理
+Data Management
+[不開放初選]
+曾富祥
+3
+TueABC/I1-504
+選修
+半
+無
+分發條件
+課程綱要
+
+46019
+IAA018-*
+模擬學
+Simulation
+[不開放初選]
+葉英傑
+3
+WedABC/I1-504
+選修
+半
+無
+分發條件
+課程綱要
+
+46020
+IAA022-*
+實驗設計
+Experimental Design
+[不開放初選]
+王姿惠
+3
+ThuABC/I1-504
+選修
+半
+無
+分發條件
+課程綱要
+
+46021
+IAA027-*
+數位轉型與智慧製造
+Digital Transformation and Smart Manufacturing
+[不開放初選]
+陳振明
+3
+MonABC/I1-504
+選修
+半
+無
+分發條件
+課程綱要

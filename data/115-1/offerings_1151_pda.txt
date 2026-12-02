@@ -1,0 +1,63 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: PDA
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 4
+Source pages: See sources.csv
+14015
+PDA012-*
+哲學基本問題II
+Basic Problems/Issues of Philosophy II
+孫雲平
+3
+MonABC/LS-322
+必修
+半
+無
+分發條件
+課程綱要
+
+14016
+PDA064-*
+論文指導
+Dissertation Research
+黃雅嫺
+潘怡帆
+陸敬忠
+李彥儀
+孫雲平
+蘇子媖
+黃崇修
+3
+ThuABC/LS-322
+必修
+半
+無
+分發條件
+課程綱要
+
+14017
+PDA083-*
+西方哲學專題III
+Seminar in Western Philosophy III
+陸敬忠
+3
+TueABC/LS-322
+選修
+半
+無
+分發條件
+課程綱要
+
+14018
+PDA101-*
+中國哲學史I
+History of Chinese Philosophy I
+蘇子媖
+3
+WedABC/LS-322
+選修
+半
+無
+分發條件
+課程綱要

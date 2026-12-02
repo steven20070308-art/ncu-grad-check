@@ -1,0 +1,106 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: IMA
+Retrieved: 2026-12-02
+Course rows: 7
+Source pages: See sources.csv
+
+43037
+IMA006-*
+電子商務安全管理
+Security Management in E-Commerce
+[不開放初選]
+陳奕明
+3
+FriABC/I1-002
+必修
+半
+無
+分發條件
+課程綱要
+
+43038
+IMA007-*
+電子化企業經營模式
+e-Business Model
+[不開放初選]
+曾筱珽
+張李治華
+3
+Sat234/I1-404
+必修
+半
+無
+分發條件
+課程綱要
+
+43039
+IMA010-*
+電子商務財務管理
+Financial Management in E-Commerce
+[不開放初選]
+邱信瑜
+3
+Sat678/I1-404
+必修
+半
+無
+分發條件
+課程綱要
+
+43040
+IMA012-*
+實務性論文
+Thesis
+上課教室自訂
+[不開放初選]
+許文錦
+3
+SatABC/*-***
+必修
+半
+無
+分發條件
+課程綱要
+
+43041
+IMA013-*
+研究方法
+Research Methodology
+[不開放初選]
+王存國
+3
+Sat234/I1-002
+必修
+半
+無
+分發條件
+課程綱要
+
+43042
+IMA019-*
+電子商務資訊管理
+Information Management in E-Commerce
+[不開放初選]
+許文錦
+3
+Sat678/I1-002
+必修
+半
+無
+分發條件
+課程綱要
+
+43043
+IMA020-*
+電子商務智慧技術
+Intelligent Technology in E-Commerce
+[不開放初選]
+陳以錚
+3
+Sat234/I1-223
+必修
+半
+無
+分發條件
+課程綱要

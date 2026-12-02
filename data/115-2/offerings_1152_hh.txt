@@ -1,0 +1,105 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: HH
+Retrieved: 2026-12-02
+Course rows: 7
+Source pages: See sources.csv
+
+75001
+HH5003-*
+量化研究方法
+Quantitative Methods
+[不開放初選]
+張陳基
+3
+Mon678/HK-216
+必修
+半
+無
+分發條件
+課程綱要
+
+75002
+HH5056-*
+公共政策
+Public Policy
+[不開放初選]
+王保鍵
+3
+Mon234/HK-303
+必修
+半
+無
+分發條件
+課程綱要
+
+75003
+HH5062-*
+客家飲食文化專題
+Seminar of Hakka Food Culture
+[不開放初選]
+周錦宏
+3
+Tue567/HK-301
+選修
+半
+無
+分發條件
+課程綱要
+
+75004
+HH6007-*
+多元文化主義研究
+Seminar on Multiculturalism
+[不開放初選]
+蔡芬芳
+3
+Wed678/HK-210
+必修
+半
+無
+分發條件
+課程綱要
+
+75005
+HH6090-*
+食物、農業與地方發展
+Food, Agriculture and Local Development
+[不開放初選]
+賴守誠
+3
+Thu678/HK-302
+選修
+半
+無
+分發條件
+課程綱要
+
+75006
+HH6091-*
+社會資本與社會發展及創新
+Social Capital and Social Development and Innovation
+[不開放初選]
+劉小蘭
+賴守誠
+3
+Wed567/HK-301
+選修
+半
+無
+分發條件
+課程綱要
+
+75007
+HH9998-*
+研究實習
+Research Training
+需經指導教授同意，實際上課時間依指導教授規定
+[不開放初選]
+0
+Sat12/HK-302
+選修
+半
+無
+分發條件
+課程綱要

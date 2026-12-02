@@ -1,0 +1,31 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: HC
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 2
+Source pages: See sources.csv
+97001
+HC9980-A
+客家學院自主學習微課程(一)
+College of Kakka Independent Microcredit course I
+客家八音演奏技藝學習
+王保鍵
+陳秀琪
+1
+選修
+半
+無
+分發條件
+課程綱要
+
+97002
+HC9980-B
+客家學院自主學習微課程(一)
+College of Kakka Independent Microcredit course I
+[已停開]
+1
+選修
+半
+無
+分發條件
+課程綱要

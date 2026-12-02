@@ -1,0 +1,44 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: OSA
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 3
+Source pages: See sources.csv
+26037
+OSA011-*
+光電工程專題
+Ｔopics on optoelectronics engineering
+張瑞芬
+3
+WedABC/IL-116
+必修
+半
+無
+分發條件
+課程綱要
+
+26038
+OSA020-*
+電磁學
+Electromagnetism
+游漢輝
+3
+FriABC/IL-116
+選修
+半
+無
+分發條件
+課程綱要
+
+26039
+OSA022-*
+電子學
+Microelectronics
+楊宗勳
+3
+ThuABC/IL-203
+選修
+半
+無
+分發條件
+課程綱要

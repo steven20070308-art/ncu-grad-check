@@ -1,0 +1,365 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: PHT
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 22
+Source pages: See sources.csv
+22069
+PHT003-*
+量子力學I
+Quantum Mechanics (I)
+[已停開]
+限中研院國際研究生院MST學程學生修習。二/13:20~16:20，中研院物理所P101會議室
+陳賜原
+3
+Tue5/*-中4 *
+Tue6/中-4 *
+Tue7/中4-
+選修
+半
+無
+分發條件
+課程綱要
+
+22070
+PHT009-*
+固態物理 I
+Solid State Physics (I)
+[已停開]
+限中研院國際研究生院MST學程學生修習。二/9:10-12:10，中研院物理所P101會議室
+陳賜原
+3
+Tue2/*-中4 *
+Tue3/中-4 *
+Tue4/中4-
+選修
+半
+無
+分發條件
+課程綱要
+
+22071
+PHT015-*
+高等物理化學I
+Advanced Physical Chemistry (I)
+[已停開]
+限中研院國際研究生院MST學程學生修習。二/13:20~16:20，臺大化學系館210室
+陳賜原
+3
+Tue5/*-台1 *
+Tue6/台-1 *
+Tue7/台1-
+選修
+半
+無
+分發條件
+課程綱要
+
+22072
+PHT030-*
+同步輻射與中子散射的基礎與應用
+Fundamentals and Application of Synchrotron Radiation and Neutron Scattering
+限中研院國際研究生院MST學程學生修習。一/14:20~16:20
+陳賜原
+2
+Mon6/*-台5 *
+Mon7/台-5 *
+Mon8/台5-
+選修
+半
+無
+分發條件
+課程綱要
+
+22073
+PHT031-*
+專題演講I
+Colloquium I
+[已停開]
+限中研院國際研究生院MST學程學生修習。六/15:30-17:30.實際上課時間，依任課老師規定
+陳賜原
+0
+Sat78/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+22074
+PHT032-*
+專題演講II
+Colloquium II
+[已停開]
+限中研院國際研究生院MST學程學生修習。六/ 15:30-17:30。實際上課時間，依任課老師規定。
+陳賜原
+0
+Sat78/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+22075
+PHT048-*
+現代實驗技術-物理
+Modern Experimental Techniques-Physics
+[已停開]
+限中研院國際研究生院MST學程學生修習。五/14:20~16:20
+陳賜原
+2
+Fri6/*-中2 *
+Fri7/中-2 *
+Fri8/中2-
+選修
+半
+無
+分發條件
+課程綱要
+
+22076
+PHT051-*
+不可逆熱力學及其應用
+Irreversible Thermodynamics and its Application in spin caloritronics
+[已停開]
+限中研院國際研究生院MST學程學生修習。星期五9:10~12:00,中研院原分所R311
+陳賜原
+3
+Fri2/*-中2 *
+Fri3/中-2 *
+Fri4/中2-
+選修
+半
+無
+分發條件
+課程綱要
+
+22077
+PHT063-A
+初級中文一
+Elementary Chinese I
+[已停開]
+限中研院國際研究生院MST學程學生修習。二. 18:30-21:30
+陳賜原
+0
+TueA/*-中5 *
+TueB/中-5 *
+TueC/中5-
+必修
+半
+無
+分發條件
+課程綱要
+
+22078
+PHT063-B
+初級中文一
+Elementary Chinese I
+[已停開]
+限中研院國際研究生院MST學程學生修習。Wen. 18:30-21:30
+陳賜原
+0
+WedA/*-中5 *
+WedB/中-5 *
+WedC/中5-
+必修
+半
+無
+分發條件
+課程綱要
+
+22079
+PHT065-*
+奈米科技導論_物理
+Introduction to Nanotechnology_ Physics
+[已停開]
+限中研院國際研究生院MST學程學生修習。五/13:20~16:10,清大工科館302室
+陳賜原
+3
+Fri5/*-清3 *
+Fri6/清-3 *
+Fri7/清3-
+選修
+半
+無
+分發條件
+課程綱要
+
+22080
+PHT066-*
+奈米科技導論_化學
+Introduction to Nanotechnology_ Chemistry
+[已停開]
+限中研院國際研究生院MST學程學生修習。三/9:10~12:10，中研院跨領域大樓C101會議室
+陳賜原
+3
+Wed2/*-中7 *
+Wed3/中-7 *
+Wed4/中7-
+選修
+半
+無
+分發條件
+課程綱要
+
+22081
+PHT071-*
+分子科學與技術專題研究I
+Special Studies on Topics about Molecular Science and Technology I
+[已停開]
+限中研院國際研究生院MST學程學生修習。實際上課時間，依任課老師規定。中研院原分所R311
+陳賜原
+0
+SatZ56/*-***
+必修
+半
+無
+分發條件
+課程綱要
+
+22082
+PHT073-*
+分子科學與技術書報討論暨演練I
+Seminar Presentation on Topics about Molecular Science and Technology I
+[已停開]
+限中研院國際研究生院MST學程學生修習。實際上課時間，依任課老師規定。中研院原分所R311
+陳賜原
+2
+Sat23/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+22083
+PHT074-*
+分子科學與技術書報討論暨演練II
+Seminar Presentation on Topics about Molecular Science and Technology II
+[已停開]
+限中研院國際研究生院MST學程學生修習。實際上課時間，依任課老師規定
+陳賜原
+2
+Sat2/*-中2 *
+Sat3/中-2
+選修
+半
+無
+分發條件
+課程綱要
+
+22084
+PHT075-*
+分子科學與技術書報討論暨演練III
+Seminar Presentation on Topics about Molecular Science and Technology III
+限中研院國際研究生院MST學程學生修習。實際上課時間，依任課老師規定。
+陳賜原
+2
+Sat2/*-中2 *
+Sat3/中-2
+選修
+半
+無
+分發條件
+課程綱要
+
+22085
+PHT078-*
+永續奈米化學特論
+Special Topics in Sustainable Nanochemistry
+[已停開]
+限中研院國際研究生院MST學程學生修習。四/9:00-12:00，上課地點:中研院化學所B105。
+陳賜原
+3
+Thu2/*-中8 *
+Thu3/中-8 *
+Thu4/中8-
+選修
+半
+無
+分發條件
+課程綱要
+
+22086
+PHT079-*
+核磁共振光譜學
+Nuclear Magnetic Resonance Spectroscopy
+[已停開]
+限中研院國際研究生院MST學程學生修習。五/9:10~12:00 中研院原分所209室
+陳賜原
+3
+Fri2/*-中1 *
+Fri3/中-1 *
+Fri4/中1-
+選修
+半
+無
+分發條件
+課程綱要
+
+22087
+PHT080-*
+當代原子與光學物理趨勢
+Recent Trends in Atomic and Optical Physics
+[已停開]
+限中研院國際研究生院MST學程學生修習。二/9:10~12:00
+陳賜原
+3
+Tue2/*-中2 *
+Tue3/中-2 *
+Tue4/中2-
+選修
+半
+無
+分發條件
+課程綱要
+
+22088
+PHT082-*
+尖端計量學以及能譜與顯微術之基礎與應用
+Advanced Metrology, Spectroscopies and Microscopies : Fundamentals and Applications
+[已停開]
+限中研院國際研究生院MST學程學生修習。上課時間：一/9:10-12:10，上課地點:台大凝態中心212室
+陳賜原
+3
+Mon234/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+22089
+PHT087-*
+振動光譜分析：實驗與第一性原理方法
+Vibrational Spectroscopy Analysis: Experimental and First-Principles Methods
+[已停開]
+限中研院國際研究生院MST學程學生修習
+陳賜原
+3
+Tue2/*-中1 *
+Tue3/中-1 *
+Tue4/中1-
+選修
+半
+無
+分發條件
+課程綱要
+
+22090
+PHT035-*
+高等無機化學 I
+Advanced Inorganic Chemistry
+[已停開]
+限中研院國際研究生院MST學程學生修習。三/9:10~12:10，臺大化學系館121室
+陳賜原
+3
+Wed2/*-台3 *
+Wed3/台-3 *
+Wed4/台3-
+選修
+半
+無
+分發條件
+課程綱要

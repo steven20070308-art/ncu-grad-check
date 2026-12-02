@@ -1,0 +1,140 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: AR
+Retrieved: 2026-12-02
+Course rows: 9
+Source pages: See sources.csv
+
+16001
+AR4006-*
+藝術理論與批評
+Art Theory and Criticism
+文學院學士班課程
+[不開放初選]
+王聖閎
+3
+Thu678/C2-204
+選修
+半
+50
+分發條件
+課程綱要
+
+16002
+AR4009-*
+亞洲藝術跨領域研究
+Interdisciplinary Studies in Asian Art
+文學院學士班課程
+[不開放初選]
+李宜蓁
+3
+Wed234/C2-204
+選修
+半
+50
+分發條件
+課程綱要
+
+16003
+AR4011-*
+博物館營運與實務
+Museum management and practice
+[不開放初選]
+黃蘭燕
+3
+Thu234/C2-204
+選修
+半
+50
+分發條件
+課程綱要
+
+16004
+AR5100-*
+東亞藝術史論文選讀
+Selected Readings on East Asian Art History
+英語授課。分發條件之外的同學（包括大三、大四同學）欲選修，須先與教師洽談領取密碼卡
+[不開放初選]
+李宜蓁
+3
+Thu234/C2-206
+選修
+半
+無
+分發條件
+課程綱要
+
+16005
+AR6026-*
+風景與空間專題研究
+Seminar on Landscape and Space
+英語授課。分發條件之外的同學（包括大三、大四同學）欲選修，須先與教師洽談領取密碼卡
+[不開放初選]
+曾少千
+3
+Tue678/C2-206
+選修
+半
+無
+分發條件
+課程綱要
+
+16006
+AR6058-*
+英國藝術與社會專題研究
+Special Topics on British Art and Society
+分發條件之外的同學（包括大三、大四同學）欲選修，須先與教師洽談領取密碼卡
+[不開放初選]
+謝佳娟
+3
+Thu567/C2-206
+選修
+半
+無
+分發條件
+課程綱要
+
+16007
+AR6064-*
+圖像史專題研究
+Special Topics in History of Images
+分發條件之外的同學（包括大三、大四同學）欲選修，須先與教師洽談領取密碼卡
+[不開放初選]
+王瑞婷
+3
+Wed678/C2-206
+選修
+半
+無
+分發條件
+課程綱要
+
+16008
+AR6065-*
+亞洲古美術研究與策展
+Researching Traditional Asian Art and Exhibition Planning
+本課程接受大學部與非藝研所碩士生選修，但須取得教師同意後以密碼卡選課
+[不開放初選]
+巫佩蓉
+3
+Mon678/C2-206
+選修
+半
+無
+分發條件
+課程綱要
+
+16009
+AR6067-*
+藝術史與重現行動
+Studies in Art History and Reenactment
+分發條件之外的同學（包括大三、大四同學）欲選修，須先與教師洽談領取密碼卡
+[不開放初選]
+王聖閎
+3
+Wed234/C2-206
+選修
+半
+無
+分發條件
+課程綱要

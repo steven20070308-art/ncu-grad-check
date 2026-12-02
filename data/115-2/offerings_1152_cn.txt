@@ -1,0 +1,96 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: CN
+Retrieved: 2026-12-02
+Course rows: 6
+Source pages: See sources.csv
+
+35001
+CN5096-*
+專題研究
+Topic Research
+碩士班延修生、碩二、博士班通過資格考必修
+[不開放初選]
+王翰翔
+謝定亞
+陳介豪
+楊智斌
+1
+SatA/E6-A416
+必修
+半
+無
+分發條件
+課程綱要
+
+35002
+CN5102-*
+營建專題討論
+Construction Management seminar
+碩士班、博士班一年級必修
+[不開放初選]
+王翰翔
+謝定亞
+2
+Tue67/E6-A413
+必修
+半
+無
+分發條件
+課程綱要
+
+35003
+CN5104-*
+營建品質管理
+Construction Quality Management
+[不開放初選]
+王翰翔
+3
+Wed234/E6-A422
+必修
+半
+無
+分發條件
+課程綱要
+
+35004
+CN6024-*
+研究方法
+Research Methodology for Construction
+[不開放初選]
+楊智斌
+3
+TueABC/E6-A422
+選修
+半
+無
+分發條件
+課程綱要
+
+35005
+CN6104-*
+營建生產力與人力資源管理
+Construction Productivity and Human Resource Management
+[不開放初選]
+謝定亞
+3
+Tue234/E6-A418
+選修
+半
+無
+分發條件
+課程綱要
+
+35006
+CN6108-*
+國際工程契約
+International Construction Contracting
+[不開放初選]
+謝定亞
+3
+Mon567/E6-A418
+選修
+半
+無
+分發條件
+課程綱要

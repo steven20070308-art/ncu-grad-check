@@ -1,0 +1,232 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: NS
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 17
+Source pages: See sources.csv
+27001
+NS5001-*
+認知心理學總論
+Cognitive Psychology
+馬杰仁
+3
+Mon234/S5-607-1
+必修
+半
+無
+分發條件
+課程綱要
+
+27002
+NS5008-*
+視覺注意力的神經機制
+Neuromechanisms of Visual Attention
+阮啓弘
+3
+Mon678/S5-607-1
+選修
+半
+無
+分發條件
+課程綱要
+
+27003
+NS5011-*
+專題討論I
+Special Topics I
+與NS6001合班授課
+徐慈妤
+0
+Tue78/S5-607-1
+必修
+半
+無
+分發條件
+課程綱要
+
+27004
+NS5019-*
+進階專題討論I
+Advanced Seminar I
+與NS6003合班授課
+梁偉光
+0
+Tue78/S1-226
+必修
+半
+無
+分發條件
+課程綱要
+
+27005
+NS5023-*
+高等心理統計學
+Advanced Statistics in Psychology
+徐慈妤
+3
+Thu34Z/S5-607-1
+選修
+半
+無
+分發條件
+課程綱要
+
+27006
+NS5041-*
+人類運動控制總論
+Seminar on Human Motor Control
+[已停開]
+張智宏
+3
+Wed234/S5-617
+選修
+半
+無
+分發條件
+課程綱要
+
+27007
+NS5089-*
+獨立研究: 情節記憶的登錄與提取
+Independent Study: The Encoding and Retrieval of Episodic Memory
+鄭仕坤
+3
+Thu567/S5-603
+選修
+半
+無
+分發條件
+課程綱要
+
+27008
+NS5094-*
+MATLAB在腦科學訊號及巨量資料上的應用
+Signal and Big Data Processing in Brain Science with MATLAB
+梁偉光
+3
+Tue234/S5-607-1
+選修
+半
+無
+分發條件
+課程綱要
+
+27009
+NS5101-*
+獨立研究：腦損與聽覺認知
+Independent study:Auditory Cognition in Brain-damaged Patients
+謝宜蕙
+3
+Wed789/S5-617
+選修
+半
+無
+分發條件
+課程綱要
+
+27010
+NS5102-*
+音樂與聽覺認知實驗設計
+Music and Auditory Cognition Experiment Design
+謝宜蕙
+3
+Mon567/S5-617
+選修
+半
+無
+分發條件
+課程綱要
+
+27011
+NS5117-*
+記憶的認知神經科學
+The Cognitive Neuroscience of Memory
+鄭仕坤
+3
+Wed234/S5-607-1
+選修
+半
+無
+分發條件
+課程綱要
+
+27012
+NS5119-*
+獨立研究：校務研究與大數據分析
+Independent Study：Institutional Research and Big Data Analysis
+張智宏
+3
+Thu567/S5-601
+選修
+半
+無
+分發條件
+課程綱要
+
+27013
+NS5139-*
+獨立研究：認知神經科學與數據科學
+Independent Study: Cognitive Neuroscience and Data Science
+梁偉光
+3
+Thu678/S5-606
+選修
+半
+無
+分發條件
+課程綱要
+
+27014
+NS5141-*
+貝氏因果推論
+Bayesian Causal Inference
+張明中
+3
+TueZ56/S5-607-1
+選修
+半
+15
+分發條件
+課程綱要
+
+27015
+NS5143-*
+腦刺激與電生理學在認知與臨床神經科學的應用
+Brain Stimulation and Electrophysiology in Cognitive and Clinical Neuroscience
+馬杰仁
+3
+Wed56/S5-617
+Wed7/S5-606
+選修
+半
+無
+分發條件
+課程綱要
+
+27016
+NS6001-*
+專題討論I
+Special Topics I
+與NS5011合班授課
+徐慈妤
+1
+Tue78/S5-607-1
+必修
+半
+無
+分發條件
+課程綱要
+
+27017
+NS6003-*
+進階專題討論I
+Advanced Seminar I
+與NS5019合班上課
+梁偉光
+1
+Tue78/S1-226
+必修
+半
+無
+分發條件
+課程綱要

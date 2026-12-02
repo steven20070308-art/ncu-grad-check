@@ -1,0 +1,72 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: OM
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 5
+Source pages: See sources.csv
+33084
+OM6001-*
+書報討論(I)
+Seminar I
+詹佳樺
+0
+Tue78/E2-305
+必修
+半
+30
+分發條件
+課程綱要
+
+33085
+OM6013-*
+光學量測
+Optical Measurement
+李朱育
+3
+Wed234/E2-309
+選修
+半
+30
+分發條件
+課程綱要
+
+33086
+OM6019-*
+工程光學
+Engineering Optics
+先修普通物理。
+韋安琪
+3
+Mon567/E2-128
+選修
+半
+45
+分發條件
+課程綱要
+
+33087
+OM6026-*
+工程光學設計與應用
+Design and Application of Engineering Optics
+搭配E2-306教室
+陳奇夆
+3
+Mon234/E2-308
+選修
+半
+30
+分發條件
+課程綱要
+
+33092
+OM5010-*
+應用電子學
+Applied Electronics
+陳世叡
+3
+Thu234/E2-129
+選修
+半
+50
+分發條件
+課程綱要

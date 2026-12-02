@@ -1,0 +1,234 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: ES
+Retrieved: 2026-12-02
+Course rows: 14
+Source pages: See sources.csv
+
+60001
+ES7005-*
+地球物理學
+General Geophysics
+授課老師：陳浩維、莊昀叡、譚諤
+[不開放初選]
+陳浩維
+譚諤
+3
+Wed6/*-中15 *
+Wed7/中-15 *
+Wed8/中1-5
+選修
+半
+無
+分發條件
+課程綱要
+
+60002
+ES7019-*
+海洋生物地球化學實驗
+Marine Biogeochemistry Laboratory
+授課教師：何東垣、李承軒
+[不開放初選]
+何東垣
+3
+Thu2/*-中13 *
+Thu3/中-13 *
+Thu4/中1-3
+選修
+半
+無
+分發條件
+課程綱要
+
+60003
+ES7022-*
+氣膠與空氣污染
+Aerosols and Air Pollution
+上課地點：中研院環變中心4F4032會議室
+授課教師：周崇光、張慶祖、林傳堯
+[不開放初選]
+周崇光
+林傳堯
+3
+Tue6/*-中 *
+Tue7/中-*
+Tue8/中-
+選修
+半
+無
+分發條件
+課程綱要
+
+60004
+ES7030-*
+書報討論IV
+SeminarIV
+1.上課地點：中研院地球所3F305會議室，2.一年級外籍生必修，3.限TIGP學生
+[不開放初選]
+戴夏飛
+陳毅軒
+1
+Thu5/*-中10
+必修
+半
+無
+分發條件
+課程綱要
+
+60005
+ES7062-*
+初級中文(I)A
+Elementary Chinese (I)A
+1.上課地點：中研院教研大樓304或308室，2.一年級外籍生必修，3.限TIGP學生
+[不開放初選]
+何東垣
+0
+TueABC/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+60006
+ES7064-*
+初級中文(II)A
+Elementary Chinese (II)A
+1.上課地點：中研院教研大樓304或308室，2.一年級外籍生必修，3.限TIGP學生
+[不開放初選]
+何東垣
+0
+WedABC/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+60007
+ES7080-*
+大氣科學
+Atmospheric Sciences
+1.上課地點：中研院環變中心4F4032會議室，2.限TIGP學生
+[不開放初選]
+林傳堯
+3
+Mon678/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+60008
+ES7082-*
+環境生態與生物多樣性
+Environmental Ecology and Biodiversity
+1.上課地點：中研院環變中心6F6040會議室，2.限TIGP學生
+[不開放初選]
+何東垣
+3
+Mon6/*-中13 *
+Mon7/中-13 *
+Mon8/中1-3
+選修
+半
+無
+分發條件
+課程綱要
+
+60009
+ES7084-*
+人類圈與永續性
+Anthroposphere and Sustainability
+1.上課地點：中研院環變中心4F4032會議室，2.限TIGP學生
+[不開放初選]
+陳于高
+3
+Mon234/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+60010
+ES7089-*
+雲物理觀測與模擬
+Observation and Modeling of Cloud Physics
+1.上課地點：中研院環變中心2F2034會議室，2.限TIGP學生
+[不開放初選]
+劉千義
+鍾高陞
+3
+Thu678/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+60011
+ES7095-*
+人類活動與地表變遷
+Human Activities and Land Use/Land Cover Changes
+1.上課地點：中研院環變中心2F2034會議室，2.限TIGP學生
+[不開放初選]
+陳奕穎
+3
+Wed2/*-中 *
+Wed3/中-*
+Wed4/中-
+選修
+半
+無
+分發條件
+課程綱要
+
+60012
+ES7099-*
+數位影像與社會變遷
+Digital Image and Social Change
+1.上課地點：中研院環變中心4F4032室，2.限TIGP學生，3.5人成班
+[不開放初選]
+劉說安
+3
+Wed678/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+60013
+ES7109-*
+古海洋學導論
+Introduction to Paleoceanography
+授課教師：羅立
+[不開放初選]
+3
+Thu2/*-中9 *
+Thu3/中-9 *
+Thu4/中9-
+選修
+半
+無
+分發條件
+課程綱要
+
+60014
+ES7118-*
+主動與被動基礎遙感探測
+Fundamentals of Active and Passive Remote Sensing
+主要授課老師：王 昱、林玉儂
+[不開放初選]
+林玉儂
+3
+Wed6/*-中12 *
+Wed7/中-12 *
+Wed8/中1-2
+選修
+半
+無
+分發條件
+課程綱要

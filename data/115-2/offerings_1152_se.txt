@@ -1,0 +1,66 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: SE
+Retrieved: 2026-12-02
+Course rows: 4
+Source pages: See sources.csv
+
+52069
+SE6029-*
+物件導向分析與設計
+Object-Oriented Analysis and Design
+[不開放初選]
+鄭永斌
+3
+Thu567/E6-A208
+選修
+半
+40
+分發條件
+課程綱要
+
+52070
+SE6030-*
+軟體工程實務
+Software engineering practices
+[不開放初選]
+梁德容
+鄭永斌
+3
+Thu234/E6-A209
+選修
+半
+40
+分發條件
+課程綱要
+
+52071
+SE6032-*
+資料科學實務
+Data Science Practice
+與ME6110合班授課
+[不開放初選]
+梁德容
+林家瑜
+3
+ThuZ56/E6-A206
+選修
+半
+37
+分發條件
+課程綱要
+
+52072
+SE6033-*
+書報討論
+Seminar
+108學年度（含）後軟工碩班適用。與AI6002合班上課
+[不開放初選]
+林家瑜
+1
+Wed67/E6-A207
+必修
+半
+20
+分發條件
+課程綱要

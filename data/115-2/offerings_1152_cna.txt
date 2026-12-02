@@ -1,0 +1,98 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: CNA
+Retrieved: 2026-12-02
+Course rows: 6
+Source pages: See sources.csv
+
+35007
+CNA002-*
+專案時程管理
+Project Schedule Management
+上課時間:星期三18:30~21:30
+[不開放初選]
+楊智斌
+3
+WedABC/E6-A422
+必修
+半
+無
+分發條件
+課程綱要
+
+35008
+CNA003-*
+專案整合範疇管理
+Project Integration and Scope Management
+[不開放初選]
+李順敏
+3
+Sat567/E6-A422
+選修
+半
+無
+分發條件
+課程綱要
+
+35009
+CNA004-*
+專案資訊與溝通管理
+Project Information and Communication Management
+[不開放初選]
+謝定亞
+3
+Sat234/E6-A422
+必修
+半
+無
+分發條件
+課程綱要
+
+35010
+CNA009-*
+專案風險管理
+Project Risk Management
+[不開放初選]
+王翰翔
+單信瑜
+3
+Sat234/E6-A413
+選修
+半
+無
+分發條件
+課程綱要
+
+35011
+CNA011-*
+論文專題(一)
+Topic Research I
+[不開放初選]
+王翰翔
+謝定亞
+陳介豪
+楊智斌
+3
+SatABC/E6-A418
+必修
+半
+無
+分發條件
+課程綱要
+
+35012
+CNA012-*
+論文專題(二)
+Topic Research II
+[不開放初選]
+王翰翔
+謝定亞
+陳介豪
+楊智斌
+3
+SunABC/E6-A418
+必修
+半
+無
+分發條件
+課程綱要

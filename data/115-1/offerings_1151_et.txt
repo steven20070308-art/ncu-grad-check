@@ -1,0 +1,47 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: ET
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 3
+Source pages: See sources.csv
+04001
+ET7001-*
+書報討論
+Seminar
+與ET7003合班上課
+黃春嘉
+1
+Wed34/R2-203
+必修
+半
+無
+分發條件
+課程綱要
+
+04002
+ET7003-*
+書報討論
+Seminar
+與ET7001合班上課
+黃春嘉
+1
+Wed34/R2-203
+必修
+半
+無
+分發條件
+課程綱要
+
+04003
+ET7006-*
+環境監測與分析特論
+Special Topics on Environmental Monitoring and Analysis
+任玄
+林唐煌
+3
+Mon567/R3-110
+必修
+半
+無
+分發條件
+課程綱要

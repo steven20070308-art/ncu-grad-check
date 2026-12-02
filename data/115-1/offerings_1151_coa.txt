@@ -1,0 +1,112 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: COA
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 8
+Source pages: See sources.csv
+53026
+COA002-*
+數位信號處理
+Digital Signal Processing
+陳逸民
+3
+WedABC/E1-101
+選修
+半
+50
+分發條件
+課程綱要
+
+53027
+COA007-*
+網際網路交換技術
+IP Switching
+陳彥文
+3
+FriABC/E1-101
+選修
+半
+50
+分發條件
+課程綱要
+
+53028
+COA019-*
+論文I
+Thesis I
+請務必找到指導教授後，方可修此課程
+陳昱嘉
+3
+SatABC/E1-101
+必修
+半
+無
+分發條件
+課程綱要
+
+53029
+COA023-*
+數位家庭網路
+Digital Home Networks
+胡誌麟
+3
+MonABC/E1-101
+選修
+半
+40
+分發條件
+課程綱要
+
+53030
+COA028-*
+無線網路協定
+Wireless Protocol Technology
+許獻聰
+3
+ThuABC/E1-105
+選修
+半
+50
+分發條件
+課程綱要
+
+53031
+COA032-*
+無線網路架構與傳輸技術
+Wireless Network Architecture and Transmission
+沈立翔
+3
+TueABC/E1-101
+選修
+半
+50
+分發條件
+課程綱要
+
+53032
+COA101-*
+專題討論
+Seminar
+與COA103合班授課
+陳昱嘉
+1
+Sat34/E1-109
+必修
+半
+40
+分發條件
+課程綱要
+
+53033
+COA103-*
+專題討論
+Seminar
+與COA101合班授課
+陳昱嘉
+1
+Sat34/E1-109
+必修
+半
+40
+分發條件
+課程綱要

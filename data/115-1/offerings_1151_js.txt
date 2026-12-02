@@ -1,0 +1,80 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: JS
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 5
+Source pages: See sources.csv
+28001
+JS1001-*
+跨領域書報討論I
+Interdisciplinary Seminar I
+鄭經斅
+1
+Sat12/S4-204
+必修
+半
+無
+分發條件
+課程綱要
+
+28002
+JS3001-*
+專題研究I
+Special Topics I
+杜遠朋
+陳俞融
+3
+Sat34Z/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+28003
+JS3003-*
+專題研究 Ⅲ
+Special Topics Ⅲ
+鄭經斅
+張殷榮
+3
+Sat34Z/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+28004
+JS4002-*
+產業實習Ⅰ
+Industry Internship Ⅰ
+[已停開]
+李紀倫
+王智明
+劉淑貞
+吳國暉
+1
+Sat5/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+28005
+JS4004-*
+產業實習Ⅲ
+Industry Internship Ⅲ
+[已停開]
+李紀倫
+王智明
+劉淑貞
+吳國暉
+2
+Sat67/*-***
+選修
+半
+無
+分發條件
+課程綱要

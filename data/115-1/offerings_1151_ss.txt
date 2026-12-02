@@ -1,0 +1,621 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: SS
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 43
+Source pages: See sources.csv
+63001
+SS1001-*
+工程實習
+Engineering Laboratory
+趙吉光
+1
+Tue56/S4-815-1
+必修
+半
+無
+分發條件
+課程綱要
+
+63002
+SS1002-*
+太空科學與工程導論
+Introduction to Space Science and Engineering
+張起維
+楊雅惠
+林映岑
+蘇清論
+2
+Thu78/S-135
+必修
+半
+50
+分發條件
+課程綱要
+
+63003
+SS1010-*
+地球系統科學概論
+Introduction to Earth system Science
+與GP1010及AP1010合班上課
+顏宏元
+錢樺
+楊舒芝
+陳沛芫
+劉正彥
+2
+ThuA/S-秉文 S
+ThuB/秉文-
+選修
+半
+無
+分發條件
+課程綱要
+
+63004
+SS2001-*
+力學
+Mechanics
+林佳賢
+3
+Mon6/S4-811
+Wed34/S4-811
+必修
+半
+50
+分發條件
+課程綱要
+
+63005
+SS2003-*
+電磁學 I
+Electromagnetism I
+潘貞杰
+3
+Thu2/S4-811
+Fri34/S4-811
+必修
+半
+40
+分發條件
+課程綱要
+
+63006
+SS2005-*
+應用數學 I
+Applied Mathematics I
+郭政靈
+3
+Tue12/S4-811
+Thu34/S4-811
+必修
+半
+無
+分發條件
+課程綱要
+
+63007
+SS2007-*
+太空專題 I
+Special Topics in Space I
+任玄
+趙吉光
+蔡龍治
+張起維
+楊雅惠
+林佳賢
+林致宏
+葉永烜
+劉正彥
+林唐煌
+劉說安
+蔡華龍
+沈涵文
+林映岑
+郭政靈
+1
+Mon78/S4-811
+必修
+半
+無
+分發條件
+課程綱要
+
+63008
+SS2011-*
+太空測計及操作
+Space Instrumentation and Observation
+李奕德
+3
+WedABC/S4-811
+選修
+半
+30
+分發條件
+課程綱要
+
+63009
+SS2012-*
+IDL程式語言I
+IDL Programing Language I
+許志浤
+3
+Tue789/S4-807
+選修
+半
+無
+分發條件
+課程綱要
+
+63010
+SS3001-*
+數據分析與處理
+Data Analysis and Processing
+黃健民
+3
+Mon7/S4-807
+Thu78/S4-807
+必修
+半
+無
+分發條件
+課程綱要
+
+63011
+SS3002-*
+電漿物理導論
+Introduction to Plasma Physics
+楊雅惠
+3
+Mon34/S4-811
+Wed7/S4-811
+選修
+半
+無
+分發條件
+課程綱要
+
+63012
+SS3003-*
+太陽物理
+Solar Physics
+林佳賢
+3
+Tue56/S4-811
+Thu6/S4-811
+選修
+半
+無
+分發條件
+課程綱要
+
+63013
+SS3006-*
+太空酬載 I
+Space Payload I
+趙吉光
+3
+Tue78/S4-811
+Thu5/S4-811
+選修
+半
+無
+分發條件
+課程綱要
+
+63014
+SS3008-*
+衛星系統工程 I
+Satellite System Engineering I
+張起維
+3
+Mon8/S4-807
+Wed56/S4-807
+選修
+半
+40
+分發條件
+課程綱要
+
+63015
+SS3015-*
+日地環境物理
+Solar-Terrestrial Environment Physics
+楊雅惠
+3
+Wed234/S4-807
+選修
+半
+無
+分發條件
+課程綱要
+
+63016
+SS3017-*
+太陽現象觀測與分析I
+Solar Event Observation and Analysis I
+林佳賢
+3
+MonZ5/S4-811
+WedZ/S4-811
+選修
+半
+無
+分發條件
+課程綱要
+
+63017
+SS3019-*
+雷達訊號原理與實務
+Radar Signal Principle and Application
+朱延祥
+蘇清論
+2
+Fri6/*-雷達 *
+Fri7/雷達-* 雷達
+Fri8/-
+選修
+半
+15
+分發條件
+課程綱要
+
+63018
+SS3021-*
+電波傳播導論I
+Introduction to Electromagnetic Wave Propagation I
+潘貞杰
+3
+Thu34/S4-917
+Fri2/S4-917
+選修
+半
+無
+分發條件
+課程綱要
+
+63019
+SS3026-*
+月球科學導論
+Introduction to Lunar Science
+葉永烜
+2
+Fri34/S4-807
+選修
+半
+無
+分發條件
+課程綱要
+
+63020
+SS3029-*
+太空科技應用
+Space Science & Technology Application
+交大遠距教學(同交大DEM4702)，上課時間：18:30-20:20
+鄭琮生
+2
+TueABC/S4-811
+選修
+半
+60
+分發條件
+課程綱要
+
+63021
+SS3030-*
+衛星科技與工程導論
+Introduction to Satellite Technology and Engineering
+交大遠距教學(同交大DEM4701)，上課時間：18:30-21:20
+陳維鈞
+3
+MonABC/S4-811
+選修
+半
+60
+分發條件
+課程綱要
+
+63022
+SS3037-*
+邏輯設計
+Logic Design
+林映岑
+3
+Mon56/S4-807
+Wed8/S4-807
+選修
+半
+無
+分發條件
+課程綱要
+
+63023
+SS4019-*
+通訊系統設計 I
+Communications System Design I
+林映岑
+3
+Tue34Z/S4-811
+選修
+半
+20
+分發條件
+課程綱要
+
+63024
+SS5011-*
+天線原理與電波傳播
+Antenna Theory and Radio Wave Propagation
+蔡龍治
+3
+Wed6/R3-110
+Fri34/R3-110
+選修
+半
+無
+分發條件
+課程綱要
+
+63025
+SS6001-*
+書報討論 Ⅰ
+Seminar Ⅰ
+與SS8001合班上課
+沈涵文
+林映岑
+1
+Thu34/S4-807
+必修
+全
+無
+分發條件
+課程綱要
+
+63026
+SS6012-*
+電磁波
+Electromagnetic Wave
+黃健民
+3
+Thu2/S4-817-1
+Fri34/S4-817-1
+選修
+半
+無
+分發條件
+課程綱要
+
+63027
+SS6013-*
+數值計算及模擬 I
+Numerical Calculation and Simulation I
+蔡龍治
+3
+Thu678/R3-114
+選修
+半
+無
+分發條件
+課程綱要
+
+63028
+SS6043-*
+太空電漿物理Ⅰ
+Space Plasma PhysicsⅠ
+沈涵文
+3
+Mon789/S4-917
+選修
+半
+無
+分發條件
+課程綱要
+
+63029
+SS6053-*
+太空遙測原理
+Principle of Space Remote Sensing
+[已停開]
+暑假上課、與RS6053合班上課
+任玄
+林唐煌
+3
+Sat789/R3-114
+選修
+半
+無
+分發條件
+課程綱要
+
+63030
+SS6065-*
+雷達系統工程設計與實務I
+Radar system engineering, design and practical Applications
+龔瑞鳴
+3
+ThuBCD/S4-810
+選修
+半
+無
+分發條件
+課程綱要
+
+63031
+SS6067-*
+太空電離層資料同化導論
+Introduction to ionospheric data assimilation
+林其彥
+3
+Wed678/S4-810
+選修
+半
+無
+分發條件
+課程綱要
+
+63032
+SS6081-*
+遙測數據影像處理 I
+Digital Image Processing for Remote Sensing Ⅰ
+與RS6081合班上課
+任玄
+3
+Thu678/R2-116
+選修
+半
+無
+分發條件
+課程綱要
+
+63033
+SS7007-*
+光學遙測學
+Optical Remote Sensing
+與RS7007合班上課，碩博同修
+林唐煌
+3
+Wed678/R3-110
+選修
+半
+無
+分發條件
+課程綱要
+
+63034
+SS7011-*
+電漿量測Ⅰ
+Plasma Measurement Ⅰ
+趙吉光
+3
+Wed234/S4-917
+選修
+半
+無
+分發條件
+課程綱要
+
+63035
+SS7031-*
+太空環境與探測I
+Space Environment and Exploration I
+劉正彥
+3
+Mon56/S4-917
+Wed5/S4-917
+選修
+半
+無
+分發條件
+課程綱要
+
+63036
+SS8001-*
+書報討論Ⅰ
+Seminar Ⅰ
+與SS6001合班上課
+沈涵文
+林映岑
+1
+Thu34/S4-807
+必修
+全
+無
+分發條件
+課程綱要
+
+63037
+SS8023-*
+太空電漿物理特論Ⅲ
+Special Topic on Space Plasma Physics Ⅲ
+許志浤
+3
+Wed789/S4-817-1
+選修
+半
+無
+分發條件
+課程綱要
+
+63038
+SS8032-*
+電離層物理特論Ⅱ
+Special Topics on Ionospheric PhysicsⅡ
+劉正彥
+3
+Tue5/S4-810
+Fri56/S4-810
+選修
+半
+無
+分發條件
+課程綱要
+
+63039
+SS8079-*
+大氣微波遙測特論Ⅰ
+Special Topics on Microwave Remote Sensing of the Atmosphere Ⅰ
+[已停開]
+劉說安
+3
+Tue234/R2-223-2
+選修
+半
+無
+分發條件
+課程綱要
+
+63040
+SS1006-*
+太空科學推廣教育服務學習Ⅰ
+Space Science Outreach and Service LearningⅠ
+郭政靈
+2
+Fri56/S4-811
+選修
+半
+40
+分發條件
+課程綱要
+
+63041
+SS7033-*
+太空技術應用I
+Space Technology Application I
+郭政靈
+2
+Wed34/S4-817-1
+選修
+半
+無
+分發條件
+課程綱要
+
+63042
+SS6037-*
+雷達遙測大氣原理 I
+The Principle of Radar Remote Sensing Ⅰ
+朱延祥
+蘇清論
+3
+Thu678/S4-917
+選修
+半
+無
+分發條件
+課程綱要
+
+63043
+SS2032-*
+太空科學專題II
+Special Topics in Space Science II
+趙吉光
+葉永烜
+林映岑
+郭政靈
+1
+Sat34/*-***
+選修
+半
+無
+分發條件
+課程綱要

@@ -1,0 +1,99 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: EHA
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 7
+Source pages: See sources.csv
+76001
+EHA003-*
+客家文化專題
+Seminar in Hakka Culture
+羅肇錦
+陳秀琪
+3
+FriABC/HK-315
+必修
+半
+無
+分發條件
+課程綱要
+
+76002
+EHA008-*
+台灣客家移墾史專題
+Study on Hakka History in Taiwan
+吳學明
+3
+ThuABC/HK-315
+選修
+半
+20
+分發條件
+課程綱要
+
+76003
+EHA021-*
+碩士論文（Ⅰ）
+Topics in Thesis Research Ⅰ
+表列時間為原則性上課時間，詳細上課時間及地點請依各指導教授規定。
+教授群
+3
+Fri789/HK-501
+必修
+半
+無
+分發條件
+課程綱要
+
+76004
+EHA046-*
+社會科學研究方法
+Research methods in social science
+蔡芬芳
+3
+TueABC/HK-315
+必修
+半
+無
+分發條件
+課程綱要
+
+76005
+EHA047-*
+田野調查與語言學研究方法
+Field work and Linguistic Theories
+陳秀琪
+3
+WedABC/HK-315
+必修
+半
+無
+分發條件
+課程綱要
+
+76006
+EHA049-*
+客家政治與經濟專題討論
+Seminar on Hakka Politics and Economics
+[已停開]
+周錦宏
+3
+MonABC/HK-315
+選修
+半
+20
+分發條件
+課程綱要
+
+76007
+EHA051-*
+客家文學專題
+Topics in Hakka Literature
+黃菊芳
+3
+FriABC/HK-418
+選修
+半
+20
+分發條件
+課程綱要

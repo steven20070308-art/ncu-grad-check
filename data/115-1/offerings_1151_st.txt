@@ -1,0 +1,216 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: ST
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 15
+Source pages: See sources.csv
+25001
+ST6003-*
+機率模式Ｉ
+Probability Models I
+孫立憲
+3
+Mon567/M-708
+選修
+半
+無
+分發條件
+課程綱要
+
+25002
+ST6021-*
+迴歸分析
+Regression Analysis
+鄭雅珊
+3
+Wed4/M-605
+Thu34/M-605
+選修
+半
+無
+分發條件
+課程綱要
+
+25003
+ST6037-*
+可靠度分析
+Reliability Analysis
+樊采虹
+3
+Thu267/M-605
+選修
+半
+無
+分發條件
+課程綱要
+
+25004
+ST6038-*
+數理統計
+Mathematical Statistics
+新聘教師
+吳柔瑾
+4
+Mon34/M-605
+Wed23/M-605
+選修
+半
+無
+分發條件
+課程綱要
+
+25005
+ST6064-*
+離散資料分析Ｉ
+Discrete Data Analysis I
+曾議寬
+3
+Wed567/M-707
+選修
+半
+無
+分發條件
+課程綱要
+
+25006
+ST6081-*
+專題研究 Ⅰ
+Special Topics Research Ⅰ
+限本所碩士生修習，正確上課時間及地點請洽各指導教授
+孫立憲
+王紹宣
+鄭雅珊
+陳春樹
+黃世豪
+黃士峰
+曾議寬
+1
+Mon1/*-***
+選修
+半
+無
+分發條件
+課程綱要
+
+25007
+ST6083-*
+書報討論 Ｉ
+Seminar I
+樊采虹
+1
+Thu5/M-605
+選修
+半
+無
+分發條件
+課程綱要
+
+25008
+ST7001-*
+生物統計
+Biostatistics
+曾議寬
+3
+Mon567/M-707
+選修
+半
+無
+分發條件
+課程綱要
+
+25009
+ST7006-*
+統計實務
+Statistical Practice
+陳春樹
+2
+Thu67/M-610
+選修
+半
+無
+分發條件
+課程綱要
+
+25010
+ST7047-*
+財務隨機過程
+Stochastic Processes in Finance
+孫立憲
+3
+Thu234/M-707
+選修
+半
+無
+分發條件
+課程綱要
+
+25011
+ST7069-*
+專題演講 I
+Colloquium I
+新聘教師
+吳柔瑾
+0
+Tue34/M-610
+必修
+半
+無
+分發條件
+課程綱要
+
+25012
+ST7073-*
+統計學習
+Statistical Learning
+陳春樹
+3
+Mon34/M-707
+Wed4/M-707
+選修
+半
+無
+分發條件
+課程綱要
+
+25013
+ST8003-*
+高等機率論Ｉ
+Advanced Probability I
+王紹宣
+3
+Fri234/M-708
+選修
+半
+無
+分發條件
+課程綱要
+
+25014
+ST8015-*
+統計推論Ⅰ
+Statistical Inference Ⅰ
+黃士峰
+3
+Wed567/M-708
+選修
+半
+無
+分發條件
+課程綱要
+
+25015
+ST8081-*
+專題研究Ⅰ
+Special Topics Research Ⅰ
+限本所博士生修習，正確上課時間及地點請洽各指導教授
+孫立憲
+陳春樹
+黃世豪
+黃士峰
+1
+Tue1/*-***
+選修
+半
+無
+分發條件
+課程綱要

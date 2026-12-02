@@ -1,0 +1,111 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: ENA
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 7
+Source pages: See sources.csv
+36013
+ENA001-*
+環工物化程序
+Physical & Chemical Processes in Environmental Engineering
+林進榮
+3
+MonABC/E3-207
+選修
+半
+無
+分發條件
+課程綱要
+
+36014
+ENA007-*
+專題研究（1）
+Research(1)
+表列時間僅為代表性上課時間，詳細上課時間及地點請依各指導教授規定
+江康鈺
+林伯勳
+林居慶
+林進榮
+張木彬
+莊順興
+3
+SatABC/*-***
+必修
+半
+無
+分發條件
+課程綱要
+
+36015
+ENA009-*
+專題討論（1）
+Seminar (I)
+與ENA103合班上課
+江康鈺
+林伯勳
+林居慶
+林進榮
+1
+FriABC/E3-107
+選修
+半
+無
+分發條件
+課程綱要
+
+36016
+ENA055-*
+土壤及地下水污染整治
+Soil and Ground Water Remediation
+王智澤
+林居慶
+3
+WedABC/E3-207
+選修
+半
+無
+分發條件
+課程綱要
+
+36017
+ENA069-*
+空氣品質分析與管理
+Air quality analysis and management
+莊銘棟
+3
+Sat567/E3-207
+選修
+半
+無
+分發條件
+課程綱要
+
+36018
+ENA070-*
+環境工程經濟學
+Environmental Engineering Economics
+廖萬里
+3
+TueABC/E3-207
+選修
+半
+無
+分發條件
+課程綱要
+
+36019
+ENA103-*
+專題討論（III）
+Seminar (III)
+與ENA009合班上課
+林伯勳
+鄭明敏
+林居慶
+林進榮
+0
+FriABC/E3-107
+選修
+半
+無
+分發條件
+課程綱要

@@ -1,0 +1,18 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: LA
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 1
+Source pages: See sources.csv
+91001
+LA4008-*
+生成式人工智慧導論
+Introduction to Generative AI
+張家凱
+2
+Tue56/I-202
+選修
+半
+50
+分發條件
+課程綱要

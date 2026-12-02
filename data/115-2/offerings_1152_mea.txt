@@ -1,0 +1,154 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: MEA
+Retrieved: 2026-12-02
+Course rows: 10
+Source pages: See sources.csv
+
+33074
+MEA002-*
+專題討論(II)
+Seminar II
+上課時間:11:30~12:20
+[不開放初選]
+曹嘉文
+1
+Sat4/E2-221
+必修
+半
+無
+分發條件
+課程綱要
+
+33075
+MEA004-*
+論文研究(I)
+Thesis (I)
+[不開放初選]
+曹嘉文
+3
+SatABC/*-***
+必修
+半
+無
+分發條件
+課程綱要
+
+33076
+MEA006-*
+論文研究III
+Thesis Research III
+[不開放初選]
+曹嘉文
+3
+SatABC/*-***
+必修
+半
+無
+分發條件
+課程綱要
+
+33077
+MEA008-*
+金屬成形理論
+Theory and Analysis of Metal Forming
+上課時間:18:40-21:30
+[不開放初選]
+曾有志
+3
+FriABC/E2-221
+選修
+半
+無
+分發條件
+課程綱要
+
+33078
+MEA019-*
+射出成型技術
+Injection Molding Technology
+上課時間:13:00~15:50
+[不開放初選]
+鍾禎元
+3
+Sat567/E2-308
+選修
+半
+無
+分發條件
+課程綱要
+
+33079
+MEA021-*
+機器視覺
+Machine Vision
+上課時間:18:40-21:30
+[不開放初選]
+李朱育
+3
+ThuABC/E2-309
+選修
+半
+無
+分發條件
+課程綱要
+
+33080
+MEA024-*
+氫能與燃料電池
+Hydrogen Energy and Fuel Cells
+上課時間:18:40-21:30
+[不開放初選]
+陳震宇
+3
+MonABC/E2-221
+選修
+半
+無
+分發條件
+課程綱要
+
+33081
+MEA046-*
+精密機械製造實務與製程模擬
+Precision Manufacturing and Process Simulations
+上課時間:18:40-21:30
+[不開放初選]
+傅尹坤
+3
+WedABC/E2-221
+選修
+半
+無
+分發條件
+課程綱要
+
+33082
+MEA061-*
+微系統技術導論
+Introduction of Microsystem Technology
+上課時間:8:30~11:20
+[不開放初選]
+曹嘉文
+3
+Sat123/E2-308
+選修
+半
+無
+分發條件
+課程綱要
+
+33083
+MEA062-*
+電化學加工原理與應用
+Electrochemical Machining Principles and Applications
+上課時間:18:40-21:30
+[不開放初選]
+洪榮洲
+3
+TueABC/E2-221
+選修
+半
+無
+分發條件
+課程綱要

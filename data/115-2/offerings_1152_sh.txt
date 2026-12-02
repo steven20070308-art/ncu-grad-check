@@ -1,0 +1,50 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: SH
+Retrieved: 2026-12-02
+Course rows: 3
+Source pages: See sources.csv
+
+92001
+SH4021-*
+自然科學領域探究與實作專題及課程設計
+Curriculum design for inquiry and practice:Natural science
+[不開放初選]
+林欣達
+2
+Mon89/LS-519
+必修
+全
+50
+分發條件
+課程綱要
+
+92002
+SH5002-*
+量子計算
+Quantum Computation
+[不開放初選]
+程思誠
+3
+Tue678/S4-204
+選修
+半
+30
+分發條件
+課程綱要
+
+92003
+SH5004-*
+量子實驗與實作
+Quantum Experiments and Exercises
+[不開放初選]
+程思誠
+陳彥宏
+陳永富
+3
+Thu234/IL-116
+選修
+半
+無
+分發條件
+課程綱要

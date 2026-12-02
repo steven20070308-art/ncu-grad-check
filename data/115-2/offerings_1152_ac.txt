@@ -1,0 +1,62 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: AC
+Retrieved: 2026-12-02
+Course rows: 4
+Source pages: See sources.csv
+
+49001
+AC6010-*
+高等審計學
+Advanced Auditing
+[不開放初選]
+顏如君
+3
+Wed567/I1-509
+必修
+半
+20
+分發條件
+課程綱要
+
+49002
+AC6011-*
+高等管理會計學
+Advanced Management Accounting
+[不開放初選]
+陳建中
+3
+Fri234/I1-509
+必修
+半
+20
+分發條件
+課程綱要
+
+49003
+AC6029-*
+會計學術專題討論
+Workshop on Accounting Research
+[不開放初選]
+劉乃熒
+1
+Wed4/I1-521
+必修
+半
+20
+分發條件
+課程綱要
+
+49004
+AC6031-*
+策略性成本管理
+Strategic cost management
+[不開放初選]
+劉乃熒
+3
+Thu567/I1-509
+選修
+半
+20
+分發條件
+課程綱要

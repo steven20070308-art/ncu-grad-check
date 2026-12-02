@@ -1,0 +1,155 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: MS
+Retrieved: 2026-12-02
+Course rows: 10
+Source pages: See sources.csv
+
+39001
+MS5002-*
+書報討論II
+Seminar II
+[不開放初選]
+陳一塵
+0
+Tue67/E6-B142
+必修
+半
+無
+分發條件
+課程綱要
+
+39002
+MS5012-*
+氫能材料
+Materials for Hydrogen Energy
+[不開放初選]
+洪緯璿
+3
+Wed234/E6-B142
+選修
+半
+25
+分發條件
+課程綱要
+
+39003
+MS5019-*
+奈米材料製程與檢測技術
+Processing and Characterization of Nanomaterials
+與SD5015合班授課
+[不開放初選]
+王冠文
+3
+Mon234/E6-B142
+選修
+半
+50
+分發條件
+課程綱要
+
+39004
+MS5020-*
+X光繞射結晶學
+X-ray Diffraction and Crystal Structure
+[不開放初選]
+陳一塵
+3
+Fri678/E6-B142
+選修
+半
+50
+分發條件
+課程綱要
+
+39005
+MS5021-*
+材料熱力學
+Thermodynamics of Materials
+[不開放初選]
+李勝偉
+3
+Mon678/E6-B142
+選修
+半
+40
+分發條件
+課程綱要
+
+39006
+MS5024-*
+相變化
+Phase Transformation
+與SA5032合班授課
+[不開放初選]
+沈家傑
+3
+Thu234/E6-B142
+選修
+半
+30
+分發條件
+課程綱要
+
+39007
+MS5035-*
+電子材料與元件特性
+Electronic Material and Device Characterization
+[不開放初選]
+陳一塵
+3
+Thu678/E6-B142
+選修
+半
+50
+分發條件
+課程綱要
+
+39008
+MS5039-*
+非晶質合金
+Amorphous metallic alloys
+[不開放初選]
+鄭憲清
+3
+Wed678/E6-B142
+選修
+半
+50
+分發條件
+課程綱要
+
+39009
+MS5047-*
+專題研究
+Monographic Study
+上課時間為表訂時間,詳細上課時間、地點請洽所辦
+[不開放初選]
+李勝隆
+李勝偉
+王冠文
+鄭憲清
+陳一塵
+洪緯璿
+0
+Mon1/E6-B142
+Fri1/E6-B142
+必修
+半
+無
+分發條件
+課程綱要
+
+39010
+MS9998-*
+研究技術實習
+Research Technology Training
+上課時間、地點依教師規定
+[不開放初選]
+0
+Sat234/*-***
+選修
+半
+無
+分發條件
+課程綱要

@@ -1,0 +1,175 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: SB
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 13
+Source pages: See sources.csv
+20001
+SB6001-*
+計算生物與生物資訊學
+Computation Biology and Bioinformatics
+吳立青
+3
+Thu234/R3-113
+必修
+半
+無
+分發條件
+課程綱要
+
+20002
+SB6004-*
+書報討論I
+Seminar I
+李弘謙
+2
+Thu89/R3-113
+必修
+半
+無
+分發條件
+課程綱要
+
+20003
+SB6008-*
+生物資訊演算法
+An Iintroduction to Bioinformatics Algorithms
+吳立青
+3
+Wed678/R3-205
+選修
+半
+30
+分發條件
+課程綱要
+
+20004
+SB6020-*
+生物資料庫
+Biological Databases
+吳立青
+3
+Wed234/R3-112
+選修
+半
+30
+分發條件
+課程綱要
+
+20005
+SB7004-*
+R之系統生物應用
+Application of R in Systems Biology
+王孫崇
+3
+Wed567/R3-402
+選修
+半
+30
+分發條件
+課程綱要
+
+20006
+SB7029-*
+進階文獻導讀Ⅰ
+Advanced Journal Review I
+與BE5060合班授課
+張彙音
+2
+Tue67/R3-103
+必修
+半
+無
+分發條件
+課程綱要
+
+20007
+SB7036-*
+專題：分子診斷與藥物開發Ⅰ
+Special Topic: Molecular Diagnosis and Drug Development Ⅰ
+蘇立仁
+2
+Mon34/R3-112
+選修
+半
+30
+分發條件
+課程綱要
+
+20008
+SB7067-*
+分子基因學
+Molecular Genomics
+劉淑貞
+3
+Thu567/R3-113
+必修
+半
+無
+分發條件
+課程綱要
+
+20009
+SB7076-*
+生醫藥理學概論
+Introduction to Biomedical Pharmacology
+許藝瓊
+3
+Tue234/R3-112
+選修
+半
+無
+分發條件
+課程綱要
+
+20010
+SB7081-*
+全人精準健康生物資訊教育
+Precision health and bioinformatics
+許藝瓊
+3
+Fri789/R3-112
+選修
+半
+10
+分發條件
+課程綱要
+
+20011
+SB7088-*
+不孕與人工輔助生殖技術
+Introduction to Infertility and Assisted Reproductive Technology
+蘇立仁
+2
+Fri34/R3-112
+選修
+半
+30
+分發條件
+課程綱要
+
+20012
+SB7091-*
+質譜基礎分析原理
+Fundamentals of Mass Spectrometry
+張彙音
+2
+Tue34/R3-117
+選修
+半
+30
+分發條件
+課程綱要
+
+20013
+SB7092-*
+全人智慧個案管理I
+Holistic and Intelligent Case Management I
+蔡淳娟
+2
+Fri56/R3-117
+選修
+半
+30
+分發條件
+課程綱要

@@ -1,0 +1,243 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: IE
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 17
+Source pages: See sources.csv
+81001
+IE5001-*
+公司法
+Corporate Law
+法律組必修，自行上網選課
+鄭有為
+3
+Tue234/I-823
+必修
+半
+無
+分發條件
+課程綱要
+
+81002
+IE5032-*
+英美法導論
+Introduction to Anglo-American Law
+王明禮
+3
+Thu34Z/I-823
+選修
+半
+無
+分發條件
+課程綱要
+
+81003
+IE5044-*
+金融科技法制與監理專題
+Seminar on FinTech Laws and Regulations
+法組必修，請自行上網選課
+鄭婷嫻
+3
+Mon234/I-823
+必修
+半
+無
+分發條件
+課程綱要
+
+81004
+IE6001-*
+產業經濟學（一）
+Industrial Economics I
+與MB5062合班
+蔡栢昇
+3
+Mon567/I-406
+必修
+半
+無
+分發條件
+課程綱要
+
+81005
+IE6005-*
+數量方法（一）
+Quantitative Methods I
+與FM6072合班授課，產經所產經組必修，自行上網選課
+葉錦徽
+3
+Mon234/I1-408
+必修
+半
+無
+分發條件
+課程綱要
+
+81006
+IE6009-*
+產業經濟學專題討論 （一）
+Seminar on Industrial Economics I
+與IE7049及IE8009合班
+鄭婷嫻
+1
+Tue67/I-406
+選修
+半
+無
+分發條件
+課程綱要
+
+81007
+IE6013-*
+國際貿易
+International Trade
+需修過統計學
+鄒孟文
+2
+Wed67/I-807
+選修
+半
+無
+分發條件
+課程綱要
+
+81008
+IE6064-*
+賽局理論(一)
+Game Theory Ⅰ
+與MB5025合班
+蔡栢昇
+3
+Wed234/I-406
+選修
+半
+無
+分發條件
+課程綱要
+
+81009
+IE6086-*
+訊息經濟專題
+Topics on Information Economics
+蔡明宏
+3
+Mon234/I-907
+選修
+半
+17
+分發條件
+課程綱要
+
+81010
+IE6093-*
+公平交易法（一）
+Fair-Trade Law Ⅰ
+法律組必修，請自行上網選課
+王明禮
+3
+Wed567/I-823
+必修
+半
+無
+分發條件
+課程綱要
+
+81011
+IE7049-*
+產業經濟專題討論（三）
+Seminar on Industrial Economics III
+與IE6009及IE8009合班
+鄭婷嫻
+1
+Tue67/I-406
+選修
+半
+無
+分發條件
+課程綱要
+
+81012
+IE7057-*
+國際企業與直接投資
+Transnational Corporations and Foreign Direct Investment
+鄒孟文
+3
+Mon567/I-807
+選修
+半
+無
+分發條件
+課程綱要
+
+81013
+IE8001-*
+高等產業經濟學Ⅰ
+Advanced Industrial Economics I
+[已停開]
+與IE6001合班
+蔡栢昇
+3
+Mon567/I-406
+必修
+半
+無
+分發條件
+課程綱要
+
+81014
+IE8005-*
+高等數量方法
+Advanced Quantitative Methods
+[已停開]
+與FM8009合班授課
+高櫻芬
+3
+Thu567/I1-406
+必修
+半
+無
+分發條件
+課程綱要
+
+81015
+IE8009-*
+高等產業經濟專題討論（一）
+Advanced Seminar on Industrial Economics I
+[已停開]
+與IE6009及IE7049合班
+鄭婷嫻
+1
+Tue67/I-406
+選修
+半
+無
+分發條件
+課程綱要
+
+81016
+IE8013-*
+資產管理策略與應用
+The Strategy and Application of Asset Management
+與BA7130、EC5036、FM5009合班授課
+曹壽民
+3
+Fri234/I1-018
+選修
+半
+10
+分發條件
+課程綱要
+
+81017
+IE9998-*
+研究實習
+Research Training
+實際上課時間，依授課教師規定
+鄭婷嫻
+0
+Sat1/*-***
+選修
+半
+無
+分發條件
+課程綱要

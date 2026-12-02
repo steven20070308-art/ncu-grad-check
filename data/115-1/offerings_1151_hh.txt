@@ -1,0 +1,99 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: HH
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 7
+Source pages: See sources.csv
+75001
+HH5042-*
+客家政治與經濟
+Political and Economic Analysis of Hakka
+周錦宏
+3
+Tue567/HK-302
+選修
+半
+無
+分發條件
+課程綱要
+
+75002
+HH5060-*
+公共治理與公民參與
+Public Governance and Citizen Participation
+[已停開]
+許雲翔
+3
+Thu234/HK-302
+選修
+半
+無
+分發條件
+課程綱要
+
+75003
+HH6003-*
+質化研究方法
+Research Methods: Qualitative Analysis
+賴守誠
+3
+Wed234/HK-302
+必修
+半
+無
+分發條件
+課程綱要
+
+75004
+HH6005-*
+族群關係研究
+Seminar on Ethnic Relations
+王俐容
+3
+Thu234/HK-210
+必修
+半
+無
+分發條件
+課程綱要
+
+75005
+HH6043-*
+客家文化專題研究
+Seminar in Hakka Culture Studies
+鄭曉峯
+張翰璧
+王保鍵
+3
+Tue234/HK-502
+必修
+半
+無
+分發條件
+課程綱要
+
+75006
+HH6087-*
+文化創意產業管理
+Cultural and Creative Industries Management
+賴守誠
+3
+Wed567/HK-301
+選修
+半
+無
+分發條件
+課程綱要
+
+75007
+HH9998-*
+研究實習
+Research Training
+[已停開]
+0
+Sat12/HK-302
+選修
+半
+無
+分發條件
+課程綱要

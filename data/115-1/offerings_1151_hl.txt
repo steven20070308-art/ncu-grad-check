@@ -1,0 +1,70 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: HL
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 5
+Source pages: See sources.csv
+72001
+HL5005-*
+客語音韻研究
+A Study of Hakka Phonology
+陳秀琪
+3
+Thu234/HK-502
+選修
+半
+無
+分發條件
+課程綱要
+
+72002
+HL5007-*
+漢語音韻史
+Chinese Historical Phonology
+鄭曉峯
+3
+Thu567/HK-302
+選修
+半
+無
+分發條件
+課程綱要
+
+72003
+HL5025-*
+文學理論與批評方法
+Literary Theory and Criticism
+黃菊芳
+3
+Fri567/HK-302
+選修
+半
+無
+分發條件
+課程綱要
+
+72004
+HL5026-*
+客語詞彙研究
+Hakka Lexicology
+黃雯君
+3
+Mon678/HK-303
+選修
+半
+無
+分發條件
+課程綱要
+
+72005
+HL5029-*
+客語記音與分析
+Phonetic Description and Analysis of Hakka Language
+陳秀琪
+3
+Wed567/HK-502
+必修
+半
+無
+分發條件
+課程綱要

@@ -1,0 +1,119 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: IAA
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 8
+Source pages: See sources.csv
+46015
+IAA001-*
+作業研究
+Operations Reasearch
+葉英傑
+3
+WedABC/I1-504
+必修
+半
+無
+分發條件
+課程綱要
+
+46016
+IAA003-*
+作業管理
+Operations Management
+何應欽
+3
+TueABC/I1-504
+選修
+半
+無
+分發條件
+課程綱要
+
+46017
+IAA004-*
+全面品質管理
+Total Quality Management
+王姿惠
+3
+ThuABC/I1-504
+選修
+半
+無
+分發條件
+課程綱要
+
+46018
+IAA007-*
+統計方法
+Statistical Methods
+曾富祥
+3
+MonABC/I1-504
+必修
+半
+無
+分發條件
+課程綱要
+
+46019
+IAA008-*
+研究論文寫作Ⅰ
+Independent Study Ⅰ
+葉英傑
+陳振明
+王啟泰
+曾富祥
+王姿惠
+何應欽
+3
+Sat567/I1-506
+必修
+半
+無
+分發條件
+課程綱要
+
+46020
+IAA010-*
+研究論文寫作Ⅱ
+Independent Study Ⅱ
+葉英傑
+陳振明
+王啟泰
+曾富祥
+王姿惠
+何應欽
+3
+SatABC/I1-506
+必修
+半
+無
+分發條件
+課程綱要
+
+46021
+IAA020-*
+存貨管理與採購
+Inventory Management and Procurement
+陳振明
+3
+FriABC/I1-506
+選修
+半
+無
+分發條件
+課程綱要
+
+46022
+IAA024-*
+永續發展與企業社會責任
+Sustainable Development & Corporate Social Responsibility
+王啟泰
+3
+FriABC/I1-504
+選修
+半
+無
+分發條件
+課程綱要

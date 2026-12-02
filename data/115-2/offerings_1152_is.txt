@@ -1,0 +1,50 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: IS
+Retrieved: 2026-12-02
+Course rows: 3
+Source pages: See sources.csv
+
+19001
+IS5004-*
+人類學方法論
+Anthropological Methodology
+上課地點：清大人社院C304，需經授課教師同意
+[不開放初選]
+李威宜
+3
+Tue678/*-***
+必修
+半
+無
+分發條件
+課程綱要
+
+19002
+IS5005-*
+社會學方法論
+Sociological Methodology
+上課地點：清大人社院C306，需經授課教師同意
+[不開放初選]
+古明君
+3
+Tue678/*-***
+必修
+半
+無
+分發條件
+課程綱要
+
+19003
+IS9998-*
+研究實習
+Research Training
+[不開放初選]
+白瑞梅
+0
+Sat6/*-***
+選修
+半
+無
+分發條件
+課程綱要

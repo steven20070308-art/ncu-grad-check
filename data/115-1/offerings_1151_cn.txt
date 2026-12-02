@@ -1,0 +1,101 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: CN
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 7
+Source pages: See sources.csv
+35001
+CN5095-*
+專題研究
+Topic Research
+王翰翔
+謝定亞
+陳介豪
+楊智斌
+1
+SatA/E6-A418
+必修
+半
+無
+分發條件
+課程綱要
+
+35002
+CN5101-*
+營建專題討論
+Construction Management Seminar
+王翰翔
+姚乃嘉
+2
+Tue67/E6-A413
+必修
+半
+無
+分發條件
+課程綱要
+
+35003
+CN5103-*
+營建規劃與時程管理
+Construction Planning and Schedule Management
+姚乃嘉
+3
+TueABC/E6-A413
+必修
+半
+無
+分發條件
+課程綱要
+
+35004
+CN5105-*
+BIM與電腦應用
+BIM and Computer Application
+姚乃嘉
+楊智斌
+3
+WedABC/E6-A422
+必修
+半
+無
+分發條件
+課程綱要
+
+35005
+CN5107-*
+營建成本管理
+Construction Cost Management
+陳介豪
+3
+Wed234/E6-A422
+必修
+半
+無
+分發條件
+課程綱要
+
+35006
+CN5109-*
+論文寫作與發表
+Thesis Writing and Issuing
+楊智斌
+3
+ThuABC/E6-A416
+必修
+半
+無
+分發條件
+課程綱要
+
+35007
+CN6007-*
+工程法律導論
+Legal Topics in Engineering
+謝定亞
+3
+Mon567/E6-A418
+選修
+半
+無
+分發條件
+課程綱要

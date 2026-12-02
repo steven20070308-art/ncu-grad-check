@@ -1,0 +1,130 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: LGA
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 9
+Source pages: See sources.csv
+74016
+LGA001-*
+憲法研究專題
+Seminar on Constitution
+鍾國允
+3
+FriABC/HK-103
+選修
+半
+無
+分發條件
+課程綱要
+
+74017
+LGA005-*
+公共管理專題
+Seminar on Public Management
+許雲翔
+3
+MonABC/HK-103
+選修
+半
+無
+分發條件
+課程綱要
+
+74018
+LGA007-*
+公共政策專題
+Seminar on Public Policy
+黃之棟
+3
+TueABC/HK-103
+選修
+半
+20
+分發條件
+課程綱要
+
+74019
+LGA012-*
+碩士論文Ⅰ
+Topics in Thesis Research Ⅰ
+許雲翔
+傅寶玉
+楊君仁
+鍾國允
+陳英鈐
+李廣均
+溫祖德
+黃之棟
+3
+SatABC/HK-103
+必修
+半
+無
+分發條件
+課程綱要
+
+74020
+LGA013-*
+智慧財產權法專題
+Seminar on Patent Law
+徐振雄
+3
+WedABC/HK-513
+選修
+半
+無
+分發條件
+課程綱要
+
+74021
+LGA015-*
+刑法專題研究
+Seminar on Criminal Law
+Hybrid Class
+溫祖德
+3
+ThuABC/HK-103
+選修
+半
+無
+分發條件
+課程綱要
+
+74022
+LGA019-*
+民法專題研究
+Seminar Civil Law
+楊君仁
+3
+TueABC/HK-513
+選修
+半
+無
+分發條件
+課程綱要
+
+74023
+LGA026-*
+法與政治專題研究
+Seminar on Law and Politics
+陳英鈐
+3
+Sat234/HK-103
+選修
+半
+無
+分發條件
+課程綱要
+
+74024
+LGA027-*
+政策分析與實務專題
+Seminar on Policy Analysis and Practice
+孫煒
+3
+WedABC/HK-418
+選修
+半
+無
+分發條件
+課程綱要

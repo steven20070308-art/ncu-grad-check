@@ -1,0 +1,90 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: EHA
+Retrieved: 2026-12-02
+Course rows: 6
+Source pages: See sources.csv
+
+76001
+EHA005-*
+客語詞彙與文化
+Hakka Lexicon and Culture
+[不開放初選]
+羅肇錦
+陳秀琪
+3
+FriABC/HK-315
+選修
+半
+20
+分發條件
+課程綱要
+
+76002
+EHA014-*
+碩士論文（II）
+Topics in Thesis Research II
+表列時間為原則性上課時間，詳細上課時間及地點請依各指導教授規定
+[不開放初選]
+3
+Tue567/HK-501
+必修
+半
+無
+分發條件
+課程綱要
+
+76003
+EHA041-*
+客家民俗與信仰研究
+Studies on Hakka Customs and Beliefs
+[不開放初選]
+3
+TueABC/HK-315
+選修
+半
+20
+分發條件
+課程綱要
+
+76004
+EHA045-*
+客家族群與社會專題
+Special Issue on Hakka Ethnicity and Society
+[不開放初選]
+王俐容
+3
+ThuABC/HK-315
+選修
+半
+20
+分發條件
+課程綱要
+
+76005
+EHA050-*
+客語教學理論與研究
+Hakka Language Teaching Theory and Research
+[不開放初選]
+賴維凱
+3
+WedABC/HK-315
+選修
+半
+20
+分發條件
+課程綱要
+
+76006
+EHA052-*
+客家政策專題
+Hakka Public Policy
+[不開放初選]
+王保鍵
+3
+MonABC/HK-315
+選修
+半
+20
+分發條件
+課程綱要

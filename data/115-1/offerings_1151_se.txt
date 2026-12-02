@@ -1,0 +1,19 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: SE
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 1
+Source pages: See sources.csv
+52073
+SE6005-*
+軟體工程
+Software Engineering
+莊永裕
+梁德容
+3
+Mon234/E6-A207
+選修
+半
+60
+分發條件
+課程綱要

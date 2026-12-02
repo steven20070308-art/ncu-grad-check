@@ -1,0 +1,104 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: EI
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 7
+Source pages: See sources.csv
+31001
+EI1101-*
+工程科技導論
+Introduction to Engineering Technology
+蔡錫錚
+李勝偉
+陳鵬宇
+黃柏榮
+2
+Thu56/E6-A127
+必修
+半
+無
+分發條件
+課程綱要
+
+31002
+EI1102-*
+能源與材料科學導論
+Introduction to Energy and Materials Science
+李勝偉
+3
+Fri567/E6-A127
+必修
+半
+無
+分發條件
+課程綱要
+
+31003
+EI2101-*
+專題製作Ⅰ
+Special Projects I
+實際上課時間依指導教授規定
+蔡錫錚
+1
+SatZ/*-***
+必修
+半
+無
+分發條件
+課程綱要
+
+31004
+EI3101-*
+專題製作 III
+Special Projects III
+實際上課時間依指導教授規定
+蔡錫錚
+1
+SatZ/*-***
+必修
+半
+無
+分發條件
+課程綱要
+
+31005
+EI3103-*
+社會實踐專題 I
+Social Practice Project I
+[已停開]
+蔡錫錚
+3
+Sat123/*-***
+必修
+半
+無
+分發條件
+課程綱要
+
+31006
+EI3104-*
+社會實踐專題 II
+Social Practice Project II
+[已停開]
+蔡錫錚
+3
+Sat123/*-***
+必修
+半
+無
+分發條件
+課程綱要
+
+31007
+EI4301-*
+畢業專題
+Capstone Project
+實際上課時間依指導教授規定
+蔡錫錚
+3
+SatZ/*-***
+必修
+半
+無
+分發條件
+課程綱要

@@ -1,0 +1,19 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: CLA
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 1
+Source pages: See sources.csv
+11088
+CLA023-*
+學位論文
+Thesis Writing
+[已停開]
+限已申請指導教授者修習。中文系碩專班生畢業前需修習「學位論文」CLA023、CLA024兩門，請勿重複修習相同課號
+3
+FriABC/C2-314
+必修
+全
+無
+分發條件
+課程綱要

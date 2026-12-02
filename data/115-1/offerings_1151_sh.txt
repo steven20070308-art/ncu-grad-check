@@ -1,0 +1,34 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: SH
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 2
+Source pages: See sources.csv
+92001
+SH4020-*
+自然科學領域探究與實作專題及課程設計
+Curriculum design for inquiry and practice:Natural science
+1150801 新進教師 林欣達
+林欣達
+2
+Mon89/LS-519
+必修
+全
+50
+分發條件
+課程綱要
+
+92002
+SH5005-*
+量子科技概論
+Introduction to Quantum Technology
+李彥奇
+廖文德
+陳永富
+3
+Fri567/IL-112
+選修
+半
+無
+分發條件
+課程綱要

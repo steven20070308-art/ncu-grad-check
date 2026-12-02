@@ -1,0 +1,57 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: TM
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 4
+Source pages: See sources.csv
+84001
+TM7002-*
+專題討論
+Seminar
+羅孟宗
+1
+WedZ/R3-113
+必修
+半
+無
+分發條件
+課程綱要
+
+84002
+TM7005-*
+生醫訊號與生物系統
+Biomedical Signal and biological system
+羅孟宗
+3
+Tue234/R3-106
+選修
+半
+50
+分發條件
+課程綱要
+
+84003
+TM7011-*
+實用臨床醫學生理訊號分析-以MATLAB為例
+Practical Guide to the Physiological Signal Analysis in Clinical Medicine Using MATLAB
+林澂
+3
+Wed567/R3-113
+選修
+半
+50
+分發條件
+課程綱要
+
+84004
+TM7040-*
+深度學習實作專題
+Workshop on Deep Learning
+黃輝揚
+3
+Wed567/R3-117
+選修
+半
+30
+分發條件
+課程綱要

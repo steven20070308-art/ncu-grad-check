@@ -1,0 +1,145 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: AR
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 10
+Source pages: See sources.csv
+16001
+AR1001-*
+藝術與視覺文化導論
+Introduction to Art and Visual Culture
+文學院學士班課程
+王瑞婷
+3
+Fri234/C2-204
+選修
+半
+50
+分發條件
+課程綱要
+
+16002
+AR2002-*
+近代西方藝術
+Early Modern Western Art
+文學院學士班課程
+謝佳娟
+3
+Mon678/C2-204
+選修
+半
+50
+分發條件
+課程綱要
+
+16003
+AR2004-*
+攝影與文化
+Photography and Culture
+文學院學士班課程
+曾少千
+3
+Wed678/C2-204
+選修
+半
+50
+分發條件
+課程綱要
+
+16004
+AR4004-*
+當代藝術思潮
+Trends in Contemporary Art
+文學院學士班課程
+王聖閎
+3
+Thu678/C2-204
+選修
+半
+50
+分發條件
+課程綱要
+
+16005
+AR4011-*
+博物館營運與實務
+Museum management and practice
+[已停開]
+黃蘭燕
+3
+Thu234/C2-204
+選修
+半
+50
+分發條件
+課程綱要
+
+16006
+AR5076-*
+中國古畫鑑賞與研究方法
+Connoisseurship and Research Methods in Chinese Painting
+分發條件之外的同學（包括大三、大四同學）欲選修，須先與教師洽談領取密碼卡
+李宜蓁
+3
+Thu234/C2-206
+選修
+半
+無
+分發條件
+課程綱要
+
+16007
+AR6031-*
+藝術史理論與方法
+Theory and Method of Art History
+藝術學研究所必修課程，開放亞際學程研究生修讀。
+王聖閎
+3
+Wed234/C2-206
+必修
+半
+無
+分發條件
+課程綱要
+
+16008
+AR6057-*
+當代繪畫美學
+The Aesthetics in Contemporary Painting
+分發條件之外的同學（包括大三、大四同學）欲選修，須先與教師洽談領取密碼卡。
+曾少千
+3
+Tue678/C2-206
+選修
+半
+無
+分發條件
+課程綱要
+
+16009
+AR6061-*
+近代西方藝術史專題研究
+Special Topics on Early Modern Western Art History
+英語授課。分發條件之外的同學（包括大三、大四同學）欲選修，須先與教師洽談領取密碼卡。
+王瑞婷
+3
+Wed678/C2-206
+選修
+半
+無
+分發條件
+課程綱要
+
+16010
+AR6066-*
+日本美術專題研究
+Selected Topics in Japanese Art
+1.限藝術學研究所碩士班。2.分發條件之外的同學（包括大三、大四同學），可經教師同意後，以密碼卡選修。請務必出席第一週課程。
+巫佩蓉
+3
+Mon678/C2-206
+選修
+半
+無
+分發條件
+課程綱要

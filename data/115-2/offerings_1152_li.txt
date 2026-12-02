@@ -1,0 +1,155 @@
+NCU Course Offerings
+Semester: 1152
+Course code prefix: LI
+Retrieved: 2026-12-02
+Course rows: 10
+Source pages: See sources.csv
+
+17001
+LI6000-*
+研究法(一)--教育與心理統計學
+Research Method (I) -- Statistics in Education and Psychology
+學習所學生優先
+[不開放初選]
+趙子揚
+3
+Wed567/LS-519
+選修
+半
+無
+分發條件
+課程綱要
+
+17002
+LI6011-*
+研究法(二)－質的研究
+Qualitative Research
+學習所學生優先
+[不開放初選]
+陳斐卿
+3
+Wed567/LS-502
+選修
+半
+無
+分發條件
+課程綱要
+
+17003
+LI6040-*
+書報討論
+Seminar
+[不開放初選]
+張立杰
+0
+Wed89/LS-502
+必修
+半
+無
+分發條件
+課程綱要
+
+17004
+LI7039-*
+教育科技導論
+Introduction to Educational Technology
+學習所學生優先
+[不開放初選]
+劉旨峯
+3
+Thu567/LS-502
+選修
+半
+無
+分發條件
+課程綱要
+
+17005
+LI7043-*
+教育桌遊理論與設計
+Theory and Design of Educational Board Games
+學習所學生優先
+[不開放初選]
+詹明峯
+3
+Mon234/LS-419
+選修
+半
+無
+分發條件
+課程綱要
+
+17006
+LI7063-*
+跨領域課程研究
+Interdisciplinary Curriculum
+學習所學生優先
+[不開放初選]
+張佩芬
+3
+Wed567/LS-420
+選修
+半
+無
+分發條件
+課程綱要
+
+17007
+LI7079-*
+讀寫發展研究
+Research on Literacy Development
+學習所學生優先
+[不開放初選]
+辜玉旻
+3
+Mon678/LS-419
+選修
+半
+無
+分發條件
+課程綱要
+
+17008
+LI7081-*
+學習的社會與文化基礎
+Social and Cultural Foundations of Learning
+學習所學生優先
+[不開放初選]
+呂依蓉
+3
+Thu234/LS-419
+選修
+半
+無
+分發條件
+課程綱要
+
+17009
+LI8003-*
+高等學習深論
+Advanced Seminar in Cognition and Learning
+學習所學生優先
+[不開放初選]
+許宏儒
+3
+Wed234/LS-502
+選修
+半
+無
+分發條件
+課程綱要
+
+17010
+LI8012-*
+文獻探討方法論
+Literature Review Methods
+學習所學生優先
+[不開放初選]
+陳斐卿
+3
+Tue678/LS-519
+選修
+半
+無
+分發條件
+課程綱要

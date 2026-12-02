@@ -1,0 +1,66 @@
+NCU Course Offerings
+Semester: 1151
+Course code prefix: HIA
+Retrieved: 2026-12-02 (Asia/Taipei)
+Course rows: 4
+Source pages: See sources.csv
+15013
+HIA001-*
+論文寫作指導(I)
+Thesis Writing I
+碩士在職專班二年級必修課程
+陳家豪
+賴澤涵
+鄭政誠
+蔣竹山
+皮國立
+鄭巧君
+吳學明
+李力庸
+齊茂吉
+3
+FriABC/A-311
+必修
+半
+無
+分發條件
+課程綱要
+
+15014
+HIA040-*
+大眾史學的理論與實作
+Theory and Practice of Public History
+蔣竹山
+3
+TueABC/LS-321
+選修
+半
+20
+分發條件
+課程綱要
+
+15015
+HIA045-*
+近代中國的醫療、疾病與社會
+Medical care, disease and society in modern China
+皮國立
+3
+MonABC/LS-321
+選修
+半
+20
+分發條件
+課程綱要
+
+15016
+HIA047-*
+戰後臺灣電影產業史
+History of Postwar Taiwan‘s Film Industry
+鄭巧君
+3
+WedABC/LS-321
+選修
+半
+20
+分發條件
+課程綱要
